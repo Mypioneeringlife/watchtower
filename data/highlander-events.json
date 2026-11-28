@@ -1,894 +1,5 @@
 [
   {
-    "id": "ad667d2d5b4c793f291a",
-    "entity_id": "harvey_weinstein",
-    "entity": "Harvey Weinstein",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "harvey_weinstein",
-        "name": "Harvey Weinstein",
-        "kind": "person",
-        "roles": [
-          "producer"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "producer"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 15 May 2026 07:00:00 GMT",
-    "captured": "2026-10-10T19:17:42Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXQ1ejB1dkNOaWtEMkdnMmx3ekxtNk5RYXBhc1VYNndRRUpraVlvbnJmeFVIVkFaWDlVOWNxdHhWd3R3S0o0UUFzMElOdEFYSF9oT0YxNVJJc2VTRXZoSS02cGwzeHIzcWJzcHNkVXlhUGV6UmJiZkhseEpIdmducTgzYUNVYjJEWUxoaFFfNy03ZlhnS0F4TkZDeFlaWUtfNWpsdXRHN3NNVTlDSjNzbHNzNng?oc=5",
-    "source": "AP News",
-    "title": "Judge declares a mistrial in Harvey Weinstein’s rape retrial after jury deadlocks - AP News",
-    "summary": "Judge declares a mistrial in Harvey Weinstein’s rape retrial after jury deadlocks AP News",
-    "evidence": [
-      "matched entity: Harvey Weinstein",
-      "event: death (dead)",
-      "source age: 148.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "165aaabc200cacc29f3a",
-    "entity_id": "larry_ferguson",
-    "entity": "Larry Ferguson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "larry_ferguson",
-        "name": "Larry Ferguson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 29 Jun 2018 07:00:00 GMT",
-    "captured": "2026-10-10T19:17:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zaWNwaG1DM2FNYmZEMjdVdERmNEMtVjRYZ0EwLUNNZ1R0VUhRcVp1QmdESGpYZ05WTG9nY0xCckdwOHAzSHpTZVZncWJJODlIZnpIOW05QVQwU2htTzdaQXk4alU4YVA5ZmUxcGpkTHEydUdoZC1PNA?oc=5",
-    "source": "Holman-Howe Funeral Homes",
-    "title": "Larry Ferguson (Bolivar) 's Obituary, Visitation & Funeral Information - Holman-Howe Funeral Homes",
-    "summary": "Larry Ferguson (Bolivar) 's Obituary, Visitation & Funeral Information Holman-Howe Funeral Homes",
-    "evidence": [
-      "matched entity: Larry Ferguson",
-      "event: death (obituary)",
-      "source age: 3025.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "7ab4e6f609007c07eb97",
-    "entity_id": "larry_ferguson",
-    "entity": "Larry Ferguson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "larry_ferguson",
-        "name": "Larry Ferguson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 06 Nov 2019 08:00:00 GMT",
-    "captured": "2026-10-10T19:17:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejlKSktJeUw3X0htelhXV0xHWkFsLVB6WmpLcHY4TmZXa21zZHBuRm9MWHBrU01SZ3l4aElXOWpzVWFVdW5QNWVmNzMxQWkySzlvcDBnTHFlUGJSNEhWdVpPMW8wd2JCZGFCVHJnYjliNkVBRVJ6ZnBKUERkYXAzRzhiRVhFMVRMcHFvbGFpbWpsU1U?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "LARRY FERGUSON Obituary (2019) - ELGIN, IL - Daily Herald - Legacy | Obituary",
-    "summary": "LARRY FERGUSON Obituary (2019) - ELGIN, IL - Daily Herald Legacy | Obituary",
-    "evidence": [
-      "matched entity: Larry Ferguson",
-      "event: death (obituary)",
-      "source age: 2530.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "7e4ac52aef5e5d3b7197",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 08 Oct 2026 07:00:00 GMT",
-    "captured": "2026-10-10T19:17:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEt1dTJYeTBqTmdSV29nTlZfbkp2VWxvaC1BeGFxRmozME43MXdFQ1JmMlFQT1VQd2VMQ2xqeVhPNkk2QmJ4aUN1dnIwdC1rMTJKMXh5cy1zSWpRRk5TNmVNc3FjcjVEZHFoWVprS0Vqa1piaUpUWExSbHNBY2IyY2JsTQ?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Richard Martin Oliver Obituary (2026) - Glennville, GA - Brannen Family Funeral Services Glennville Chapel - Legacy | Obituary",
-    "summary": "Richard Martin Oliver Obituary (2026) - Glennville, GA - Brannen Family Funeral Services Glennville Chapel Legacy | Obituary",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 2.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "44e96a26a4ef7fcd285b",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 14 Jan 2026 00:29:36 GMT",
-    "captured": "2026-10-10T19:17:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ycnBwTU1BT18zdWtCRmQtemd2RUlJS0N6cXVJSlgxMDl4dmp4eG9PZjItdUJLZVVsZXVlbXpfYzNqLWx4bWhYMVhseGlkS0lLbXFGbVQ1OFRuNXRhdWl4UTFaVllmR2s2amluT2F5dXlnc2M1amp4WHpOOVZCaXM?oc=5",
-    "source": "Tribute Archive",
-    "title": "Richard Martin Bridburg Obituary | Devito Funeral Home | Arlington, MA - Tribute Archive",
-    "summary": "Richard Martin Bridburg Obituary | Devito Funeral Home | Arlington, MA Tribute Archive",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 269.8 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "26bc39231fdbd6aa626c",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "death"
-      },
-      {
-        "id": "stan_kirsch",
-        "name": "Stan Kirsch",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Series"
-        ],
-        "score": 100,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 15 Jan 2020 08:00:00 GMT",
-    "captured": "2026-10-10T19:17:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeHVsQ1JJbHhNWjg5emtQYU5vckk0QmhpU1dqUVRoRXRvRHowOGpxVEhkdVRmV29SWHZ4QjJHUUdKT08ydzdtZmpNWGhDcXpkQUJqYTNxc2FFOVpZaUVGRERyQ0dGR0FWT2ZtUlhaaGxZZWxlRHlnWnRDTFJURFdPeGVScHNpV281LUV1ZmNOVVZXckhGUWRpaDFiSkZkQQ?oc=5",
-    "source": "Cambridge News",
-    "title": "Highlander and Friends actor Stan Kirsch dies, aged 51 - Cambridge News",
-    "summary": "Highlander and Friends actor Stan Kirsch dies, aged 51 Cambridge News",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "event: death (dies)",
-      "also matched: Stan Kirsch (100)",
-      "source age: 2460.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "c704cc6c4f26746469d7",
-    "entity_id": "werner_stocker",
-    "entity": "Werner Stocker",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "werner_stocker",
-        "name": "Werner Stocker",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Series"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: The Series"
-    ],
-    "event_type": "legal",
-    "source_date": "Fri, 26 May 2017 07:00:00 GMT",
-    "captured": "2026-10-10T19:17:43Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQei1ocVBMLU1LLVVScEd0WmJocWZ1Q3o0cElEQ3A2SVVkblR6TkVPU1AzOUtyS0NTelp3SnpHcUttdkV3VmlycTc4Z1dtMThCN1JlVnZYY0dRUHQtN3NKUjFFWHJfOHlKVnduUXNSbXVtcVFBaVppOWphQXk1YWItS0ZfLVYwc3lOb3hMZ0wzLUpfemYwMWc?oc=5",
-    "source": "Finance Magnates",
-    "title": "FMA in Austria Issues Warning against Werner Stocker - Finance Magnates",
-    "summary": "FMA in Austria Issues Warning against Werner Stocker Finance Magnates",
-    "evidence": [
-      "matched entity: Werner Stocker",
-      "event: legal (sues)",
-      "source age: 3424.5 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "646f055d6ac4102118fc",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 78,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Sat, 10 Oct 2026 21:06:47 GMT",
-    "captured": "2026-10-11T09:14:04Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGNPb01wUHB3R2JMc3h6bDBrOHRhUlhQQkxPSldjSHhtSGl4bkZvZFp4NThqY09FVE1URTByLVRFZ2c5SXN4WDFCc1hnS1lfMXpUS21OckcyRWtpMjFHaTNBVEdKSnUzUTNfN1RseTd4YmVlcnFwaDNsczRFM3RwaA?oc=5",
-    "source": "Polygon.com",
-    "title": "Henry Cavill's New Sci-fi Streaming Series Sets Carrie Reboot Creator to Direct - Polygon.com",
-    "summary": "Henry Cavill's New Sci-fi Streaming Series Sets Carrie Reboot Creator to Direct Polygon.com",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "context: reboot",
-      "event: highlander_production (reboot)",
-      "source age: 0.5 days"
-    ],
-    "score": 78,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "2138fc27e6bee33bc997",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 78,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Sun, 11 Oct 2026 06:07:39 GMT",
-    "captured": "2026-10-11T09:14:04Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc3VYQkxqVjV5VWtRbk1pUjRvQmU3NU9TWWp3Z1R0dm5SZThlZWkxaVJXQ0VPMk00MGJ0c1VlWUlqN1M0WmJKcEpuWkhvZjQyeDVkWXp3N1ZPZWg2OEFuV0VDcTBLaGh1SjQ4bkFUT2g0SGpkNG55VFNUa3RtU25Mc0J1b1c3bGVMRU1qTDZ1cVNrejFjSm9OcGkwM3RHelJWQ2N1Q2p5V3djelZodGc?oc=5",
-    "source": "eGamers.io",
-    "title": "Amazon Hands Henry Cavill’s Warhammer 40,000 Series to Carrie Reboot Director Mike Flanagan - eGamers.io",
-    "summary": "Amazon Hands Henry Cavill’s Warhammer 40,000 Series to Carrie Reboot Director Mike Flanagan eGamers.io",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "context: reboot",
-      "event: highlander_production (reboot)",
-      "source age: 0.1 days"
-    ],
-    "score": 78,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "b0527c7d9908c2574be6",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Mon, 17 Feb 2025 08:00:00 GMT",
-    "captured": "2026-10-11T09:14:04Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaEd3b3pFank5X1N5QTh1S1lqMVJUcXJVZFk5NlBPQ3NCYXRZdkVHZDc1OHFRM203LUVrOVJVWEhZamdLb2lRQlNRZzgzVENDUlRIQ1p4UF9SSDNXUEJpYkh0V0JUWEVNWFVMU25hWkJYNnNNbDJNakNkdWVwdEVxdzhlbG95WDhwLUFjQTM0dkRCc2UyajMxNUtxUDRoaUc2dzZDS2tHbmtJTjd2NmtrR0NpY0lIWlZoYjdBb0JWUVhlR1UwclJGOUpVYkRNc1Q0M1U2N2FSeEFJcXkzNWJaSdIB6AFBVV95cUxPUUtjTjZVenBHVmNVazVOaGpNb0pFOVp6aXJfYXNPLXc1T3ZEU2NGNkM1aVNLbXNSSV82SXZtelJQSVJWcUE2enliZ0ZTc09obGZwYlJUYlZnV1loUExsSXl6VmpRTFlrbUpIai1FR1lIS0V4WUdaWlg3MkV0VDR1bG90bU5tZlc2SVR0VFQxSGdZczdaM0dKN3gyZE5IeTVwY1ljX3RZSnVFTUxBR0FwNGtxRXM2bW9FUmlnTEZXbVBXVUJYWXRLcFphTXBTTHRRQ2h5MC1BTF9HS1VJc1NJODhTRWE4TlZC?oc=5",
-    "source": "Cancelled Sci Fi",
-    "title": "Streaming Sci Fi TV: Highlander The Series Is Streaming for Free on Amazon, The Roku Channel, Plex and More - Cancelled Sci Fi",
-    "summary": "Streaming Sci Fi TV: Highlander The Series Is Streaming for Free on Amazon, The Roku Channel, Plex and More Cancelled Sci Fi",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 601.1 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "446f44695e0e7d937bd3",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Sun, 02 Jun 2024 07:00:00 GMT",
-    "captured": "2026-10-11T19:08:12Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONTN1Mnpub2kzNi05bVBEaVNTTVNER3NmZ3QtTEZfV0l2RG1VRlozSWsybG5aTHNDNmdtYV94UVVVTTNkdDA1ZDZtbVdncUxLR1hpQ2FheXhXQWFOWFVXTUFMLTE3Nl9sWHA4aG1HXzY0UHQwWHFtSGh4cHh6X1ZFSkthbVhJeU9pRkhLUw?oc=5",
-    "source": "ScreenRant",
-    "title": "Henry Cavill's Highlander Movie Is Very Likely To Avoid The Mistakes Of His Other Major Reboot - ScreenRant",
-    "summary": "Henry Cavill's Highlander Movie Is Very Likely To Avoid The Mistakes Of His Other Major Reboot ScreenRant",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 861.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "239fa562c7512ae472a4",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Thu, 12 Dec 2024 12:20:01 GMT",
-    "captured": "2026-10-11T19:08:12Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1dDhXbHc2enBoejh5dUdQZHpSeTlTbkNqZFNMZ0QtS1V6OHBRMkZYQWt2UDlsUmxXNFoycUxORzdRRi0zT2VkNFZyOFdzSmFmaVE?oc=5",
-    "source": "IMDb",
-    "title": "Highlander (1986) ⭐ 7.0 | Action, Aventure, Fantastique - IMDb",
-    "summary": "Highlander (1986) ⭐ 7.0 | Action, Aventure, Fantastique IMDb",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 668.3 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "db7d0ca8ed0d08df0f82",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 72,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Wed, 28 Jan 2026 08:00:00 GMT",
-    "captured": "2026-10-11T19:34:58Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1VhLXlYWDB0OFNHTXpycnRkdEJFb0h0UWU2UEpJblFFTUluQ2F5SVgzeUtEaDE4Zk9kOV9VWWVNcjNnTVF5MVhDdmdNbzdCME5qZFFmdy1XcGJ2R0wxY0FfU3pPWEdCXzd6T3NhVHFKcE56Qko1bUdUdkJWdWJ3bE90dEtwb2lHcUt5UUo4Rkc3Zw?oc=5",
-    "source": "ScreenRant",
-    "title": "Fallout Season 2's Clancy Brown Appearance Continues The Show's Best Casting Trend - ScreenRant",
-    "summary": "Fallout Season 2's Clancy Brown Appearance Continues The Show's Best Casting Trend ScreenRant",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "event: highlander_production (casting)",
-      "source age: 256.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "ff25d3e55f3b36394e57",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 66,
-        "event_type": "appearance"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "appearance",
-    "source_date": "Tue, 22 Aug 2023 07:00:00 GMT",
-    "captured": "2026-10-11T19:34:58Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEgtcl9WaHlYWjFpQTVSTjVSRTV2dFYxenhEajFsb1h1Qk5aV1c0YUtMMzcxTTdTSmtNMWFOcjF6NkRSdkl4czhVWnEtUnFBY1dOZk95TE1PUFVnSWZaNVRyalZfVm9jdUlhOENSYkxuSW1ObTVyVnh4Zjh0X2NFS2JPT0FjM2l0eUxr?oc=5",
-    "source": "ScreenRant",
-    "title": "Ahsoka Is Clancy Brown's Second Live-Action Star Wars Appearance (& You Won't Believe The First!) - ScreenRant",
-    "summary": "Ahsoka Is Clancy Brown's Second Live-Action Star Wars Appearance (& You Won't Believe The First!) ScreenRant",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "event: appearance (appearance)",
-      "source age: 1146.5 days"
-    ],
-    "score": 66,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "da738876d0c9bbb00e5e",
-    "entity_id": "celia_imrie",
-    "entity": "Celia Imrie",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "celia_imrie",
-        "name": "Celia Imrie",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "interview",
-    "source_date": "Sun, 11 Oct 2026 15:46:45 GMT",
-    "captured": "2026-10-11T19:34:58Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwTmhaWlFveWRkbGozeTFHUDQtWmVkQzA4TFdoNzFvVkFKQWhSc01vbFlJbjBjVlJwUkF1Q2VLdHZTUjZ3VXhNUllRYkZ3b2JqYVlZMl9QRExnQktOalZrWHJ6ZjdnUQ?oc=5",
-    "source": "TombRaiderChronicles",
-    "title": "CELIA IMRIE TALKS ABOUT HER ROLE IN AMAZON'S TOMB RAIDER SERIES - TombRaiderChronicles",
-    "summary": "CELIA IMRIE TALKS ABOUT HER ROLE IN AMAZON'S TOMB RAIDER SERIES TombRaiderChronicles",
-    "evidence": [
-      "matched entity: Celia Imrie",
-      "event: interview (talks about)",
-      "source age: 0.2 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "f4baa92aab616f348b52",
-    "entity_id": "dennis_berry",
-    "entity": "Dennis Berry",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "dennis_berry",
-        "name": "Dennis Berry",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Archangel",
-          "Avatar",
-          "Counterfeit, Part 2",
-          "Deadly Exposure",
-          "Deliverance",
-          "Eye For An Eye",
-          "Eye of the Beholder",
-          "Finale, Part 2",
-          "Highlander: The Raven",
-          "Indiscretions",
-          "Legacy",
-          "Methos",
-          "Not To Be",
-          "Nowhere to Run",
-          "One Minute to Midnight",
-          "Patient Number 7",
-          "Pharaoh's Daughter",
-          "Prophecy",
-          "Reasonable Doubt",
-          "Run For Your Life",
-          "Sins of the Father",
-          "Something Wicked",
-          "Testimony",
-          "The Colonel",
-          "The Innocent",
-          "The Lamb",
-          "The Return of Amanda",
-          "The Revolutionary",
-          "The Samurai",
-          "The Vampire",
-          "Through a Glass, Darkly",
-          "Till Death",
-          "Unusual Suspects"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Archangel",
-      "Avatar",
-      "Counterfeit, Part 2",
-      "Deadly Exposure",
-      "Deliverance",
-      "Eye For An Eye",
-      "Eye of the Beholder",
-      "Finale, Part 2",
-      "Highlander: The Raven",
-      "Indiscretions",
-      "Legacy",
-      "Methos",
-      "Not To Be",
-      "Nowhere to Run",
-      "One Minute to Midnight",
-      "Patient Number 7",
-      "Pharaoh's Daughter",
-      "Prophecy",
-      "Reasonable Doubt",
-      "Run For Your Life",
-      "Sins of the Father",
-      "Something Wicked",
-      "Testimony",
-      "The Colonel",
-      "The Innocent",
-      "The Lamb",
-      "The Return of Amanda",
-      "The Revolutionary",
-      "The Samurai",
-      "The Vampire",
-      "Through a Glass, Darkly",
-      "Till Death",
-      "Unusual Suspects"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 08 Oct 2022 07:00:00 GMT",
-    "captured": "2026-10-11T19:34:59Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JZC05OHFSWkNjUHBRajJNRFp2ajNkenFvdzBZb1JiWGl1MURkeUN0SDZ4T0lMbXNEcWdWdGN6RDM3T3JaeTRSbzdHd0dSOG9mSHktdEEtSXlKV3dqR3FTQXg2cU9ydnY5anc?oc=5",
-    "source": "www.peasleefuneralhome.com",
-    "title": "Dennis Berry Obituary Oct 8, 2022 - www.peasleefuneralhome.com",
-    "summary": "Dennis Berry Obituary Oct 8, 2022 www.peasleefuneralhome.com",
-    "evidence": [
-      "matched entity: Dennis Berry",
-      "event: death (obituary)",
-      "source age: 1464.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "4e9a869460d81a8e0708",
     "entity_id": "edge",
     "entity": "Edge",
@@ -52014,6 +51125,838 @@
       "source age: 427.7 days"
     ],
     "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "88f227fc9a0810ee901d",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 27 Dec 2023 08:00:00 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlg1d21vR3ZDV2F0Wk0xaER4S1RyRVlqQmdKeV9tVkp2VTVvNUdnRFRzWTR3X0ItZUZaT1ozUHFtb0JXYVFtM18wUUo0bENmMTZPczgyZHF6c0pkX3ZmOGo1Y21UQmlGQi1SYUR2X0lBOXliMjdCVUV2THoyTzE3dWJPU0Y3aVpHWTNoUGYyaG8xekNBVjJSbFBmdlo5anl1?oc=5",
+    "source": "The Post NZ",
+    "title": "Highlander II: One of the worst movies ever is set in a terrifying 2024 - The Post NZ",
+    "summary": "Highlander II: One of the worst movies ever is set in a terrifying 2024 The Post NZ",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 1067.6 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "1e8651145e5d0bbcfd21",
+    "entity_id": "don_douglas",
+    "entity": "Don Douglas",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "don_douglas",
+        "name": "Don Douglas",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 28 Feb 2023 07:07:30 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHlac1JJYkdhelN4RlNHTnB4MTlfYm9scVhHb3BXNjBYWVhDNU01c1VRRHVLVmdhRlJjcXg0ZW9xTkVOWVhvSUFHcmRSSXVfWFl0c0oyR3ZMUU9TSlFmVjJwQUQtLWNrdlpIOEJwYVBha2xtbXJqclFkNjh0aE1CZjNKSnpBTW83Njl1R3FpREx3Zw?oc=5",
+    "source": "Legacy",
+    "title": "Don Douglas Obituary (2016) - Brentwood Bay, BC - The Times Colonist - Legacy",
+    "summary": "Don Douglas Obituary (2016) - Brentwood Bay, BC - The Times Colonist Legacy",
+    "evidence": [
+      "matched entity: Don Douglas",
+      "event: death (obituary)",
+      "source age: 1369.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "4225a7362cd24b952a5e",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Fri, 27 Nov 2026 23:26:41 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGZLNkRPMEl2dlBTbjNxMUdnT2tWcms2TkF6ZGZZRk45dVhITExUNHJlRnB2eWVqaTFkN3Z3WVp3ZjVOUVV5cjNlc0lvZldTZTZLaHctUXNzdUV2RE5WMnV0ekQxYzlkUENzTC1MY2gtMWZ6YXZNcHVwaHZmRWxzTjlIUjJMTkJ1RlgxVE1NLWR6eEljQzc2Q1F2X20?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Texas edge Colin Simmons ruled out on pregame injury report - Yahoo Sports",
+    "summary": "Texas edge Colin Simmons ruled out on pregame injury report Yahoo Sports",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.9 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "cff95f51d50da407a2f4",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 28 Nov 2026 18:10:50 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BOFJFbFZFenNUcFFLaGFseUF0TVJUN0w3QzhkRURTMXV6TjR3aXRtelhBV0FoTENVZjF3Y1BPU3Y3SHRmRGQtYV8tNHVYalg0am8zWmlsRmJDdHpy?oc=5",
+    "source": "https://www.jeffcoattrant.com/",
+    "title": "Obituary for Dena Denney Edge - https://www.jeffcoattrant.com/",
+    "summary": "Obituary for Dena Denney Edge https://www.jeffcoattrant.com/",
+    "evidence": [
+      "matched entity: Edge",
+      "event: death (obituary)",
+      "source age: 0.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "ce5c319e29f87f172582",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Fri, 27 Nov 2026 23:26:41 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2V3bldRZ3JIc04xcUdPM0FNSnVDd2tWQmk1MkNlMTdZSldmbTNIMTJaaUt4SWJyZmx2NVVHLVVwdWl5Q1kzTFJ3SU1UTGh5TmVqLTdid2l0RFJyRmdHZ29xbkhtbUVGZkswNmVEd2kzYWdpM0l3R0FwRFFyYlE4NlFoczJtckNwVmlaQ0lmMEQyOURtaFpaM21yLURiUDJqY2JhUjVhS0MweXd5RnVjU0p5YUVQaFByNDQzWmlEV1AxNEE?oc=5",
+    "source": "Burnt Orange Nation",
+    "title": "Texas edge Colin Simmons ruled out on pregame injury report - Burnt Orange Nation",
+    "summary": "Texas edge Colin Simmons ruled out on pregame injury report Burnt Orange Nation",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.9 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "ba50952669623ae7c67e",
+    "entity_id": "elizabeth_baxter",
+    "entity": "Elizabeth Baxter",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "elizabeth_baxter",
+        "name": "Elizabeth Baxter",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Bless the Child",
+          "Eye For An Eye",
+          "Legacy",
+          "Reasonable Doubt",
+          "Reunion",
+          "Saving Grace"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Bless the Child",
+      "Eye For An Eye",
+      "Legacy",
+      "Reasonable Doubt",
+      "Reunion",
+      "Saving Grace"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 21 Dec 2023 08:00:00 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUU5sVEtYTjMyX2Y5eVN1X3gyU0RyNUc1YkwtX1AzNlhIZ1ZTZ3NGMlMzMjNvbFJqamZwamw5VUNzeGFfN3hPSXhUdzloUURmbDFsb0x5Q3lObHl4TVVKQUJkR0k2ZmNNYWVWYlVRZWJHUXB1U0NzdU50Z1lqLTZ6a0NKSEI4WERJTWp2Y2dOZG1sRjZmZUdN?oc=5",
+    "source": "MLive.com",
+    "title": "Elizabeth Baxter Obituary (2023) - Grand Rapids, MI - MLive.com",
+    "summary": "Elizabeth Baxter Obituary (2023) - Grand Rapids, MI MLive.com",
+    "evidence": [
+      "matched entity: Elizabeth Baxter",
+      "event: death (obituary)",
+      "source age: 1073.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "7e005d64f9e1c74369aa",
+    "entity_id": "elizabeth_baxter",
+    "entity": "Elizabeth Baxter",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "elizabeth_baxter",
+        "name": "Elizabeth Baxter",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Bless the Child",
+          "Eye For An Eye",
+          "Legacy",
+          "Reasonable Doubt",
+          "Reunion",
+          "Saving Grace"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Bless the Child",
+      "Eye For An Eye",
+      "Legacy",
+      "Reasonable Doubt",
+      "Reunion",
+      "Saving Grace"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 23 Jun 2018 07:00:00 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lYWJVQkRYTGpLSDFfYW9rU2pQSWVVejdKSEp6LWRpalVYMndLYVAyWldPR3MtSThqN1VSWlVFeXo1Q0JIOXFQaVhUclpvZ2pTa1VPdmRCZllSTzZILVEtenVFNlJyWUNnSjFrWFRiaEQzNmRHaEE?oc=5",
+    "source": "Stoudenmire-Dowling Funeral Home",
+    "title": "Emma Elizabeth Baxter Stover Obituary Jun 23, 2018 - Stoudenmire-Dowling Funeral Home",
+    "summary": "Emma Elizabeth Baxter Stover Obituary Jun 23, 2018 Stoudenmire-Dowling Funeral Home",
+    "evidence": [
+      "matched entity: Elizabeth Baxter",
+      "event: death (obituary)",
+      "source age: 3080.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "9e44ef8ffda38671f30b",
+    "entity_id": "james_bruce",
+    "entity": "James Bruce",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_bruce",
+        "name": "James Bruce",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Haunted",
+          "The Messenger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Haunted",
+      "The Messenger"
+    ],
+    "event_type": "death",
+    "source_date": "Mon, 09 Nov 2026 08:00:00 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlhCZHFqRUhYNDdGVDVKVTJNaElIX244TTNublNUZnBaT2VlWHN1RUgyc2tqSy1Sa2NMX2I3dlhZNEZfcHRhQVJLQnBOR0R4M3BITTI3c0cyaVg4Yk4zQjhVeW9YY29HZjJweGFkdExMT3JUU25LbjlZdGJ2RDgyQnZKUQ?oc=5",
+    "source": "Legacy obituary",
+    "title": "James Bruce Thompson Obituary (2026) - Jacksonville, FL - Crevasse's Simple Cremation - Jacksonville - Legacy obituary",
+    "summary": "James Bruce Thompson Obituary (2026) - Jacksonville, FL - Crevasse's Simple Cremation - Jacksonville Legacy obituary",
+    "evidence": [
+      "matched entity: James Bruce",
+      "event: death (obituary)",
+      "source age: 19.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "39844ed8b55d3ff8debc",
+    "entity_id": "james_bruce",
+    "entity": "James Bruce",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_bruce",
+        "name": "James Bruce",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Haunted",
+          "The Messenger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Haunted",
+      "The Messenger"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 11 May 2024 01:22:32 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EUkozY0ctYXdJRDI2cGtHYUpxOVV5eHJKaUhuUXp4UjhXOFo2UWxMYl9PSl9oZTBYYzlCNmhpS0pxSFM1ZFZSekZaOUx6TUJZZzlXZW5CSUFRU0NNUUFYRVlLZmlxdkdm?oc=5",
+    "source": "Cravens-Shires Funeral Home",
+    "title": "James Bruce Patterson Obituary Jul 22, 2023 - Cravens-Shires Funeral Home",
+    "summary": "James Bruce Patterson Obituary Jul 22, 2023 Cravens-Shires Funeral Home",
+    "evidence": [
+      "matched entity: James Bruce",
+      "event: death (obituary)",
+      "source age: 931.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "ae9d8b3f348a00e423d4",
+    "entity_id": "james_thorpe",
+    "entity": "James Thorpe",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_thorpe",
+        "name": "James Thorpe",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Deadly Exposure",
+          "Diplomatic Immunity",
+          "Indiscretions",
+          "Money No Object",
+          "Sins of the Father",
+          "The Modern Prometheus",
+          "The Valkyrie",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Deadly Exposure",
+      "Diplomatic Immunity",
+      "Indiscretions",
+      "Money No Object",
+      "Sins of the Father",
+      "The Modern Prometheus",
+      "The Valkyrie",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Mon, 01 Jun 2026 07:00:00 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LQnFpVHVMVDByQWtTei1GaHRGYmZlczk2a1FKX1R5YTJVS3R4aERJZzQ3TnVlakFTeUVwN3NaUS1Tdnp4R3ZPN3oxSWxBUkI2TVBNVVRXXzFOVlFfaE5HdXpqbnFsMk1Rcm1LZEVKRmU1RjdNTTFV?oc=5",
+    "source": "Tribute Archive",
+    "title": "Carl James Thorpe Obituary | Plis Funeral Home, Inc | Marcellus, NY - Tribute Archive",
+    "summary": "Carl James Thorpe Obituary | Plis Funeral Home, Inc | Marcellus, NY Tribute Archive",
+    "evidence": [
+      "matched entity: James Thorpe",
+      "event: death (obituary)",
+      "source age: 180.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "4335a3f52b42e6222f9a",
+    "entity_id": "james_thorpe",
+    "entity": "James Thorpe",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_thorpe",
+        "name": "James Thorpe",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Deadly Exposure",
+          "Diplomatic Immunity",
+          "Indiscretions",
+          "Money No Object",
+          "Sins of the Father",
+          "The Modern Prometheus",
+          "The Valkyrie",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Deadly Exposure",
+      "Diplomatic Immunity",
+      "Indiscretions",
+      "Money No Object",
+      "Sins of the Father",
+      "The Modern Prometheus",
+      "The Valkyrie",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Mon, 12 Apr 2021 00:01:50 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUC1LQXdzR000WTZWYm0yLW1UaGdBZDFhRDM0LXVlZ0p2RWZlSGVPdV9VR0lmS1NJbWRxcnBJeGZrSURvUXNMMUlBVTh3NVdJbFZ5azF4QjJjY0RHeGR1Rjl3RG8telgwRFZ5bnVqaHY1SWc5clJDT1RVM0t1ZnhESU1lMA?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "James Thorpe Obituary (2007) - Alliance, OH - Cassaday-Turkle-Christian Funeral & Cremation Service - Legacy | Obituary",
+    "summary": "James Thorpe Obituary (2007) - Alliance, OH - Cassaday-Turkle-Christian Funeral & Cremation Service Legacy | Obituary",
+    "evidence": [
+      "matched entity: James Thorpe",
+      "event: death (obituary)",
+      "source age: 2056.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "a3d9e2f584e3600d4e8a",
+    "entity_id": "james_thorpe",
+    "entity": "James Thorpe",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_thorpe",
+        "name": "James Thorpe",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Deadly Exposure",
+          "Diplomatic Immunity",
+          "Indiscretions",
+          "Money No Object",
+          "Sins of the Father",
+          "The Modern Prometheus",
+          "The Valkyrie",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Deadly Exposure",
+      "Diplomatic Immunity",
+      "Indiscretions",
+      "Money No Object",
+      "Sins of the Father",
+      "The Modern Prometheus",
+      "The Valkyrie",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 07 Feb 2023 17:13:03 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTlBGcnBwY3p3R1JwY3praUpUX2k5M1Y0a1RHQ1JQdnBtdjVwYW91TVhfNUgxb296RVd2LVBCeHJQVDVfZzRlcXhDZ2czV1VaTjRHajg1T0dKLTBiYUFCTmYyWjQwd0gwd2F0RTg5VnRUQjhfeWhlTms0eVhqeVJqejB1aU90eEVfLWlBOXZHNUZibzJRYnotd0VhaWd2QQ?oc=5",
+    "source": "Legacy obituary",
+    "title": "James THORPE Obituary (2016) - Whanganui Chronicle - Legacy obituary",
+    "summary": "James THORPE Obituary (2016) - Whanganui Chronicle Legacy obituary",
+    "evidence": [
+      "matched entity: James Thorpe",
+      "event: death (obituary)",
+      "source age: 1390.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "2f3280c8356effe301b2",
+    "entity_id": "james_thorpe",
+    "entity": "James Thorpe",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_thorpe",
+        "name": "James Thorpe",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Deadly Exposure",
+          "Diplomatic Immunity",
+          "Indiscretions",
+          "Money No Object",
+          "Sins of the Father",
+          "The Modern Prometheus",
+          "The Valkyrie",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Deadly Exposure",
+      "Diplomatic Immunity",
+      "Indiscretions",
+      "Money No Object",
+      "Sins of the Father",
+      "The Modern Prometheus",
+      "The Valkyrie",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 20 Nov 2008 08:00:00 GMT",
+    "captured": "2026-11-28T22:09:53Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0k5MXVkejc3aU43TUFuc0tHbUhoaENkMmlncEZ5OWNaZVFtNFpNaFpZY3hOSXBGMDRfWFMyb1Y5V213a21tY3Y5TENvVU0zNVZ2SE1tRDhCSlhPZjQ2eEdQNFV3VzhmREhBUG5wM3R0cWhlUENoMU9OaFV4ZDBXVktfV0VQOHpC?oc=5",
+    "source": "Legacy obituary",
+    "title": "James Thorpe Obituary (2008) - Allentown, PA - Morning Call - Legacy obituary",
+    "summary": "James Thorpe Obituary (2008) - Allentown, PA - Morning Call Legacy obituary",
+    "evidence": [
+      "matched entity: James Thorpe",
+      "event: death (obituary)",
+      "source age: 6582.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "467860523901f46ffb3b",
+    "entity_id": "scott_mcneil",
+    "entity": "Scott McNeil",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "scott_mcneil",
+        "name": "Scott McNeil",
+        "kind": "person",
+        "roles": [
+          "voice actor"
+        ],
+        "franchise_titles": [
+          "Highlander: The Search for Vengeance"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "voice actor"
+    ],
+    "franchise_titles": [
+      "Highlander: The Search for Vengeance"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 17 May 2012 07:00:00 GMT",
+    "captured": "2026-11-28T22:09:54Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQkx0bmFKSldSLUxSNzBKaXBOQ2dWRWZxbzhTb1ppU19WVGdEVVZqVkgwd05NbTZYb0d6emhGQ2xZbXdDUThpSUxPcjFia1BYWUxIM0pfRGJ1Y3ZoMHZicjQ2QkdSMVdIRUZqaHYxaXpleDY5cVpzSU9rZnFxQ1N4S2d5YXRhOTNGS0o2Y0U0bnM4ZjZtdEE?oc=5",
+    "source": "Legacy",
+    "title": "Scott Mcneil Obituary (2012) - Milton Keynes Citizen - Legacy",
+    "summary": "Scott Mcneil Obituary (2012) - Milton Keynes Citizen Legacy",
+    "evidence": [
+      "matched entity: Scott McNeil",
+      "event: death (obituary)",
+      "source age: 5308.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "8ea73e2eaec2862d9f9f",
+    "entity_id": "virginia_madsen",
+    "entity": "Virginia Madsen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "virginia_madsen",
+        "name": "Virginia Madsen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "legal",
+    "source_date": "Wed, 11 Nov 2026 08:00:00 GMT",
+    "captured": "2026-11-28T22:09:54Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjJNVnJaakNxVTFaQ3hSdVZTQnBTb2V2dG5SMzkxcVNmRkU2S3k5c1VVUFU4TnJvWkZsQ0ctNkg2Sm92aEhSZG1XWWZNcHpMREFnd2U2TS1Xd2d2eWc4cFRzcE1GWllvcXVfM1hCS2xRb0k3ZHFYeEJScllZM2VNelQxZnJLNVdVcUFwRzRwdnRmenZlSnZ6ZFRKTVdJZGhPZDFaSU1GOE9OVmwxWXpSYnVNVXc?oc=5",
+    "source": "Daily Mail",
+    "title": "Virginia Madsen's son appears in court after alleged fatal hit-and-run - Daily Mail",
+    "summary": "Virginia Madsen's son appears in court after alleged fatal hit-and-run Daily Mail",
+    "evidence": [
+      "matched entity: Virginia Madsen",
+      "event: legal (court)",
+      "source age: 17.6 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "8164149f5ec977da0fad",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Sun, 01 Jul 2007 07:00:00 GMT",
+    "captured": "2026-11-28T22:09:54Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV0I0eWFnSjYyejR4NjdGbzVoWmxtTHhXN3V0RE0xLS10eDIwMm1WcVZVYU9LTU1xSy1iMFdXb3dseHQ0R2VSOEZSbFB3c3RHdEFEWGN0VTAyczdrbDVmeDYxX21NY0doX0VYYlRxckV2NVY4dVdnVkpCNldBSFQ1b0dtUjNLQQ?oc=5",
+    "source": "www.empireonline.com",
+    "title": "Highlander: Search For Vengeance Review - www.empireonline.com",
+    "summary": "Highlander: Search For Vengeance Review www.empireonline.com",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 7090.6 days"
+    ],
+    "score": 70,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

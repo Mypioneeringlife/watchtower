@@ -1,193 +1,5 @@
 [
   {
-    "id": "98ab22da5c801c19ec9e",
-    "entity_id": "donnie_yen",
-    "entity": "Donnie Yen",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "donnie_yen",
-        "name": "Donnie Yen",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 02 Mar 2026 00:54:07 GMT",
-    "captured": "2026-10-12T22:31:10Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSOXFhUHh5OUUxN2JUcE8xTDZqZTNQLWhMRWRneFBxXzZXaGQ2S0UtcGJhbzgyaEFSMTczSjRGT19ZRWEweUhPejdnek82OGkzcmc?oc=5",
-    "source": "IMDb",
-    "title": "Ip Man 5 Has A Major Donnie Yen Challenge To Overcome - But It's Not His Character Being Dead - IMDb",
-    "summary": "Ip Man 5 Has A Major Donnie Yen Challenge To Overcome - But It's Not His Character Being Dead IMDb",
-    "evidence": [
-      "matched entity: Donnie Yen",
-      "event: death (dead)",
-      "source age: 224.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "5f9fcd1a596e01246dec",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Mon, 12 Oct 2026 13:00:00 GMT",
-    "captured": "2026-10-12T22:31:10Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaF9nOC15YzNYVm1VbGtHZVJ4OUNIdG5nNEVjX3BjUF9mQlAyb092cGxwOG9UMzRzdHpFN3BTUzZwOXd4OFJwNF9EbmJ0TG5mcG1YLTlGMG8tOTFXVUE0bFVWNktJNzlSR1p5UmxKc3lwTm5VdkQ4OUxxWkptTHJRNnN2TmhtalBwUHVFY21wY3dpODJPcjBwa1AxWllZc1lpM2Z0M25JVzRadlpkLXlCQVVzaXFFZm9PQmR0eg?oc=5",
-    "source": "Engadget",
-    "title": "Google's Sleek New Fitbit Edge Is Packed With Health Features And A Replaceable Battery - Engadget",
-    "summary": "Google's Sleek New Fitbit Edge Is Packed With Health Features And A Replaceable Battery Engadget",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (health)",
-      "source age: 0.4 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "cc4e96992999d9234fe2",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Mon, 12 Oct 2026 17:00:00 GMT",
-    "captured": "2026-10-12T22:31:10Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNazF6T0luMFVsLVE1V2NiNm1WN2x0WllXTktoc2xlUmxVOU1laGJiNjVubE9BRW5FZklZYWY2amRwX0NnVEQ4UlJQUTNKSk5YYzl5NDYtWjhmRDB3enJLYllUa2hIWVNsVWk2dlY0bWpSemdYV1ZSZU91RlA0YmtfZUxxZ1h4Z3dlZUhDTUpiNno1TVgtY2FmdV9HRGFvcUYzZjhJWHgyT2JRQ2VQeDZkcTZFRTdGVnRhcU9qOTVoUmo0dUdNWkFDbXJR?oc=5",
-    "source": "Fierce Healthcare",
-    "title": "Google unveils new Fitbit Edge tracker as tech giant expands health monitoring ambitions - Fierce Healthcare",
-    "summary": "Google unveils new Fitbit Edge tracker as tech giant expands health monitoring ambitions Fierce Healthcare",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (health)",
-      "source age: 0.2 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "d2403cf4b0f3d083ca78",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 52,
-        "event_type": "new_project"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "new_project",
-    "source_date": "Mon, 12 Oct 2026 14:47:35 GMT",
-    "captured": "2026-10-12T22:31:10Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd1ctenZVMXhUOHR5aVB4UkFKX29JRnpVaVBjeEhlRDRETmhBZFBCY3lTa0o4VVY0UG1NVC16T2VIWVZLQ1NER2lwSXgzbFJFMUF6LWNib2lVa1JPSEhoR24yLXYyUWZ1NEZpVGlCTWF0VmZYSDBPc1hvTm5FZlpLT3lRaEJ0N2ZXRFlTRUpOVGdGbWI1aDM1cm5zUDlQOXE5UzdCZHB6dWRMVzg?oc=5",
-    "source": "DC Rainmaker",
-    "title": "Fitbit Edge Announced: Everything You Need to Know! - DC Rainmaker",
-    "summary": "Fitbit Edge Announced: Everything You Need to Know! DC Rainmaker",
-    "evidence": [
-      "matched entity: Edge",
-      "event: new_project (announced)",
-      "source age: 0.3 days"
-    ],
-    "score": 52,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
     "id": "fc258a3ceba9aaec93be",
     "entity_id": "edge",
     "entity": "Edge",
@@ -51962,6 +51774,240 @@
       "source age: 592.6 days"
     ],
     "score": 54,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "d34a4610263fd68dcfdf",
+    "entity_id": "chad_stahelski",
+    "entity": "Chad Stahelski",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "chad_stahelski",
+        "name": "Chad Stahelski",
+        "kind": "person",
+        "roles": [
+          "reboot director"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 74,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot director"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Thu, 29 Jan 2026 08:00:00 GMT",
+    "captured": "2026-12-01T04:55:45Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEV0TW55bTkzZWtrUUdvbktvVVdjcC1sR0ZSMDZPU2RVYTJXTFlUV29yODZtdDlkSUVvLXRmcGEwSmxvLWtHNWhidTlQU1AzTWc4TjQyZUtTVlIweVc4WllhUWowM3FpeFRVZU5GS2pST05hbUF2YXVKMXhNa3E0MXJsLWxIVUZocXRxTkFNN0lOaDdDSVN6WHMtY1JxT09yMEZmWnVsVTJZeDJGNzJ3dWVHZHZKQQ?oc=5",
+    "source": "Spicy Pulp",
+    "title": "There Can Be Only Cavill: Henry Cavill Goes Immortal in Chad Stahelski’s Highlander - Spicy Pulp",
+    "summary": "There Can Be Only Cavill: Henry Cavill Goes Immortal in Chad Stahelski’s Highlander Spicy Pulp",
+    "evidence": [
+      "matched entity: Chad Stahelski",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Henry Cavill (74)",
+      "also matched: Highlander (74)",
+      "source age: 305.9 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "4833a44496604d969f8c",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Thu, 23 Apr 2026 07:00:00 GMT",
+    "captured": "2026-12-01T04:55:45Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Mek1UbVhpS0lFd25kT2YtNTdJU3RacUIxSVZDU29GdDlldmpESWhPc2JnZGNOTVRtOEZFS21mQU9zZkU1c2JVc2R5eWNIMFJWNWtKT01zemt1emljYTVQNVpqVVFBQ3RYVUhPaGVicWxXUQ?oc=5",
+    "source": "MovieWeb",
+    "title": "Henry Cavill Marches to War in New Look at Long-Awaited 'Highlander' Reboot - MovieWeb",
+    "summary": "Henry Cavill Marches to War in New Look at Long-Awaited 'Highlander' Reboot MovieWeb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Highlander (100)",
+      "source age: 221.9 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "c7cf9d3153f4b5d994f5",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 30 Nov 2026 18:00:00 GMT",
+    "captured": "2026-12-01T04:55:45Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTlBvZ2d1dG4tcC1tWFc3NzRRME1Bd3ZmRUhuMEhCd1BGTzRBV0NDVEdMaXQ1VTBLbWtSZkcyTThtWndGRHFZSnExMEJ6NENsc2xua291cFg1RHcwRk1iOFlSQ3Y5bXdGZkc4QXhYWHozLWxoNjY2MXY0UUM5Nmh1NE1UdzFnM05jTmYxMHVna1AzNVRibGdqa3JUamRvRzNZOXpJZUlXSTdwdzhhYkRnQg?oc=5",
+    "source": "IGN",
+    "title": "Voltron: First Look at the Live-Action Movie With Henry Cavill and Sterling K. Brown - IGN",
+    "summary": "Voltron: First Look at the Live-Action Movie With Henry Cavill and Sterling K. Brown IGN Henry Cavill Officially Returns in First Look at His ‘Voltron’ Movie Collider ‘This Looks Awful’: Henry Cavill Voltron Movie’s First Look Is Being Torn Apart by Fans Yahoo Henry Cavill Wears a Crown in the First Look at Amazon’s ‘Voltron’ as the Trailer Arrives IMDb ‘Voltron’ First Look: Henry Cavill & Sterling K. Brown Star In Prime Video’s Live-Action ’80s Anime Adaptation The Playlist Henry Cavill Transforms in Epic First Look at '80s Sci-Fi Action Reboot From Prime Video MovieWeb First Look at Henry Cavill's 'Voltron' Officially Reveals the Live-Action Sci-Fi Epic Polygon.com Prime Video Reveals First Look at Henry Cavill in Reboot of a 42-Year-Old Sci-Fi Classic Comic Book Resources First Photos: Henry Cavill In \"Voltron\" Dark Horizons",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.5 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "7146d4d9c9230af277fe",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 24 Aug 2015 07:00:00 GMT",
+    "captured": "2026-12-01T04:55:45Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52cjNvS0JpOWpULXZDTTE3bUdDZTQ0QXZzWXRFZWczelZld3NUWkZSWUxQOEpwSzhNdlgzV1duYlV1MTZORURrWU1LUXlldnN0MjVUOEdiNWNoLVZZbG5STTFJalplV0hf?oc=5",
+    "source": "AIPT",
+    "title": "Highlander (1986) Review - AIPT",
+    "summary": "Highlander (1986) Review AIPT",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 4116.9 days"
+    ],
+    "score": 70,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

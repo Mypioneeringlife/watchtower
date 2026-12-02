@@ -1,1124 +1,5 @@
 [
   {
-    "id": "85e8b04d34c3b1bfb023",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 13 Oct 2026 18:05:00 GMT",
-    "captured": "2026-10-13T20:42:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUV91UGNnT0VJSmpYdlhxUjRPb1gycTlpRFczbkVYU1R2Rm53V2hCX2dCVGc1ZTRyZnpKYUEyWUYyenV0RFNyREU4Y1prNUd4UjRjVkI0c1MwYlRuRFhQYkRSdWJlbGZhbGVWZGJDZ0haczQyN2RWb241WVBLdzRqVmRDajB3bnJ0WlpTR2xVTkt3SGdla05xeFV3M1prZDI2SW5nbzYtZ2NTbE5EOFZDeWttQ2pHTXRGU0NmOFhDclB1NnZwYW04UzdIWDY1Zw?oc=5",
-    "source": "Spectrum News 13",
-    "title": "SeaWorld’s Mako tem­porarily closed following deadly incident at Six Flags Over Georgia - Spectrum News 13",
-    "summary": "SeaWorld’s Mako tem­porarily closed following deadly incident at Six Flags Over Georgia Spectrum News 13",
-    "evidence": [
-      "matched entity: Mako",
-      "event: death (dead)",
-      "source age: 0.1 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "3d3043db694fb1ad8907",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 13 Oct 2026 19:02:53 GMT",
-    "captured": "2026-10-13T20:42:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGl6WkQ0eGRfV0F5VE9ycHJoYlloMkVmUUxCTHdfRTFLb2U1cnphZlg3cVVuZHdIWnRqQTExRGhGR3g5T0g5REJMall2bnJWa3JKNlRNcnZwVHJDay0xb1RJSnNPUmxoQkdkWVZSdGpCREJvZEI2MDhQRE1qaU5pTW13UTNkZUs4dXNGYjZDRHBmWk9MN1E5TldmLWpyd1RfcWotQmZ1dWt2Ty1sQ2pzRQ?oc=5",
-    "source": "FOX 35 Orlando",
-    "title": "SeaWorld Orlando temporarily closes Mako after Six Flags Georgia coaster death - FOX 35 Orlando",
-    "summary": "SeaWorld Orlando temporarily closes Mako after Six Flags Georgia coaster death FOX 35 Orlando",
-    "evidence": [
-      "matched entity: Mako",
-      "event: death (death)",
-      "source age: 0.1 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "3046e73f5350c8d9bfcd",
-    "entity_id": "mario_van_peebles",
-    "entity": "Mario Van Peebles",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mario_van_peebles",
-        "name": "Mario Van Peebles",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 60,
-        "event_type": "appearance"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "appearance",
-    "source_date": "Tue, 12 May 2026 07:00:00 GMT",
-    "captured": "2026-10-13T20:42:36Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFJWcWtKMEVaMWN6TjhMRHBRRFJqWG5Yc1pVWk05THNSMlpGRkI0WUFGY21mN3lKNnd2bjBMRmdUUUFvOEExM3k0aXdNR0N2UXV2VERQcUs5OEY0SEFla19OaURaOGNSSUxNNjlSQ0RtejBpNVB2UV8td3ZNbkhWY3l1UGdRcWtkcDgwNUdKVG5kQVdMZVVudjdVRkpxRXRRV0otS05hbmlMbUpRNWNmX3JsN1pxYy1iTGRpSzVKRmVxUQ?oc=5",
-    "source": "EBONY Magazine",
-    "title": "ABFF 30th Anniversary: Debbie Allen & Mario Van Peebles Lead Panel - EBONY Magazine",
-    "summary": "ABFF 30th Anniversary: Debbie Allen & Mario Van Peebles Lead Panel EBONY Magazine",
-    "evidence": [
-      "matched entity: Mario Van Peebles",
-      "event: appearance (panel)",
-      "source age: 154.6 days"
-    ],
-    "score": 60,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "30836fba2f3c067b19b5",
-    "entity_id": "ray_austin",
-    "entity": "Ray Austin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "ray_austin",
-        "name": "Ray Austin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Deadly Medicine",
-          "Eyewitness",
-          "For Evil's Sake",
-          "Revenge Is Sweet",
-          "Saving Grace"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Deadly Medicine",
-      "Eyewitness",
-      "For Evil's Sake",
-      "Revenge Is Sweet",
-      "Saving Grace"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 06 Dec 2024 08:00:00 GMT",
-    "captured": "2026-10-13T20:42:36Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oTHU2dlpqeVlXT2NVNm1MZ29RT0gzVEtBbWp3cmR0a3FYd2wzd3A1dE8tWkNQaVRLUEJQaTdDa21RWlBPRGttZnJfTzU1SUpaVWZZckJLTTctODJ5N3kwTVhnTHVlQQ?oc=5",
-    "source": "Dove-Sharp & Rudicel Funeral Home",
-    "title": "Obituary for Ray Austin Kessinger - Dove-Sharp & Rudicel Funeral Home",
-    "summary": "Obituary for Ray Austin Kessinger Dove-Sharp & Rudicel Funeral Home",
-    "evidence": [
-      "matched entity: Ray Austin",
-      "event: death (obituary)",
-      "source age: 676.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "9bf174f24141eeed8b53",
-    "entity_id": "ray_austin",
-    "entity": "Ray Austin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "ray_austin",
-        "name": "Ray Austin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Deadly Medicine",
-          "Eyewitness",
-          "For Evil's Sake",
-          "Revenge Is Sweet",
-          "Saving Grace"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Deadly Medicine",
-      "Eyewitness",
-      "For Evil's Sake",
-      "Revenge Is Sweet",
-      "Saving Grace"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 31 Oct 2022 07:00:00 GMT",
-    "captured": "2026-10-13T20:42:36Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wa1BxZ0lzckNQZnVwRTRmbWhqM3A3MThWMmRlU19XMGFYWUlwbmlnU01sMUhDTFVUQmZNY29qZGVxTkFqM2g4N3VhaEx4VmUwMEZqbnR2QVBUVUx6ZXRpSFV2WlZqczg?oc=5",
-    "source": "Pierce Funeral Home",
-    "title": "Charles Ray Austin Jr. - View Obituary & Service Information - Pierce Funeral Home",
-    "summary": "Charles Ray Austin Jr. - View Obituary & Service Information Pierce Funeral Home",
-    "evidence": [
-      "matched entity: Ray Austin",
-      "event: death (obituary)",
-      "source age: 1443.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "eaf8902b9757208a9666",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 06 Aug 2024 07:00:00 GMT",
-    "captured": "2026-10-13T20:42:36Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUhueVExclJhaTJpN0JkN2s0emdZOWEtYWhIdHJnd18xZkhkWF9GZkNWSWV3UlN0TTR3RmlsbVUwaU9Sbk44VGd3a2RfZXNQd0Y5R3ZJbnVtYlo0RDI4Y2drZUhWUjJZQ3Nzakdzc3RvbEVXVUJxcGFHWnlaS1hPaDFXemRHb19MdlRfZ1pwMll0V3VzdEhBWFQ0YUozdVl1cUd3?oc=5",
-    "source": "Dallas News",
-    "title": "Richard Martin Obituary (1935 - 2023) - Dallas News",
-    "summary": "Richard Martin Obituary (1935 - 2023) Dallas News",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 798.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "15d2c6f4705a3c508eb0",
-    "entity_id": "terry_nelson",
-    "entity": "Terry Nelson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "terry_nelson",
-        "name": "Terry Nelson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "The Road Not Taken"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "The Road Not Taken"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 27 Jan 2026 08:00:00 GMT",
-    "captured": "2026-10-13T20:42:36Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPblUzT3JEMy1OX29BSE9mYm82S3dRV2tyVGdmYnJlSXBPOGRpcnlzbG94bEdmeHljVXhqOVc1LTZBTmJDR192TzBLQk05WVhWVllYMUpiTTI3NFczMkJncGpJajhoMlhsQTJvdGlob0poZF9tUW5IZzI3bml3MGx5bzQ4NTBTS2Q1OU0xanVn?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Terry Nelson Obituary (1931 - 2026) - Athens, GA - Marietta Daily Journal - Legacy | Obituary",
-    "summary": "Terry Nelson Obituary (1931 - 2026) - Athens, GA - Marietta Daily Journal Legacy | Obituary",
-    "evidence": [
-      "matched entity: Terry Nelson",
-      "event: death (obituary)",
-      "source age: 259.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "71eb52ac4b4d2715bd9b",
-    "entity_id": "terry_nelson",
-    "entity": "Terry Nelson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "terry_nelson",
-        "name": "Terry Nelson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "The Road Not Taken"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "The Road Not Taken"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 04 Feb 2023 08:00:00 GMT",
-    "captured": "2026-10-13T20:42:36Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44MUZNZ3UxWHNVRnNwVlNqQVd6dDFvSUlSUVBrSW5vYjBBTmR5ampWd3BkbFp4N0RnOE1Fbk5WRHNmb1VBeU5USEt2SVJyakFWR1ZTSnpKSlExbm9GNDdtczdnSDZGZ01uck9xZ1o2X1dyTEdYbmc?oc=5",
-    "source": "Star Tribune",
-    "title": "Terry Nelson Obituary | 2025 - 2023 - Star Tribune",
-    "summary": "Terry Nelson Obituary | 2025 - 2023 Star Tribune",
-    "evidence": [
-      "matched entity: Terry Nelson",
-      "event: death (obituary)",
-      "source age: 1347.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "088a6b1358b13709f28d",
-    "entity_id": "thekla_reuten",
-    "entity": "Thekla Reuten",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "thekla_reuten",
-        "name": "Thekla Reuten",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Source"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: The Source"
-    ],
-    "event_type": "interview",
-    "source_date": "Sat, 28 Aug 2010 07:00:00 GMT",
-    "captured": "2026-10-13T20:42:36Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWjRYaGt3RExNR2hTaDZEUWxFMVBPUlozOFY2T2xMcnpncGZDY21BMDQzcVBBdm84SG1HVnVMQVI4dzlxazdhRzB1elpLRmFOZHNqbWpvclhOOWhqYklBTGlB?oc=5",
-    "source": "YouTube",
-    "title": "Interview with Thekla Reuten on The American - YouTube",
-    "summary": "Interview with Thekla Reuten on The American YouTube",
-    "evidence": [
-      "matched entity: Thekla Reuten",
-      "event: interview (interview)",
-      "source age: 5890.6 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "c473ffa53f265e770e72",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 78,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Tue, 13 Oct 2026 21:34:32 GMT",
-    "captured": "2026-10-13T23:49:34Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tWE0zWGE1dDhjaW9LOURXUndCdWVFZHl4LWxkZ1FZNlZMcGtYLTRtVjRCR2g4TlAyZG9kb2ItN2dwQWN1UW8zajJUTUJjMXZWRjBPSlE2SGtqVVVuTVBqYjVpVUFVdzA?oc=5",
-    "source": "IMDb",
-    "title": "Henry Cavill's New Sci-fi Streaming Series Sets Carrie Reboot Creator to Direct - IMDb",
-    "summary": "Henry Cavill's New Sci-fi Streaming Series Sets Carrie Reboot Creator to Direct IMDb",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "context: reboot",
-      "event: highlander_production (reboot)",
-      "source age: 0.1 days"
-    ],
-    "score": 78,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "eeb077ce871b42bc4a56",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 78,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Tue, 17 Feb 2026 08:00:00 GMT",
-    "captured": "2026-10-13T23:49:34Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcDJIR1h0OHFoUjFtQ3BTZkVSVWVUSU1vb05KQVpGb0JWeG5pNE5hMkFudnk4Ym92UnRuVEgxdk94aF9ibWc2Ym9GTjREaTZRM1NDNEZuSngyVG5GNFFFZ0FyQlBKNjJENW9YTkhPV2t3VE1zZC1LMEZMNlYxRnhFZ1l1ZGx1bkptVHoyVWVTdGg0VldLX3JTQ2E2dWlCbWZQdkE?oc=5",
-    "source": "Entertainment Weekly",
-    "title": "'A Knight of the Seven Kingdoms' star debunks Henry Cavill casting speculation - Entertainment Weekly",
-    "summary": "'A Knight of the Seven Kingdoms' star debunks Henry Cavill casting speculation Entertainment Weekly",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "context: casting",
-      "event: highlander_production (casting)",
-      "source age: 238.7 days"
-    ],
-    "score": 78,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "8502505a028b8e703af3",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Mon, 23 Dec 2024 03:59:35 GMT",
-    "captured": "2026-10-14T19:25:42Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FZmNHTjdKbXJraVUyOTl1Q3BhallMTXpUNzVfQjhTRnhlRzl3ajA0bzBvTkN6eDMtNENYWl9QQWY0U3dOQ0hVeUpPRGNrZw?oc=5",
-    "source": "IMDb",
-    "title": "The Correct Order To Watch The Highlander Franchise - IMDb",
-    "summary": "The Correct Order To Watch The Highlander Franchise IMDb",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 660.6 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "bca28bedcc7a56c950da",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Thu, 14 Jul 2022 07:00:00 GMT",
-    "captured": "2026-10-14T19:25:42Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBNazl3NWxHTGM3d0JDVGFtY0hHeE5jTDJ1WFFySWZSeEFadVhlTE1IYm9VbndfS2kzN2NVcU5adFNIUXN5bEJ4MkIwckxjeHNFeXN4NGJXVjZISi1qN29saWxheDVpTVZUcUJ2Y0FMWmR2cUY4al80eW9wb2dISTJfaW9ESk45MldBWlFXUjhUV3VWNW5HUDRZNTRfZkpN?oc=5",
-    "source": "Looper",
-    "title": "This Is The Correct Order In Which To Watch The Highlander Franchise - Looper",
-    "summary": "This Is The Correct Order In Which To Watch The Highlander Franchise Looper",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 1553.5 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "04dfd0e30015ba0083c4",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Tue, 22 Sep 2015 07:00:00 GMT",
-    "captured": "2026-10-14T19:25:42Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSm5mYW5TVHo4aVpGUzh1dEFQUTYxNzFIX3lqSXVKdGRiTEUwRTlaRXoxa2l3SkMzNkhLUHRYak0xUjA1RldsOXZnNFJuSFAxWWppaUV6VmV6RUNnSUs2UDhtT3F0dTFudkZHTHJTZTdsTTY3S0VoMS0zVVFoS2tMZW50SEhycXBma1paeXdfVll2UQ?oc=5",
-    "source": "Highlander Newspaper",
-    "title": "\"The Scorch Trials\" and the problem with film series - Highlander Newspaper",
-    "summary": "\"The Scorch Trials\" and the problem with film series Highlander Newspaper",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 4040.5 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "05eda2928461b67956b4",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Thu, 25 Jan 2018 08:00:00 GMT",
-    "captured": "2026-10-14T19:25:42Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTMFA1M2FwakpGem56M0FSZy1md1gtSTdSNm5wWW55a0VaaWdPNWh6aWJLVVpqYzgwS1RnWG9nV21zUUJ4eUpiTjRYRXdueGhMbXJUS3QyUnZBb0hFek1YR3JEbw?oc=5",
-    "source": "www.looper.com",
-    "title": "The Untold Truth Of Highlander - www.looper.com",
-    "summary": "The Untold Truth Of Highlander www.looper.com",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 3184.5 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "ad45ba1d0f20896fcdb0",
-    "entity_id": "alan_north",
-    "entity": "Alan North",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "alan_north",
-        "name": "Alan North",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 26 Jul 2017 07:00:00 GMT",
-    "captured": "2026-10-14T19:25:42Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdTJQU1pNbDZCRTNaSjJfZkg5c2FTOVY5WnhLS3dQWXNxVmQtNkw5SUhUcHA0NzJCbFpKRkZFUTZ3MXlqaDFQWVdHSE9jUGRjc2ZMc3JibjV2bHVDRjhPUWNvWnRlNUNHcVNkRU1nT0wxdV9IOG9jTDVZSU5XbVJzdmo4dW5uSWZLTndsVGdsamJhaXVYSFE?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Alan North Obituary (2017) - Express and Star - Legacy | Obituary",
-    "summary": "Alan North Obituary (2017) - Express and Star Legacy | Obituary",
-    "evidence": [
-      "matched entity: Alan North",
-      "event: death (obituary)",
-      "source age: 3367.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "7a37e75a0e3af441c51f",
-    "entity_id": "celia_imrie",
-    "entity": "Celia Imrie",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "celia_imrie",
-        "name": "Celia Imrie",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 52,
-        "event_type": "new_project"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "new_project",
-    "source_date": "Wed, 29 Jul 2026 07:00:00 GMT",
-    "captured": "2026-10-14T19:25:43Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdDQ0akN5bkZadU9BdzJXWFR3RXRiYXJFeDF4NXlUZTZaaUlLalN6b1dYN1NtUFpXdGxHekFmRmhzSHJ4MUduS0otRmxOZkNtR182Q24yNzdaajF1ZWFGQTlfdUYyZDBib0pPOU56LWk2MklnaVpBUFc1ay1XRjVVVGxuTzdqMEhJWngxRG9MYnczV0JiNVROcGgxOTFnNGs2N0p6Tk1mWGlYVTJsVHlWTHhYbWltTTdNZXBac0E5cGZwbEttMGJCa3BaTTQwWjAzblE?oc=5",
-    "source": "London TV",
-    "title": "Clare Balding, Sir Ian Botham, Julian Clary and Celia Imrie among new names announced for Wimbledon BookFest 2026 - London TV",
-    "summary": "Clare Balding, Sir Ian Botham, Julian Clary and Celia Imrie among new names announced for Wimbledon BookFest 2026 London TV",
-    "evidence": [
-      "matched entity: Celia Imrie",
-      "event: new_project (announced)",
-      "source age: 77.5 days"
-    ],
-    "score": 52,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "4680d46c8cc378f0e218",
-    "entity_id": "celia_imrie",
-    "entity": "Celia Imrie",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "celia_imrie",
-        "name": "Celia Imrie",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 66,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Mon, 15 Sep 2025 07:00:00 GMT",
-    "captured": "2026-10-14T19:25:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeHh1cEcycjdFRnRRY1NZa1h2czBwRFRnNTEtTXdBaTJuTTd0dmxsNXRCQ3B3ellodkVKdGdZeGQxOXB6bENFMFFCZkxIWmpKX2xwUnkwZWtSOHRfRFlRZ3RYRGpSTi1vNVNUcnpGaFlQTW94SDl4UmVUcE1RTGt1SS0tMnZ3OU5jQ1A0V3lPd1oycllnWGFBQXdaYk5kMWJxVXR4WENNeDltNlUwZFlmSmttQWVzNnQyNlVOcWtNV21PMjJMYVJvcTc1Zm5kZG9EZlhFNWEwUzNRR3Zr?oc=5",
-    "source": "Casting Networks",
-    "title": "Helen Mirren, Ben Kingsley, Celia Imrie and Pierce Brosnan Have a Ball in ‘The Thursday Murder Club’ | Acting Up - Casting Networks",
-    "summary": "Helen Mirren, Ben Kingsley, Celia Imrie and Pierce Brosnan Have a Ball in ‘The Thursday Murder Club’ | Acting Up Casting Networks",
-    "evidence": [
-      "matched entity: Celia Imrie",
-      "event: highlander_production (casting)",
-      "source age: 394.5 days"
-    ],
-    "score": 66,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "b4dce5a1cae0a049f177",
-    "entity_id": "duane_clark",
-    "entity": "Duane Clark",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "duane_clark",
-        "name": "Duane Clark",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "The Wrath of Kali",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "The Wrath of Kali",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 09 Feb 2019 08:00:00 GMT",
-    "captured": "2026-10-14T19:25:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYd3JvZUVaeTZIV19ZMXFOa2FScDVwWjJUQXRqQXA5YkVZSUY1UUNJc1p5SUlhMkY0c29RSmFvVjdsSWtBOFh2MTgwZzJ2X09FNEVMOXlFWUZDNGs?oc=5",
-    "source": "www.sturmfh.com",
-    "title": "Victor Duane Clark Obituary Feb 9, 2019 - www.sturmfh.com",
-    "summary": "Victor Duane Clark Obituary Feb 9, 2019 www.sturmfh.com",
-    "evidence": [
-      "matched entity: Duane Clark",
-      "event: death (obituary)",
-      "source age: 2804.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "21c1f92e7a7a9185fb2f",
-    "entity_id": "duane_clark",
-    "entity": "Duane Clark",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "duane_clark",
-        "name": "Duane Clark",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "The Wrath of Kali",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "The Wrath of Kali",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 10 Apr 2008 07:00:00 GMT",
-    "captured": "2026-10-14T19:25:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmoxSnozRm9Ea0dtNGR4VXF6MEdoVHlEZ3ZvSHo2UGtIUV92YmIwR2FuY0R0TGRJaXJLUkMtUlRISWFfWUI5VzNjeUV0U1FkQ0lHR3ZiQ0MzdUV5MXhIUEpTWHljV3d2T2pWcXcxazZhVzdtX29pam5xZnZyZEV5UTVXNU1raGwta09uU3hfNVo3UQ?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Duane Clark Obituary (2008) - Monticello, IL - Decatur Herald & Review - Legacy | Obituary",
-    "summary": "Duane Clark Obituary (2008) - Monticello, IL - Decatur Herald & Review Legacy | Obituary",
-    "evidence": [
-      "matched entity: Duane Clark",
-      "event: death (obituary)",
-      "source age: 6761.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "9eff3ae829b375b322fb",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Wed, 14 Oct 2026 14:30:48 GMT",
-    "captured": "2026-10-14T19:25:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOF9hRXkyQlVGTHRyUEFPX0t4THJJakE2NzE1cTFSOVdrcWsweEstaXB4d2kzLXZQUjNIOFFHR2c0S0VNV19qSzVzZHJ1bFpQZjNLeXQ2b0dEdVg5X0p5aTk4bU01VWwtejRIUWY4MUtIUFFZU2YzYzlTVlAyU2pxZEZtMHlhYXZCd1BKbVVQTXFyb3NEOC0ybEx4bU5uQ0dtdUcwcEFWY1A1SjVEYk4tY192ZVVxMDQ?oc=5",
-    "source": "Sports Illustrated",
-    "title": "Bears' Best Free Agent Edge Rusher Options Amid Sweat Suspension, Odeyingbo Injury - Sports Illustrated",
-    "summary": "Bears' Best Free Agent Edge Rusher Options Amid Sweat Suspension, Odeyingbo Injury Sports Illustrated",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (injury)",
-      "source age: 0.2 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "4f26d8306e2dab1e801b",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Wed, 14 Oct 2026 16:22:10 GMT",
-    "captured": "2026-10-14T19:25:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjBCUFJ6bmJ0LVRsay1FcVYzZ1ozdFE0cjJZdHc1NG5ONWxSem4zTTNYMkpLd2ktUkVaWXlZVW8wUjFnakd2b255eHlGeUR0V2JtdGVSMzRjUXZiWjNad0czOWZ4cmxYUTc5X3hnN0RERmFBOWw0UHdsUGJRQ3JSa2xRTGVQVlJUcTVVMVdNVTNTMTJlRU1XZ09Rd0ZWazAyRGdRQW9uRzMzU2xD?oc=5",
-    "source": "Sports Illustrated",
-    "title": "Dayo Odeyingbo Injury Update From Ben Johnson Puts Bears in Precarious Spot at Edge Rusher - Sports Illustrated",
-    "summary": "Dayo Odeyingbo Injury Update From Ben Johnson Puts Bears in Precarious Spot at Edge Rusher Sports Illustrated",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (injury)",
-      "source age: 0.1 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "5c8e8827638a9e221732",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Wed, 14 Oct 2026 12:00:05 GMT",
-    "captured": "2026-10-14T19:25:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVMycXJkYmdJcHR0UE5mZnh2WlB6czlsb1VrdFc3TEkzSWJ5c0RZNU1sbHRYMmdxdDZFc29OS1JGNTFDQ29GbFBHUG9wUHUzUFlhMmEtVTZ6dnB5U3FLb1RKUGJpM0c3amZRcWVYWUJMT2hsNlg2bjA4V2JNbkRBSTgtU0hxS3VTYWhHZktKZVljaU1ZT1BpUjZrMEtQdw?oc=5",
-    "source": "Black and Teal",
-    "title": "Jalen Pitre injury update may give Jaguars an unexpected edge vs. Texans - Black and Teal",
-    "summary": "Jalen Pitre injury update may give Jaguars an unexpected edge vs. Texans Black and Teal",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (injury)",
-      "source age: 0.3 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
     "id": "6ccfd6a41b78c9269153",
     "entity_id": "edge",
     "entity": "Edge",
@@ -52020,6 +50901,1168 @@
       "source age: 19.1 days"
     ],
     "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "453dc57f8878683401a7",
+    "entity_id": "chad_stahelski",
+    "entity": "Chad Stahelski",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "chad_stahelski",
+        "name": "Chad Stahelski",
+        "kind": "person",
+        "roles": [
+          "reboot director"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot director"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Wed, 28 Jan 2026 08:00:00 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5reTJjNG53M2FYNjJzbFlEVXZDbGcwbmxVNGJqTzJNNlpfVDY0YXozUUgyM2N2Wl9maGVnamdWejdyNmdLVmZBQ296MXZpZUo2bGfSAVdBVV95cUxPNDRoelB3a0hJXzNSVHI2NXZORlc1a3pmbjliOHRoVTRWZVE0Wi1EaWVxZk5CcXZObHJYcktXLVc3RTdMTUJTaXhUby1waXNkdmRsSkNHQms?oc=5",
+    "source": "M.A.A.C.",
+    "title": "John Wick’s Co-Director Chad Stahelski To Helm Highlander Reboot Starring Henry Cavill. UPDATE: First Look - M.A.A.C.",
+    "summary": "John Wick’s Co-Director Chad Stahelski To Helm Highlander Reboot Starring Henry Cavill. UPDATE: First Look M.A.A.C.",
+    "evidence": [
+      "matched entity: Chad Stahelski",
+      "explicit Highlander reference",
+      "context: Highlander, director, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Henry Cavill (100)",
+      "also matched: Highlander (100)",
+      "source age: 307.9 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "1005efa3109f7e6f426e",
+    "entity_id": "christopher_lambert",
+    "entity": "Christopher Lambert",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "christopher_lambert",
+        "name": "Christopher Lambert",
+        "kind": "person",
+        "roles": [
+          "Connor MacLeod",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II",
+          "Highlander II: The Quickening",
+          "Highlander III",
+          "Highlander III: The Sorcerer",
+          "Highlander: Endgame"
+        ],
+        "score": 80,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "Connor MacLeod",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II",
+      "Highlander II: The Quickening",
+      "Highlander III",
+      "Highlander III: The Sorcerer",
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 17 Sep 2016 07:00:00 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUI3NVhqQWx2ZkhhN0tDUlliZExIQVU0SFRwTlBHLXZ3RWI4dDJJTXA4WVFTWWlyWm1ZN2EzN3RuYy1tc1NDYW1BcTVKczl4bGw4MWM5Q1FZZWtKYjRKSjY1Y2x4NVZ2NHQ3QkVPNGl1bTU1VDNoZWJuS2E3UTRNR2x1YW5haENSaGxWcA?oc=5",
+    "source": "Dignity Memorial",
+    "title": "Christopher Lambert Obituary - Hollywood, FL - Dignity Memorial",
+    "summary": "Christopher Lambert Obituary - Hollywood, FL Dignity Memorial",
+    "evidence": [
+      "matched entity: Christopher Lambert",
+      "event: death (obituary)",
+      "source age: 3728.0 days"
+    ],
+    "score": 80,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "7dfe66f06aefa919212e",
+    "entity_id": "christopher_lambert",
+    "entity": "Christopher Lambert",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "christopher_lambert",
+        "name": "Christopher Lambert",
+        "kind": "person",
+        "roles": [
+          "Connor MacLeod",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II",
+          "Highlander II: The Quickening",
+          "Highlander III",
+          "Highlander III: The Sorcerer",
+          "Highlander: Endgame"
+        ],
+        "score": 80,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "Connor MacLeod",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II",
+      "Highlander II: The Quickening",
+      "Highlander III",
+      "Highlander III: The Sorcerer",
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 06 Dec 2024 08:00:00 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZndHSmNTd0w3ckY5OTRyR2JGaV8wY1lZOG1XQlpuc29FZlNkSTl0bTZyM0NEZGVrQzB4SU01SkthLW1oT2xVUjFfSFZWY0ZhbWdReHpqYnA3eHZNaGtQYUFXa1FGTWdnZWRtSVA5dmVSMkdXWUllcmxFQTdvQWlFUEtVUDQ1ZHdxdThESkdoWWpjY1RtN0dfSQ?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Christopher Lambert Obituary (1979 - 2024) - Legacy Remembers - Legacy | Obituary",
+    "summary": "Christopher Lambert Obituary (1979 - 2024) - Legacy Remembers Legacy | Obituary",
+    "evidence": [
+      "matched entity: Christopher Lambert",
+      "event: death (obituary)",
+      "source age: 725.9 days"
+    ],
+    "score": 80,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "5519a51e5614dee8013f",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 21 Oct 2026 18:55:29 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jc2VKblNtQ3dIZHRxUnBfQThtMDNVRmJBdEpPRlE4UFM2Q1Z3QVBsaFJ2bmczSjlqNEtZc3hRQ0ZOLV8zYk5rcmVhMTQ0UQ?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill’s ‘Highlander’ Scottish Accent Is Officially \"Bang On,\" Says Co-Star [Exclusive] - IMDb",
+    "summary": "Henry Cavill’s ‘Highlander’ Scottish Accent Is Officially \"Bang On,\" Says Co-Star [Exclusive] IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 41.5 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "0a8995847fba6880c410",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 84,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 01 Dec 2026 18:00:52 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "normal",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUlBxRWptMnZMN0VRa1dQYjh1aU5tSmZVWFVlM241SXFMZWNKUWVGejNfSVpHTXRqQ3UxWUFwM0lvMHF0eEZvejFTeGpwMXNBTnl3VUR1QWk5VzgzSEJjaEtrcmpwUHhGS2ZGb0I4TmRGZ01IenZzdTJfcmpBT21ndnRjRHpaOHpvQk5wOEoxVGpSUm13eDRxSEJzakxJZERiT29GUG1SVi1PX1puR1NkYlRRdDlocFNFd2V5UHd4c0s3cENJdy1LNlQ4a3o4b01NLTBtSExGMWZoRFYxd25DRG1YZUVtWnk4T2VZWnlmNA?oc=5",
+    "source": "Yahoo",
+    "title": "'Voltron' trailer offers first look at Henry Cavill, Sterling K. Brown in live-action '80s reboot - Yahoo",
+    "summary": "'Voltron' trailer offers first look at Henry Cavill, Sterling K. Brown in live-action '80s reboot Yahoo ‘Voltron’ Trailer: Henry Cavill Stars in Live-Action Movie About ’80s Animated Mech Series Variety Voltron: First Look at the Live-Action Movie With Henry Cavill and Sterling K. Brown IGN 'Voltron': Henry Cavill Stars In First Trailer For Amazon's Live Action Sci-Fi Movie, Release Date Revealed Deadline ‘Voltron’ Trailer: First Look at Live-Action Reboot of 1980s Series Starring Henry Cavill The Hollywood Reporter 'Voltron' Trailer: First Look at Live-Action Henry Cavill Movie Gizmodo Henry Cavill Is King Alrin in New Live-Action Voltron Trailer: Watch Consequence of Sound Henry Cavill’s ‘Voltron’ Is Already Catching Heat Over Its First-Look Images Complex Henry Cavill Officially Revives an ’80s Icon in First ‘Voltron’ Trailer Collider",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: death (dead)",
+      "source age: 0.5 days"
+    ],
+    "score": 84,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "2a710fe7934fc5c43232",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 22:00:24 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWlxTDVHdFlBRmNxcWpmMHpxSnAybG4tbU50QzZRdlRnMDUwUTJxdlRrTmZWcWxvMXVhOXRBNU40SnI1RnozWE8tMHhPOHZCekRSQnZCUlUyYVBOamdwa2VhT1VDdXc5T2QzMkxCV3REd3NzUzNBWC1VRmhSMnVERDNhdThPcE1uNVBZbktIeHA5dDFNVDBYd1FFTzNaOVRfWEI5amV1UXVaMXFUZ3RXVWh0VkhwMm4tVEYwZFMwMG5CR0kwMnlIdWNfNWItWUlTTzFkQQ?oc=5",
+    "source": "Facebook",
+    "title": "'Voltron': Henry Cavill Stars In First Trailer For Amazon's Live Action Sci-Fi Movie, Release Date Revealed Read more below. - Facebook",
+    "summary": "'Voltron': Henry Cavill Stars In First Trailer For Amazon's Live Action Sci-Fi Movie, Release Date Revealed Read more below. Facebook",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: highlander_production (release date)",
+      "source age: 0.3 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "bfaca99c74b680c8b08c",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 00:07:35 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KX29hYVozdUpUWjBQQjJlTWNzcHVzU05qc2VzSVpocWNYdUpWeTRCTE40WWp0XzNfSmdPdjJSUUprS0djeDd6NjFzU3FvTEdUNksyamNIMHlQNTNBWWJaZzA4TW5tQ1A4RExR?oc=5",
+    "source": "Comic Book Resources",
+    "title": "Prime Video Reveals First Look at Henry Cavill in Reboot of a 42-Year-Old Sci-Fi Classic - Comic Book Resources",
+    "summary": "Prime Video Reveals First Look at Henry Cavill in Reboot of a 42-Year-Old Sci-Fi Classic Comic Book Resources",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 1.2 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "f3fae508497cc02a3d61",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 15:25:09 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRmJOcU5KU2Q3TWhNVy1oakVBZGE1QUljUFVIdXhJWjNpYjZZOFByT1VRQ0hUYlZzWkliYUFzaTE4Z2ZRN3ZzYjFPdExNdTctb1FIRW1GVlNnWHRxempmTkN5a2tBM2hialN0YzV1SXdEd1VSOWdKYWVrTWZVY3lzOUc1NTI5SWxtUWYyQVRiZw?oc=5",
+    "source": "Men's Journal",
+    "title": "Henry Cavill's 'Voltron' Movie Unleashes a Nostalgic First Trailer — and a Streaming Release Date - Men's Journal",
+    "summary": "Henry Cavill's 'Voltron' Movie Unleashes a Nostalgic First Trailer — and a Streaming Release Date Men's Journal",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: highlander_production (release date)",
+      "source age: 0.6 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "938744068e1fb44f73bf",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 30 Nov 2026 19:42:59 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81QWZrWWtObkRvM3pHOW41VjMxelZWYURlcUZYZWc1c3VxUGZTZWcwSlpkM05pUDNoWVdqcWRDOTY5TXp3V0hnOVN5M2V0MVhvX3E0ZGNwWkJlbU0?oc=5",
+    "source": "MovieWeb",
+    "title": "Henry Cavill Transforms in Epic First Look at '80s Sci-Fi Action Reboot From Prime Video - MovieWeb",
+    "summary": "Henry Cavill Transforms in Epic First Look at '80s Sci-Fi Action Reboot From Prime Video MovieWeb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 1.4 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "0fdc59d784b11bde635d",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 20:57:45 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FZFRIMjIwbmhTdVdEMjlISXdweHR0Q19YX204RWF5V1ZBLVVkSThHYjUzR1plVVNHekFWeWRWQk1mUlBUZEhxd1JXczJFbTJhQVVzRldKN1pZZXcyU3JPYl9KZ3IxQQ?oc=5",
+    "source": "Comic Book Resources",
+    "title": "Henry Cavill's 42-Year-Old Sci-Fi Reboot Finally Gets First Trailer - Comic Book Resources",
+    "summary": "Henry Cavill's 42-Year-Old Sci-Fi Reboot Finally Gets First Trailer Comic Book Resources",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.4 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "9994bf99eca83fec9969",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 14:07:32 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zOU14NDhmVVpzVEZMWElackZBWFdPX0pnSkRtcHJ6Q194Z0tCOEV1VENYQnVscmlJYmFZZTVSQkNJd2xGX0VuYmpBVm1Sdw?oc=5",
+    "source": "MovieWeb",
+    "title": "Henry Cavill Is Back in Action in Trailer for Amazon's Long-Awaited Remake of '80s Sci-Fi Series - MovieWeb",
+    "summary": "Henry Cavill Is Back in Action in Trailer for Amazon's Long-Awaited Remake of '80s Sci-Fi Series MovieWeb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: remake",
+      "event: highlander_production (remake)",
+      "source age: 0.7 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "e76057a276fc36fc7512",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 21:39:37 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVl1Um1hOFBhRUVLbEViekxVNndCRTFPTXJFMnJYcWhpYnp4ZG5sQkpJOTBrVjVIUmJnbUJMNmt3R2REVmtOdFlreVZTZ3Q0SzdFM1R4TXpfdnVpQmk5X2pJZVZ0aThONFo4Tk91NEVyUmgtekhoTXp4eFVfY0VGUHlWTks?oc=5",
+    "source": "AOL.com",
+    "title": "Henry Cavill Bears The Brunt As Hollywood Adaptation Gets Ridiculed Over DEI Casting Choices: “Turns You Off” - AOL.com",
+    "summary": "Henry Cavill Bears The Brunt As Hollywood Adaptation Gets Ridiculed Over DEI Casting Choices: “Turns You Off” AOL.com",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: casting",
+      "event: highlander_production (casting)",
+      "source age: 0.4 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "9bc954e45a1ff4592a7e",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 15:21:11 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwYU5NQnZrSnotZUlKZmVZSVNtQ1JZQjFrVDh5VWJuN21LUDBIOHdUeHpsaEZlbjliY0l1OUpKRWp6YUdNYUVoWXh4ZHdhNUxBSlRtQllTa3R0eUlxNkZNaGVB?oc=5",
+    "source": "IMDb",
+    "title": "‘Voltron’: Henry Cavill Stars In First Trailer For Amazon’s Live Action Sci-Fi Movie, Release Date Revealed - IMDb",
+    "summary": "‘Voltron’: Henry Cavill Stars In First Trailer For Amazon’s Live Action Sci-Fi Movie, Release Date Revealed IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: highlander_production (release date)",
+      "source age: 0.6 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "d68ee66f41ef26b82f74",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 15:26:15 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd2JzcWNqcjRBX0FLN2huOVBoNmlzbFk3WHc3WTV3T19ueXhtWEZXbXRSNV9pY0s3NzJ0ejRzc3c0bUdFM21OZngyb0hsQlNHMEo1a1RPNDBFWFM1Q295SENHb3JISk9fUGRLYkgyU1F5dEZPd25WYjhnQ20zSHBWSnVwX3E3eTE1cDBQamV1V25sd3RsQzNLU3F3c1V5cVhYZ081bmFQUkJad3BfOUN5MUVra1VSMm9rREozd1NJcVhhbjdIVjlkbFJFU0tleGh0b3hzS0xKZzM0RlFfMllxMGY0dWZuLTk2elA3bjFR?oc=5",
+    "source": "Movie Vine",
+    "title": "‘Voltron’ Science Fiction Action Film Stars Henry Cavill, Daniel Quinn-Toye, Sterling K. Brown, Rita Ora – Trailer and Release Date - Movie Vine",
+    "summary": "‘Voltron’ Science Fiction Action Film Stars Henry Cavill, Daniel Quinn-Toye, Sterling K. Brown, Rita Ora – Trailer and Release Date Movie Vine",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: highlander_production (release date)",
+      "source age: 0.6 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "12e2530f1fb64ae11df6",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 20:43:28 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEpGZ3FGNTV2b05KX0E5aVlaN1hlS2dHcTRsWlJhTjhBamw2ejNza3JyNS1GallNWVVYWUx1QVJPMmhjNmY1eHJ2aGRwaTNVTnEzSEliTFhBQ01TMnU3Vzhkd25iOUJFelM1Nk1pRGdVYV96dVYyQmVvMFZzd2JQdVNVRnd0UWh3X0dIYkdtVlJUZkU0OVNTMkFtWXBIX05lNDI3cGRxcjFkVi1ydVg5NXVn?oc=5",
+    "source": "Game News Plus",
+    "title": "Henry Cavill’s Voltron Movie Gets First Trailer, May 2027 Release Date - Game News Plus",
+    "summary": "Henry Cavill’s Voltron Movie Gets First Trailer, May 2027 Release Date Game News Plus",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: highlander_production (release date)",
+      "source age: 0.4 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "e41dec1c4df0236e0ccd",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 22:55:00 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKZjdwR0JidDJlLXNqNnIweDZNeFdrV2xEUnUxdGtqTUtSRk16WFZ3bVlfZWZLLUZmbE5obVR2VHNrdDZHUXlVZGNpUGtmZDh3SWUxTHppNk1PdFlRT2JCbmprTmNOTTg5TDk5VEp0SGFjSFU0ZnNuMklWTl9jRWs?oc=5",
+    "source": "Yahoo Entertainment UK",
+    "title": "First trailer for Henry Cavill's '80s sci-fi remake with unrecognisable Rita Ora - Yahoo Entertainment UK",
+    "summary": "First trailer for Henry Cavill's '80s sci-fi remake with unrecognisable Rita Ora Yahoo Entertainment UK",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: remake",
+      "event: highlander_production (remake)",
+      "source age: 0.3 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "4aa2fd537d02db1a4e1d",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 20:58:09 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTkZpT3RxRjF4bnNvREUtRTFXRzluSUZfLWF4MGZrajFTU2NkT3R6YXhKRWdaZjhnS1FyYkM1bzViblNORDJVbFFncFFtbjBCTEEtcEhwaklzUTdlOGNNamZMRDI2SXlTZkZwbDV5ZzBaalAtc0w3S3I3OVp4cFViejJUSU5MOHB5dFVBYVcxRkhmMmxOUS1fcUZxTjYyXzlYUTZNMXVTOTZGc2EyYXJFM2dfbDByRXFzcGZKcGFtb3hVX1M3WjhrcFdqc29VaWtzV1duR2ZCUWI3WDg2S3RBY3dCMXpqNmFHeFZVZ0xqYjk2bmI5M0E?oc=5",
+    "source": "The Fan Carpet",
+    "title": "Defender of the Universe: First Voltron Trailer Starring Henry Cavill Unleashes the Lions and Reveals May 2027 Release Date - The Fan Carpet",
+    "summary": "Defender of the Universe: First Voltron Trailer Starring Henry Cavill Unleashes the Lions and Reveals May 2027 Release Date The Fan Carpet",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: highlander_production (release date)",
+      "source age: 0.4 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "fbc8033e1fc075bfe7e8",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 60,
+        "event_type": "new_project"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "new_project",
+    "source_date": "Wed, 02 Dec 2026 02:27:05 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0gzbGk5QkVDajRrVmFYUFVsMkFCSl95ZjlZZUY4Sk9QN1Jvbjk3eExpSWt6am5tci0xdjYtUTI2QmFRMUZuRjJ3eENGdUNtdU1Lc2tqNlc0SFM2RG1yVjIwcXVrT011aHhEeHNZSUJIODgwekNNQVJsYUVTODd0b0NUTXZNbXo5V3Q5WUdFVU0tMWY1emxfOE53SjZOUUZteWVaWDB3?oc=5",
+    "source": "CNA",
+    "title": "First trailer for Amazon's live-action Voltron movie starring Henry Cavill is out. Here's what to know - CNA",
+    "summary": "First trailer for Amazon's live-action Voltron movie starring Henry Cavill is out. Here's what to know CNA",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: new_project (starring)",
+      "source age: 0.2 days"
+    ],
+    "score": 60,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "77a9ffc8f00fbc5e777e",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 16:32:26 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVUQ2bWZwcm5UaUpENGlWeTJhZTB3UmNiT2ZPUWMtWi00dnJ1bENpWC1wM2pndWlYVjc5UW5SeTQ5VjhUdWZlaUVhaVlXQTJMbjFtSE9acVVDbXByTVVPamNBa1pyNWJMSnpZMkNuMWJ0cmRQVGdkR1ZUc21NUlpHaDhnZ2tuTWR4dnBjVlkwQVVKNGRRdkFZb2dwUndOajFJVjlCVS16ajd5Q1VQWm9UX3hudkt2WmNXQmpibUNIcXdMd0Vxczd6REI4SHhNYzVBUDNDM2dFVdIB6wFBVV95cUxQSW5tUDZuZ3FvSnc4R0x1NmdGd1JjaE81UUkxZ0huSjFxVHpwdUdrNnVmWGlpdFNiLTVOeFI0alZNNEVqTkxHMHlwNEU0QlhTdG5jRHZtUDRNNzhQdFMwOUFyRnJRMW44aVhRRF92Yl91VW41V2hEZG1zT05uUXpSNXZWblE2MlhoaEUyTjJHX1IxNS1lZ2h5TDg2TlNLckFMWjd0TXk2aFpXU2UtbGNhQkJ1NE85bU5rSjdKbkdEaTFXcUxDQlNSQ0tXSzVjZ3NMSmliN09faTIxMG5XREpvQktqVTdYQWlVa1ZV?oc=5",
+    "source": "Diario AS",
+    "title": "‘Voltron’ live-action movie reveals first trailer and Prime Video release date with Henry Cavill - Diario AS",
+    "summary": "‘Voltron’ live-action movie reveals first trailer and Prime Video release date with Henry Cavill Diario AS",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: highlander_production (release date)",
+      "source age: 0.6 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "a5548533c1cf912cc140",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 15:25:34 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RVVQtU0lGM05xMzVvQl9NX2VGR2hEWHp6RkwzWGl3VG1TbGs5Q2ItUy1ZRkFXYTByYlpmLUQxbXAyVVNCWnkzZ2VXRTUxaGt5bUYxOVV4N05tekhZUER0U0tfSVJSbzBvS3c?oc=5",
+    "source": "IMDb",
+    "title": "‘Voltron’ Trailer: First Look at Live-Action Reboot of 1980s Series Starring Henry Cavill - IMDb",
+    "summary": "‘Voltron’ Trailer: First Look at Live-Action Reboot of 1980s Series Starring Henry Cavill IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.6 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "b1eff71715056d742817",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 60,
+        "event_type": "new_project"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "new_project",
+    "source_date": "Tue, 01 Dec 2026 21:57:54 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVjYzWnVzM1Y0RDk2TkI1R25XMUYxWGpxeDVkcjRYeVhfVGRIdmg2SF95WVVXVnQtNlRiMVFsM0kzLTVRREVCVjJGejA5c211Qm80QjFYNVZndVh1ZnBja3g1cGpzNlFpZGxMNWd3S0pKSkhqYjlkNjlza01Mc2dwZGdfWVh1clhua29yakpjNTR2T01GSUtoSXFJMXhSUUl1SVF2eDRLaDJVUQ?oc=5",
+    "source": "Fijivillage",
+    "title": "First trailer released for live-action Voltron starring Henry Cavill - Fijivillage",
+    "summary": "First trailer released for live-action Voltron starring Henry Cavill Fijivillage",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: new_project (starring)",
+      "source age: 0.3 days"
+    ],
+    "score": 60,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "d0aa07791cc796e4c7b5",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 60,
+        "event_type": "new_project"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "new_project",
+    "source_date": "Tue, 01 Dec 2026 17:00:59 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVJJZWswS0pENFdraUxpeGNxcUc0WTNhcVRUUDdFVnFCRkE1SEw1VGVqUURfUDNFVXFpaDRjY3BSNm9tYXlKLU81Nm5pOVlkRHNrWml4aFFkRU1Zc2NDNy0xSF9HVG9KMzQ2a1ZQaFNzTmxtUnNwTjNrZzRZVGFIZmN2d3FYQWRRSXc?oc=5",
+    "source": "UA.NEWS",
+    "title": "Video: The first trailer for \"Voltron\" starring Henry Cavill has been released - UA.NEWS",
+    "summary": "Video: The first trailer for \"Voltron\" starring Henry Cavill has been released UA.NEWS",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: new_project (starring)",
+      "source age: 0.5 days"
+    ],
+    "score": 60,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "37fbfefba7616f40c932",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 60,
+        "event_type": "new_project"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "new_project",
+    "source_date": "Tue, 01 Dec 2026 10:52:24 GMT",
+    "captured": "2026-12-02T06:04:22Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHd0TlI4S1FTRHRFY2tFSzZ6VEVMVHpDQVgxdTR2RFFKeE9WeEo0RXg4bmN4UFlwci1TOXZndHJfTWFtYUhOME5hQzFzTzVKNjAwVzgwTVN4R0lxWVVKZXNLOGpRWmw5dFd3Mkl3NmdTZWIwcG9VNGZfSE43YVY0X1dWekE1cWlPMms1UGZkelRyOWtYdnhtV2Q4bmxScGJHMjhKbU5TUQ?oc=5",
+    "source": "Root-Nation.com",
+    "title": "Amazon Reveals First Footage from the Voltron Movie Starring Henry Cavill - Root-Nation.com",
+    "summary": "Amazon Reveals First Footage from the Voltron Movie Starring Henry Cavill Root-Nation.com",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: new_project (starring)",
+      "source age: 0.8 days"
+    ],
+    "score": 60,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"

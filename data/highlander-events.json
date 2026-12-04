@@ -1,212 +1,5 @@
 [
   {
-    "id": "7b9f0fb76816c139f2db",
-    "entity_id": "scott_peters",
-    "entity": "Scott Peters",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "scott_peters",
-        "name": "Scott Peters",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "Reluctant Heroes",
-          "The Immortal Cimoli"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "Reluctant Heroes",
-      "The Immortal Cimoli"
-    ],
-    "event_type": "health",
-    "source_date": "Fri, 16 Oct 2026 17:12:33 GMT",
-    "captured": "2026-10-16T18:49:56Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1BaQmZ4LUpMM2xZSVUzTDR2bGM1c0dlQkxpc2lLV2k2LU80UVZ0eVpabklQR2xOY1V2dHluN1p6YjlWOTFHR2ZsQWVZNHRyRy1xdXNicGw4V0VEME4tSjdoTGRqMGFSWi1mTEJfcHZocFBRdFBJc29tUVVnZlRuSUY1RWMtMl9adTdNeFBnSlB1X0ZMRTlRNjRmT2VqTmI3Y3dUWHVHcDl0RFFPSFktLVBhZG94Nnh4cF9nemdPNEYtRGJQVFoweTlETm5HeDlqZl82aDdzZ3R0NkhURGlsTm44OUU1eV95amt6Xzd3?oc=5",
-    "source": "Investing.com",
-    "title": "Scott Peters makes significant trades in California State Government and Charlotte-Mecklenburg Health - Investing.com",
-    "summary": "Scott Peters makes significant trades in California State Government and Charlotte-Mecklenburg Health Investing.com",
-    "evidence": [
-      "matched entity: Scott Peters",
-      "event: health (health)",
-      "source age: 0.1 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "b3f8dc069ada1cd6a7de",
-    "entity_id": "steve_arnold",
-    "entity": "Steve Arnold",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "steve_arnold",
-        "name": "Steve Arnold",
-        "kind": "person",
-        "roles": [
-          "director of photography"
-        ],
-        "franchise_titles": [
-          "Highlander: The Source"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director of photography"
-    ],
-    "franchise_titles": [
-      "Highlander: The Source"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 08 Apr 2025 20:06:23 GMT",
-    "captured": "2026-10-16T18:49:56Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wWmZEZkg5eGl6MDB4aWcxbU5ua09jVTNuY2VuTjRHcU5GUU45VjJGd056cEVEUFlqWEFodWRTZlVaSEtGVDVjVlBabWVmWVpJdWh6aXFHS0k0S3lwM1N5RjNIeF9yS2NTX1F5Y0JJTHU?oc=5",
-    "source": "Tribute Archive",
-    "title": "Steve Arnold Obituary | Webb Funeral Home | Spruce Pine, NC - Tribute Archive",
-    "summary": "Steve Arnold Obituary | Webb Funeral Home | Spruce Pine, NC Tribute Archive",
-    "evidence": [
-      "matched entity: Steve Arnold",
-      "event: death (obituary)",
-      "source age: 555.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "486ea5ee6f489ec7485e",
-    "entity_id": "terry_nelson",
-    "entity": "Terry Nelson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "terry_nelson",
-        "name": "Terry Nelson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "The Road Not Taken"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "The Road Not Taken"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 09 Sep 2021 07:00:00 GMT",
-    "captured": "2026-10-16T18:49:56Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWFNVlRuSEFzQ3pZQktObFRVM1lNYXBkdmVnN3lUU1Z1MHdLTHd6MHB0R0RiZ1pUVkVobUxJbEdwZWtPZGt0c2FtQThEWUhCOVFLMzhraWVORGxlN1h6Q0FvOXdSMEFTSVM3Y1htblluTlBlY2hDWmtLSDNOTThqQ3YyM2VfM0xHYW9lTA?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Terry Nelson Obituary (1950 - 2021) - Eau Claire, WI - The Chippewa Herald - Legacy | Obituary",
-    "summary": "Terry Nelson Obituary (1950 - 2021) - Eau Claire, WI - The Chippewa Herald Legacy | Obituary",
-    "evidence": [
-      "matched entity: Terry Nelson",
-      "event: death (obituary)",
-      "source age: 1863.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "4019f14a931f1c039436",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "other",
-    "source_date": "Fri, 16 Oct 2026 22:14:33 GMT",
-    "captured": "2026-10-16T22:58:19Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BQWNBUzZ2WkNBQkRoRUJnOER3UnNzUkdLWndCWUhFM0NlcUZtVjdsUW1WMjd3cVJYcmFMSnZraEhrQ05xVnlhMVNKM2NKbWRkTVpnanBjbWI1SW9LOVBVbTJ0UDctakJoU0g1WWItSzRZLWR6VEZqTWdGVDlhT1E?oc=5",
-    "source": "Collider",
-    "title": "Henry Cavill’s ‘Highlander’ Scottish Accent Is Officially \"Bang On,\" Says Co-Star [Exclusive] - Collider",
-    "summary": "Henry Cavill’s ‘Highlander’ Scottish Accent Is Officially \"Bang On,\" Says Co-Star [Exclusive] Collider",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander",
-      "also matched: Highlander (70)",
-      "source age: 0.0 days"
-    ],
-    "score": 74,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
     "id": "d92d004a230602b4e0dd",
     "entity_id": "brian_clemens",
     "entity": "Brian Clemens",
@@ -52040,6 +51833,211 @@
       "source age: 22.4 days"
     ],
     "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "97016215e241fc26ffd5",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-04T08:40:06Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52UlpyWm45YTNDVWZ6VU9rX1VWN3ZBcXdxT0VyQmE5ZFBzYjRDZGVwaG0yeEVpcGk5cXNxQUptVmI0UFVDSzFENkxweFdoMmJNc1I3UkJCaXNxZ2NSZm1tZEZfUlh3Vk0?oc=5",
+    "source": "IMDb",
+    "title": "Prime Video Reveals First Look at Henry Cavill in Reboot of a 42-Year-Old Sci-Fi Classic - IMDb",
+    "summary": "Prime Video Reveals First Look at Henry Cavill in Reboot of a 42-Year-Old Sci-Fi Classic IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 4.0 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "3ae8367fa41139b1381c",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Wed, 21 Oct 2026 07:00:00 GMT",
+    "captured": "2026-12-04T08:40:06Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkVRQ1BHT05hZVlpQ1lZbEdyUndaNHJZZm9SQTV5UEpFV1lRODMwUjNpMHVJTmtXekc0NVUtTW9lT0lmc1NBT0lSMmF5SDNuYzZYbTd2bGhGWHRxNV9xUUtfMW5jcjctTmtETGJ6dDZjczBWQjg2eDh4Yk5KaFdxVDU3QjRiN0lic3BUU2xCdw?oc=5",
+    "source": "AOL.com",
+    "title": "Exclusive: Henry Cavill Promises the 'Highlander' Reboot Keeps Everything You Loved About the 1986 Original - AOL.com",
+    "summary": "Exclusive: Henry Cavill Promises the 'Highlander' Reboot Keeps Everything You Loved About the 1986 Original AOL.com",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Highlander (100)",
+      "source age: 44.1 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "06c01f347181d8c1bff9",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 06 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-04T08:40:06Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXhNVHljVUh0aFFscWwzb2xDekdOTmpvT1EtVFktclpHRHpPNlRSQk02dlctRm1rQkIzTV9WY2tsUUtyUlRvMnNXS3ZoRUFMRUIxRFhEWEZ4U3ByRFRSMl9uNEhKaEN3bXF0eWNmX1QwV3JzM3VCWDZXRlVKUnFYd3drTDJ3R2RLTW04ZHZCVF8?oc=5",
+    "source": "AOL.ca",
+    "title": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like - AOL.ca",
+    "summary": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like AOL.ca",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 28.0 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "2d265cd44b8a04055023",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 06 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-04T08:40:06Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWElhaGZzbDdHQWNJajItYkJ3NkQ3cTlFaEdMemtja0NMU0R4U1AwZk9SYkFWWWs1NnNrNW9hUDBXRmdRd2FQcmwwN2NEbldSSzN6OWhxcU9xREpjX0t3dVU5T3UyUUxBcFpNRE5CeGNCdHpoT1h3VWEtUVQwNDJaRU9aNWhTNmhkaXAzbGdQWkRHdw?oc=5",
+    "source": "Wisevoter",
+    "title": "Titan Comics to Release Highlander Screenplay Comic - Wisevoter",
+    "summary": "Titan Comics to Release Highlander Screenplay Comic Wisevoter",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 28.0 days"
+    ],
+    "score": 70,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"

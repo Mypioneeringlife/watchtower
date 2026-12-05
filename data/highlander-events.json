@@ -1,629 +1,5 @@
 [
   {
-    "id": "eddd46087966908ead4f",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Fri, 16 Oct 2026 15:30:43 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KUksydlVyVTh2dlJ3emZzZlQ1QWFNejBDTlR6MEZYNW5qdlNvTjFSLS0yWTlvOWZlTHNhU0d2STZVanBhMm5reW1XR25sTkZWYnZ0d21aREktUUhlX1o0VWFEOG9wVk1QOE5MOV91OWpZbm13RHFBanlfbVhFQQ?oc=5",
-    "source": "Engadget",
-    "title": "Fitbit Edge Vs Fitbit Air: The Differences Beyond A Screen - Engadget",
-    "summary": "Fitbit Edge Vs Fitbit Air: The Differences Beyond A Screen Engadget Google debuts $180 Fitbit Edge tracker in continued health push The Seattle Times Google Fitbit Edge: Our all-new smartest fitness tracker ever blog.google",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (health)",
-      "source age: 2.1 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "0d9c4384022e081aea96",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Sun, 18 Oct 2026 17:02:22 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1Ewblo0M1loUVUwOGtxaVJUQjV4dFZXQ191UVpfTWlmMy1iLWw0U1E5Z1Y1MzJ5NXFRWE5jQVEtT0x3OG9tUWRzVVR4LUU4WGNhZVhndUxILVdLdXYtVk1pZXRmdGdYVGpmRWQtWGh4MmxwZXl5WHJFMHdoZUIyQzB2eUFfeTU4ZXZBUjlFc0NBNXo3TnhIdlVJWlBnQ2FJTmVWczl3?oc=5",
-    "source": "On3",
-    "title": "UPDATE: Latest Injury Report on Texas EDGE Colin Simmons - On3",
-    "summary": "UPDATE: Latest Injury Report on Texas EDGE Colin Simmons On3",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (injury)",
-      "source age: 0.0 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "5124fa9ecc3ef0719417",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Sun, 18 Oct 2026 10:05:52 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3lkMDh4TnBxN0RGWXBtYlN5TlFLX1R1ekFXRm9ZVGl1T1B6S3dSSEd4WkV3NkJjOWRfdF9PR3FtQVpNUS1FZXlYYmRPb0ZKeTdhaVVtYTNlRnp2VWFzbEhObU9SX2JqZVozZUFlMmQ3Zks3TWFrX2h4WV9ZTUpTUHpwOGtHdw?oc=5",
-    "source": "Yahoo Sports",
-    "title": "Is Micah Parsons playing today vs Cowboys? Packers edge injury update - Yahoo Sports",
-    "summary": "Is Micah Parsons playing today vs Cowboys? Packers edge injury update Yahoo Sports",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (injury)",
-      "source age: 0.3 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "a2a1aff1fc3c507ec3ec",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 18 Oct 2026 06:59:00 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGJrN21YMzBpSEpuMDZvaWp1QUg2dG1aMkF6V3k3NDZ5Rk5iMDhBc21JdTR3VU1nSFNfUDFQQi1KSzVsWjBBekhkY1dsT09EZFV4NjNxOE4xNnQ3NllFQ0tpRGRoOVI5ZnFvbVhPZmN5NG0xOGp5MDV3SkEzd0k0aXRrV3dYS0VxQWN5cTlQR2dMbGhwNGZfZQ?oc=5",
-    "source": "Lambgoat",
-    "title": "No Cure deliver straight edge anthem, \"Till Death,\" for Edge Day - Lambgoat",
-    "summary": "No Cure deliver straight edge anthem, \"Till Death,\" for Edge Day Lambgoat",
-    "evidence": [
-      "matched entity: Edge",
-      "event: death (death)",
-      "source age: 0.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "57acf23608ac0fdd0293",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 18 Oct 2026 17:52:39 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc3h1X0pIdlp4RUt0NzhfbnFGWFRSZmxXSjFlYW1aUWhIUVB2bUVRS1hkaGVoVU1YWmF5UWYtS21EQkJVcXkwYVAwWmYyUmZZSlAzcENYdzZnQTkwQW1lR0ZoWEpIMTd2WTRxUkZpcHd0bGhfX1R1a1Bmb3RVNnhadHM0aHMwX3RpdzRLNTlSX29MN2lFdENjRndsQ2lyTm1q?oc=5",
-    "source": "Metal Injection",
-    "title": "Listen: No Cure Cover's Brotherhood's \"Till Death\" to Celebrate Edge Day - Metal Injection",
-    "summary": "Listen: No Cure Cover's Brotherhood's \"Till Death\" to Celebrate Edge Day Metal Injection",
-    "evidence": [
-      "matched entity: Edge",
-      "event: death (death)",
-      "source age: 0.0 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "73a6ce52b3f63ba17b05",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 17 Oct 2026 21:01:22 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92RHBucHgtdTBseTlYbG5BdmxJVmVJTHdOa0RUbGJKU1h3NWFMd3F6M0N6U2JQN3RsQU80OXF6cnFLLXBlSHpyUDluTFUxcDI4ZHUzaTlaYTRQdlgyejJRWG5rNThONTh2VmVQc0xkcjdYdHVGRUFwSXlLMWhIZw?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "James Edge Obituary (2026) - Arlington, VA - Legacy | Obituary",
-    "summary": "James Edge Obituary (2026) - Arlington, VA Legacy | Obituary",
-    "evidence": [
-      "matched entity: Edge",
-      "event: death (obituary)",
-      "source age: 0.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "6dea9dbef96c3ecdbd90",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Sat, 17 Oct 2026 21:48:11 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTnhlZFFILUhab0xOdDltNFBFNFJoN2NYdnhGNGdlVDdJcTdsamVNT0NVYmF2TVBkeXNBYXFxbWRLWkMzU1E0UmJoaUVkSF93T1VmWjdhS3RSMnpKYzVacWI3Q3NuLVFJblE1RFlHaG5qb0l0dFZwWG83WFlGazhqdkJVUXo4eS1qQTlFaVZQSzZ6NEdIeVVuZHVPbzlTa0d2NzNjVVdQTXRTX3dSejc0MVdrM0s2cGF5ak1MV3AxYzlrdmV2NVBKTmoxN1YwM01lcjl0QjdnTFhzMW4wR0E?oc=5",
-    "source": "247Sports",
-    "title": "Texas EDGE Colin Simmons leaves Saturday's loss with a \"lower leg\" injury, per Steve Sarkisian - 247Sports",
-    "summary": "Texas EDGE Colin Simmons leaves Saturday's loss with a \"lower leg\" injury, per Steve Sarkisian 247Sports",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (injury)",
-      "source age: 0.8 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "09eff2ddf62f2b85dd92",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 10 Sep 2025 20:31:45 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CWE1ndkxPTWpsQ3d3am9oRXpHZmV3Y2o0clJyX2gwNkp6RGRuVGdaUUxXOWdXRGhoa0JDVGhtR3p1RHNyQmFnU2xMbVNVZ2UwUDVZc1pOMDNjZ0dkUUJFVnNvYXV6TGFCUU1jSnpQODRmcG5Sb1E?oc=5",
-    "source": "Emerson Funeral Home",
-    "title": "James Bruce Gilmer Sr. Obituary Apr 3, 2006 - Emerson Funeral Home",
-    "summary": "James Bruce Gilmer Sr. Obituary Apr 3, 2006 Emerson Funeral Home",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 402.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "ef46e7797696d612f1ce",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 13 Apr 2023 22:33:16 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yUDBMQldoVzFmXzM5REgzWXpoSEFTQVN3YnYwMGdkWF9jLThCeEFINlN6SnJXODB0UEd0M1hxeWthRmFkVXZtR3JrMG5DNjJER1J6OXlfaXdYWG5tc2gyM0VBdktsbWc?oc=5",
-    "source": "Goff Mortuary",
-    "title": "James Bruce Andrews Obituary Nov 28, 2021 - Goff Mortuary",
-    "summary": "James Bruce Andrews Obituary Nov 28, 2021 Goff Mortuary",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 1283.8 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "08d4dce0d1571a6b022d",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 14 Aug 2023 07:00:00 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Cc0tjdUg2azlxQW9nNnlncmNQamlvRmpJdlJsVEk0dzlaOW4xMDk5MVBIcUlEY1VRQjJzZWxpWU5uOG0zSVpsbXVqQUVNeGVzLWdPeHVNUUtTYWFYanVXU0xGLVpqMlliMkVySUJR?oc=5",
-    "source": "McDougald Funeral & Cremation Services",
-    "title": "James Bruce 'Jb' Collins Obituary Aug 14, 2023 - McDougald Funeral & Cremation Services - McDougald Funeral & Cremation Services",
-    "summary": "James Bruce 'Jb' Collins Obituary Aug 14, 2023 - McDougald Funeral & Cremation Services McDougald Funeral & Cremation Services",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 1161.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "008647f8bb3177bd8f51",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 19 Nov 2023 22:07:46 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBja1ladjBrNFlaQ2xwY04tZ1V3cktncFN6YWpIY2ZKYzd4M3hPbkZqMVctd3ZGQ3lMc24wTFhHOV9SeFpueTgxNHRjdHZsejJkODFua1dMbUpYZ0pzQ25rYkx6RGh4a2Nvb0RCMTdwQXQ?oc=5",
-    "source": "Nicholson Funeral Home",
-    "title": "James Bruce Ruston Obituary Jul 17, 2021 - Nicholson Funeral Home",
-    "summary": "James Bruce Ruston Obituary Jul 17, 2021 Nicholson Funeral Home",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 1063.8 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "98b4257472480e30d3a2",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 76,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 11 Jan 2025 03:21:31 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rTkdOM3FzczVPVndmTGt5Q3JNVUlvdzROUEpHcjF2a1pvZnRaRlY5OUh0Z2NLNmhpRnJyN3RLS00wMTZrM1prdE9BMDVRY1RjaVZoWFhEX0NxUjJ1MFJuWGdxMHYxU1VEQmlURXRMN29jVUNUQXoteTc3M096NXM?oc=5",
-    "source": "Wm. Sullivan & Son Funeral Directors",
-    "title": "James Bruce Hutchinson - View Obituary & Service Information - Wm. Sullivan & Son Funeral Directors",
-    "summary": "James Bruce Hutchinson - View Obituary & Service Information Wm. Sullivan & Son Funeral Directors",
-    "evidence": [
-      "matched entity: James Bruce",
-      "context: director",
-      "event: death (obituary)",
-      "source age: 645.6 days"
-    ],
-    "score": 76,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "5620c5cd441664142f7d",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 29 May 2022 07:00:00 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoQ3RRdUJXeHJkcWdGT0R2TXZqWGNQdHhYb1JlMEhDQm9kUVFvNFpXclR4OGRNaUdlYWJzUnZVX0Rxc2ljd2lMdzBIRXFreXpNNS1hcUUtQVFvYzNsSWhfRkgzeDMtOUpLd2lDdFl3RTY?oc=5",
-    "source": "Nichols-Gilmore Funeral Home & Cremation Service",
-    "title": "James Bruce Latney Jr Obituary May 29, 2022 - Nichols-Gilmore Funeral Home & Cremation Service",
-    "summary": "James Bruce Latney Jr Obituary May 29, 2022 Nichols-Gilmore Funeral Home & Cremation Service",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 1603.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "30fa1098dad8eb31ed27",
     "entity_id": "james_bruce",
     "entity": "James Bruce",
@@ -51791,5 +51167,688 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "00125cfa2be0ac76dd10",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 26 Sep 2025 07:00:00 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcUlaUUZiRTNDeUpLWjRMd0FKSjZRV0dsbFdlNk9wQXJ1SFU2Y3BTWXVJVURvTGNQaUlYdXJ0cXBycFgyR3FFczZXSlU0eV8wNHNVVjNpS21HcS1hUW9fMnNweW5VUWJNRHJUcTBNRFMzV2RKa0dnWllEVklhblhUU1p2eEYyLUJ1dXQ5SnRieHM1dWVFdUtENVlZTGp3NldhQmotTDhET0N0UnZOUHYtbDRGMVZIVERKRXc?oc=5",
+    "source": "Bleacher Report",
+    "title": "WWE's Drew McIntyre Joins 'Highlander' Cast, Will Star Alongside Henry Cavill - Bleacher Report",
+    "summary": "WWE's Drew McIntyre Joins 'Highlander' Cast, Will Star Alongside Henry Cavill Bleacher Report",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 435.6 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "407f8fe91d8c0ac3c07e",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      },
+      {
+        "id": "beatie_edney",
+        "name": "Beatie Edney",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander: Endgame"
+        ],
+        "score": 66,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Sat, 22 Oct 2016 09:01:32 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IeUw4QTByZkxCZGRtN1FMbl8tbDJpS0l4T0dyaGJOVTJ1cDdhX0poNV9Jb0hLUmhwTHV6bTRBSTNOS1F2cElvdzctSTFCMllNZ2pRQzZ2Z2M1WWpteHNNRldMYmRNVHRNbWJHdzVGS0RKak9UNFR0MQ?oc=5",
+    "source": "Moviefone",
+    "title": "Beatie Edney Movies: Highlander, In the Name of the Father & More - Moviefone",
+    "summary": "Beatie Edney Movies: Highlander, In the Name of the Father & More Moviefone",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "also matched: Beatie Edney (66)",
+      "source age: 3696.6 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "40b6a7411fef0a23b613",
+    "entity_id": "bruce_payne",
+    "entity": "Bruce Payne",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "bruce_payne",
+        "name": "Bruce Payne",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9leHo4WnRIQWFUai16RjhxcUpkbmh0UVE3ZDN2QTRLT05tNlMzeGhmZlRKSnRnSXlDc0gzQ2lmU1JlV0VCTXhWQ3pxMkRKRms0OGFiaVpiSzhLS1pSNkxqZVhn?oc=5",
+    "source": "Country Haven Funeral Home",
+    "title": "Calvin Bruce Payne Obituary Dec 3, 2026 - Country Haven Funeral Home",
+    "summary": "Calvin Bruce Payne Obituary Dec 3, 2026 Country Haven Funeral Home",
+    "evidence": [
+      "matched entity: Bruce Payne",
+      "event: death (obituary)",
+      "source age: 2.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "439e412840c62f1c22fa",
+    "entity_id": "charles_wilkinson",
+    "entity": "Charles Wilkinson",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "charles_wilkinson",
+        "name": "Charles Wilkinson",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Brothers in Arms",
+          "Courage",
+          "Double Jeopardy",
+          "Obsession",
+          "Shadows"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Brothers in Arms",
+      "Courage",
+      "Double Jeopardy",
+      "Obsession",
+      "Shadows"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 15 Oct 2019 07:00:00 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWxIOVltbXFYOVVxalhfXzJCSEt4LVN4azkyTFlDaEVYeU5RYWcyQTUxOGl3d1pOUjhLVUF5X1hrY2x5Ml8zVGNuaTQ5c3VWSmVhYWNOanZCQ0hScFY1QmJHLWphVGtDMWlHaVFUSDBScG9Qd0dQTnpwTVdsRWFpYnJjWjZPenZMYkl4MDZ2eDM1Yms?oc=5",
+    "source": "Legacy obituary",
+    "title": "Charles Wilkinson Obituary (2019) - Lynn, MA - Daily Item - Legacy obituary",
+    "summary": "Charles Wilkinson Obituary (2019) - Lynn, MA - Daily Item Legacy obituary",
+    "evidence": [
+      "matched entity: Charles Wilkinson",
+      "event: death (obituary)",
+      "source age: 2608.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "94fa6bfff7fa44b96ade",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 22 Jul 2019 13:14:39 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrWjhoWU54TFllMHpacmQxVHZobThSOGt5blZxMFE4Z0N1MGZOSUZqd3pJcHd1a1J3QzNOZjdyVGFWTTU4dEkyc3haUlo3MUpOdHo0cWJyTzZUZVNaaFY1LWNwaTJXV2JLejFqRnNkZw?oc=5",
+    "source": "Filmaffinity",
+    "title": "Image gallery for \"Highlander: The Source (2007)\" - Filmaffinity",
+    "summary": "Image gallery for \"Highlander: The Source (2007)\" Filmaffinity",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 2693.4 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "8645606595b4f5570048",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "legal",
+    "source_date": "Sat, 05 Dec 2026 20:45:28 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYldRUllBNGFIOXVpd3R0Q2wzZkx3V1VwdEFIVVZmdG9keHlHMlIxTWhCUXloQlRvYlcwX2YxNmRKV3dzMGR1cE03N1d6dWVGa2dVTWlXYmZWeWNiMzg4QmxMN0VlNXhxWkpPT2RxQVFZaTBiemZnTlV2RFVVWFlyN0UzNFR2MXZpVHRBMnU3U3VWSmFYSEJoa190MmVXMk9IR0ZmRHBDOWJkc2RSYWNDYWZQZ28yTE8wM2c?oc=5",
+    "source": "Wichita State Athletics",
+    "title": "RH: Wichita State Hopes To Continue Building Home-Court Edge - Wichita State Athletics",
+    "summary": "RH: Wichita State Hopes To Continue Building Home-Court Edge Wichita State Athletics",
+    "evidence": [
+      "matched entity: Edge",
+      "event: legal (court)",
+      "source age: 0.1 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "04dd57975e4197afc8fb",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Sat, 05 Dec 2026 17:39:51 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObjBHM29Sbzl6d25seXJwLWx1b09sWkt2QjljbjhvY3VDTEZ3Ml9fRHFGcTFZRXhzRnpScnVtMTVLakFNQ0VKNDdGTlFqdFVWTElVOEYzck1naU1vdEhmMi1lTlpVOUl0QXRhQ2F0a3ZUMmtQWkZud3NHd0JaVmJwWHZqODBza3V1dlFjSFotLW9NX3ZmbWUwUjRjQVJudw?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Colin Simmons injury update: Texas star edge rusher to play vs. Georgia - Yahoo Sports",
+    "summary": "Colin Simmons injury update: Texas star edge rusher to play vs. Georgia Yahoo Sports",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.2 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "c800e649e18c5efa2131",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Sat, 05 Dec 2026 01:34:00 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS01UYjlRcW9iSFZhN3JkbGgxSmlPNG9lSnRqb3FhdUx2cktJQlRjRFBYUm5yVWFaV0c3UmJxRTJ2TE5tVEg3TWp5ZlRfZXNqclpXckR2c2daTWNXT3hoZ2JuSUcwMTVKakhEalM1YWNMeUVxYVc1blFiczFoM2J1aGxTS29ZSTcxMjN6U3FVb3B0NFg0SF9LNno2UHJudUx2?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Texas edge Zina Umeozulu upgraded on Friday injury report - Yahoo Sports",
+    "summary": "Texas edge Zina Umeozulu upgraded on Friday injury report Yahoo Sports",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.9 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "44df39023d2536a0ff4a",
+    "entity_id": "elizabeth_baxter",
+    "entity": "Elizabeth Baxter",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "elizabeth_baxter",
+        "name": "Elizabeth Baxter",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Bless the Child",
+          "Eye For An Eye",
+          "Legacy",
+          "Reasonable Doubt",
+          "Reunion",
+          "Saving Grace"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Bless the Child",
+      "Eye For An Eye",
+      "Legacy",
+      "Reasonable Doubt",
+      "Reunion",
+      "Saving Grace"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 14 Sep 2022 07:00:00 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVJJSV9sZUtpNzJXc2RIUnpDMlFmYUVYZnpSN1pOdVNubUswQ0hpZDNydDhsZ2stU3hYYWpMLS0tVXhJaTA0bGc2dmVTSWYyMXNJRklpZjNIYnJRWUUtQm5yOHktWXg0N0t5aEJ5R1MzTjhEeEMzcnlxZ3UzWWpYZmh0S3BncHVaRnpFam9iMXpKeElhV0ZNMk0xRG1uQ2ticFE?oc=5",
+    "source": "Legacy obituary",
+    "title": "Elizabeth Baxter Obituary (2022) - LincolnshireWorld - Legacy obituary",
+    "summary": "Elizabeth Baxter Obituary (2022) - LincolnshireWorld Legacy obituary",
+    "evidence": [
+      "matched entity: Elizabeth Baxter",
+      "event: death (obituary)",
+      "source age: 1543.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "b8e8ff82eb7016054c22",
+    "entity_id": "karen_harris",
+    "entity": "Karen Harris",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "karen_harris",
+        "name": "Karen Harris",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Rite of Passage",
+          "The Cross of St. Antoine",
+          "Timeless"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Rite of Passage",
+      "The Cross of St. Antoine",
+      "Timeless"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 22 Nov 2023 08:00:00 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHlWYWtQeFJiZ0hKSkVVUFNsU2E2aFRQUS1ScDBYblpSc1FtZjVXeG1DV0hPLVJTLUI2QTZEanIwbnhCNmNqdmhkbjJ2dHpOOXA4OUwxSDdFZThibDJaamJiSnpKb0tTMTJVZjkzb0pNWWQ1STdmYS1YNEZBNFJLaDJqWEtsT3JHR2RDYVU5UDZFUzkx?oc=5",
+    "source": "Legacy obituary",
+    "title": "Karen Harris Obituary (2023) - Washington, DC - The Washington Post - Legacy obituary",
+    "summary": "Karen Harris Obituary (2023) - Washington, DC - The Washington Post Legacy obituary",
+    "evidence": [
+      "matched entity: Karen Harris",
+      "event: death (obituary)",
+      "source age: 1109.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "1a5f36cfe338e50fcc60",
+    "entity_id": "karen_harris",
+    "entity": "Karen Harris",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "karen_harris",
+        "name": "Karen Harris",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Rite of Passage",
+          "The Cross of St. Antoine",
+          "Timeless"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Rite of Passage",
+      "The Cross of St. Antoine",
+      "Timeless"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 17 May 2014 07:00:00 GMT",
+    "captured": "2026-12-05T22:19:38Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXA4Z19wSmZzYmZnS2ZUZlhZcDBhODhtT05uYnB1Qks1eHBkY1F1aVZQRThEbk5SNDRtRGNuU3ROemYyemJqcUVXWGp4WGhuNGdVSHozVW9jNVRpbUFmTnpQRGtHX2xGWlRyVkhUMXloZkI0VkxEdzFETkxtWlNHdjUwSDJFOGF0WVJr?oc=5",
+    "source": "Legacy obituary",
+    "title": "KAREN HARRIS Obituary (2014) - Scarborough, ON - Toronto Star - Legacy obituary",
+    "summary": "KAREN HARRIS Obituary (2014) - Scarborough, ON - Toronto Star Legacy obituary",
+    "evidence": [
+      "matched entity: Karen Harris",
+      "event: death (obituary)",
+      "source age: 4585.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "5b156e25765f02ce42e9",
+    "entity_id": "richard_martin",
+    "entity": "Richard Martin",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "richard_martin",
+        "name": "Richard Martin",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Armageddon",
+          "Black Tower",
+          "Diplomatic Immunity",
+          "Duende",
+          "Justice",
+          "The Stone of Scone",
+          "The Valkyrie",
+          "To Be",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Armageddon",
+      "Black Tower",
+      "Diplomatic Immunity",
+      "Duende",
+      "Justice",
+      "The Stone of Scone",
+      "The Valkyrie",
+      "To Be",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 29 Oct 2026 07:00:00 GMT",
+    "captured": "2026-12-05T22:19:39Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVmRZSmpFWTktd2FKdEJma2RKdURjUDA0UERLSDI4eGFibTR1TmpSTDVYUzRabEt1ZjM5MHo2aXdEZVdreDhKZUhTbTZRel9KZHVHcEE0OXZjckpPRzRJMGFPNWxEWUk3QjI5V2dWdUR3MEhBOEhrYUZQZ24xZkZvb21B?oc=5",
+    "source": "Legacy obituary",
+    "title": "Richard Martin Alper Obituary (2026) - Delray Beach, FL - Beth Israel Memorial Chapel - Delray Beach - Legacy obituary",
+    "summary": "Richard Martin Alper Obituary (2026) - Delray Beach, FL - Beth Israel Memorial Chapel - Delray Beach Legacy obituary",
+    "evidence": [
+      "matched entity: Richard Martin",
+      "event: death (obituary)",
+      "source age: 37.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "9a65efd97e83c9577f0b",
+    "entity_id": "scott_mcneil",
+    "entity": "Scott McNeil",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "scott_mcneil",
+        "name": "Scott McNeil",
+        "kind": "person",
+        "roles": [
+          "voice actor"
+        ],
+        "franchise_titles": [
+          "Highlander: The Search for Vengeance"
+        ],
+        "score": 60,
+        "event_type": "appearance"
+      }
+    ],
+    "roles": [
+      "voice actor"
+    ],
+    "franchise_titles": [
+      "Highlander: The Search for Vengeance"
+    ],
+    "event_type": "appearance",
+    "source_date": "Mon, 08 Sep 2014 07:00:00 GMT",
+    "captured": "2026-12-05T22:19:39Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vRV9TcnRTY2tHcGZPOVVpY3BYYzZhOVRaMUk2c01EQVNwZFlLZHNYSlVsX3kzWGxmaDZVdlFMUWRHQ2R3NjlBeE1VOS1jdmhWYmhpdFRwdk5XQXRUdzJBbkw3T3NkMC1fMGo3LXZYbkxaZWVHSnJn?oc=5",
+    "source": "Seibertron.com",
+    "title": "Metrocon 2014: Scott McNeil Saturday Panel - Seibertron.com",
+    "summary": "Metrocon 2014: Scott McNeil Saturday Panel Seibertron.com",
+    "evidence": [
+      "matched entity: Scott McNeil",
+      "event: appearance (panel)",
+      "source age: 4471.6 days"
+    ],
+    "score": 60,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

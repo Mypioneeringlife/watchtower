@@ -1,54 +1,5 @@
 [
   {
-    "id": "ffb53a2381ee453cda56",
-    "entity_id": "duane_clark",
-    "entity": "Duane Clark",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "duane_clark",
-        "name": "Duane Clark",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "The Wrath of Kali",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "The Wrath of Kali",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 21 May 2015 07:00:00 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanZ6NWtWM0YtVVdZbnNuM0NJaXB5WmJoZnRzbGQxYWswN1ozaWxnN29ob1NLdmFyZWUybk50ekY4YzNlRFprVTBOTFlTVERPN0Z6UXJTRkp3OWd6V1F4eDJxMVJkZ1p3RWRuS3YxVGo2dFAyT25JTWN5dlowSWU4RlM3MVloMU50NjFib1hQRQ?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Duane Clark Obituary (2015) - Hurley, MO - News-Leader - Legacy | Obituary",
-    "summary": "Duane Clark Obituary (2015) - Hurley, MO - News-Leader Legacy | Obituary",
-    "evidence": [
-      "matched entity: Duane Clark",
-      "event: death (obituary)",
-      "source age: 4168.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "eddd46087966908ead4f",
     "entity_id": "edge",
     "entity": "Edge",
@@ -51793,5 +51744,52 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "74c75b1746e21b167147",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 06 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-05T21:58:46Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVluN2lpT3pSUUNKZnBERVVVUHZ4Ty1QSXJieFNPYXhaSm9pMHJyQWJwb2FfeWNqQTdXcXFxVy1ocFlKVGg0ZXhDS3hVN2QxblBQaEJPZTFxWWhKM2pqdUtwZzVGZWhMMW9NVFNsY2ZIeldyTG8zdUNKM3lOd0hJY3FuVng4emJvLTFaLXBBTmE1YWdYS3hwRVpUZmdHajBJNlFxX0FzcHZ0R3ZsRGtzUm1jUHJBRDVWZnVZdg?oc=5",
+    "source": "Yahoo",
+    "title": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like - Yahoo",
+    "summary": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like Yahoo",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 29.6 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

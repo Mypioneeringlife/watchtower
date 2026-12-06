@@ -1,202 +1,5 @@
 [
   {
-    "id": "30fa1098dad8eb31ed27",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 31 May 2024 17:00:47 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yczFuNU44bXlWYktFTWxNVjJlRjVIMzV4MC01U1BIZ2QwMEtWTE5RSWRmaW1iUjNCQzk2QVZXM0p1Rm5zSUx1TFdCTjJaSUJmSFdBWF9ldVNyZDRGZU9wdGNxMDBsQQ?oc=5",
-    "source": "www.newcomerdayton.com",
-    "title": "Raymond James Bruce Obituary Sep 30, 2020 - www.newcomerdayton.com",
-    "summary": "Raymond James Bruce Obituary Sep 30, 2020 www.newcomerdayton.com",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 870.0 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "7d3d7cdab3da7eff2df7",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 28 Nov 2022 20:58:26 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91cG83SnBwbTlETEJ2UTBVa0xnYlRnODVGNERjNTRxT2I5V0lkanNFMTJ0UHdMdmNEd2hQcU1xNFRfTkF6eUpObkxxQjVNeUJNTlJ5R2xoZlhVU2MyeVJrTlRrbHR5UQ?oc=5",
-    "source": "Schrader-Howell Funeral Home",
-    "title": "James Bruce Ratkos Obituary Nov 25, 2022 - Schrader-Howell Funeral Home",
-    "summary": "James Bruce Ratkos Obituary Nov 25, 2022 Schrader-Howell Funeral Home",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 1419.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "983d8e3d550f32470d44",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 76,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 05 Apr 2020 07:00:00 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWEdNNEsxVklxbndiUmpKaHNxX29URlNjNGRFa3FZMHdiZ2xoclJkS2I1YU9tU1hrd24yYmNJNEg4LUJrTXlhTDg0eGhzSi1JRG1NNE9nZjRCT1o1WkRkM21CSzVJYVVLcmhrcmdrZ0xGZ0hFRU5mVzAzMkllSW5ibTVmWQ?oc=5",
-    "source": "A.J. Desmond & Sons Funeral Directors",
-    "title": "Obituary information for James Bruce Kelly - A.J. Desmond & Sons Funeral Directors",
-    "summary": "Obituary information for James Bruce Kelly A.J. Desmond & Sons Funeral Directors",
-    "evidence": [
-      "matched entity: James Bruce",
-      "context: director",
-      "event: death (obituary)",
-      "source age: 2387.5 days"
-    ],
-    "score": 76,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "c1454d62eec7149b6ca6",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 11 Mar 2025 07:00:00 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CV0x4Z3pxTjA1UldUV2hOandUQkFsMmExaV96bnFPRFItNEpGenk4U1RobWxFbG90SEZ0X2NvN1VWelJQTF9PbnBtTXpxMUhvVnZwU2MzXzJsUjJ3bThjUDdyM0hxckVSaGk0NFUwSmd6MWxYREVZdU84N1lZOEk?oc=5",
-    "source": "Dignity Memorial",
-    "title": "James Bruce Obituary - Roswell, GA - Dignity Memorial",
-    "summary": "James Bruce Obituary - Roswell, GA Dignity Memorial",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 586.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "bae2a00cab953d2f06ff",
     "entity_id": "james_bruce",
     "entity": "James Bruce",
@@ -51847,6 +51650,240 @@
       "source age: 4471.6 days"
     ],
     "score": 60,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "f07b605058351e0d90fd",
+    "entity_id": "chad_stahelski",
+    "entity": "Chad Stahelski",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "chad_stahelski",
+        "name": "Chad Stahelski",
+        "kind": "person",
+        "roles": [
+          "reboot director"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot director"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Sun, 08 Nov 2026 14:48:57 GMT",
+    "captured": "2026-12-06T22:01:12Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkbU1HWE1qak5ieUFIYnZnX0xfU21tOWFnSkIyVlZWQmlYb0J4RmR3akZrdmkyQk91YWFDeDhLRmQzbHZMVkhieHZYdUNnUQ?oc=5",
+    "source": "IMDb",
+    "title": "Karoshi: Chad Stahelski’s ‘John Wick’ Replacement Confirms Trailer Release Date - IMDb",
+    "summary": "Karoshi: Chad Stahelski’s ‘John Wick’ Replacement Confirms Trailer Release Date IMDb",
+    "evidence": [
+      "matched entity: Chad Stahelski",
+      "event: highlander_production (release date)",
+      "source age: 28.3 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "cf8169cfdb753cadd18c",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Sun, 06 Dec 2026 13:04:54 GMT",
+    "captured": "2026-12-06T22:01:12Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Xd1pVcF9mV0lGOFJxQTh0OWotRFlzb1dTampLR0FQUTE4NzE3d1o1YnZwUUxUcTBQOWVOM05DeEpadHJsNzlrVF9XbEpaQ211?oc=5",
+    "source": "Digg",
+    "title": "Henry Cavill’s Highlander reboot is set for 2028, TheScreenPulse says - Digg",
+    "summary": "Henry Cavill’s Highlander reboot is set for 2028, TheScreenPulse says Digg",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Highlander (100)",
+      "source age: 0.4 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "463750221d4613bc9611",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Sun, 06 Dec 2026 18:22:43 GMT",
+    "captured": "2026-12-06T22:01:12Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVVdYNDlrODZxMDJMNmNIaFpLLTZkV0hZMUFyNjg2TDc3dlNIQUMxVnhRa1EzdW92ZTBNZzBDanZkNWVLbVhaRzJQV1d3V2pad0liYjBjMHlnQk5vUHdxb0RYSDNxMF9lall1bFRSREphdDIweE9IQVJadjdDYW14VUN3?oc=5",
+    "source": "ScreenRant",
+    "title": "Henry Cavill’s New Highlander Adaptation Release Window Reportedly Confirmed By Amazon - ScreenRant",
+    "summary": "Henry Cavill’s New Highlander Adaptation Release Window Reportedly Confirmed By Amazon ScreenRant",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 0.2 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "dbbee52d3dc068fdeca2",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 21 Sep 2026 22:05:15 GMT",
+    "captured": "2026-12-06T22:01:12Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IU21zYmc4TUtoOFJURjVqTGU3NHFQbHhCQU16RElKZm9JdDJOUGtNR2w0YUZ1V1o2TmpqdzZCWVo5Z0RQZV83TzVEV19BUQ?oc=5",
+    "source": "IMDb",
+    "title": "Highlander Confirms New December Release Ahead Of Henry Cavill Era - IMDb",
+    "summary": "Highlander Confirms New December Release Ahead Of Henry Cavill Era IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 76.0 days"
+    ],
+    "score": 74,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

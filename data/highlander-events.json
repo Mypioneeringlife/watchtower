@@ -1,56 +1,5 @@
 [
   {
-    "id": "15f4e9964b2e0ff2432d",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 15 Jan 2024 08:00:00 GMT",
-    "captured": "2026-10-18T18:07:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVlNHYVpMOUxHN0h0Vk1WYnIwQVN6cXNTcGE1dmRVLWVMSVJ1aHY5Qkh2V3BWcUoyZ3BnMUM5V2ppNWJvM1l4a1gzQ0FHcFRQV1lfSlpLb0NTdTB4bDZfR1VDTGZfbkFyWkpPeXNtTW9CdVBOVlo5MzBtM0NGSUhfRlp3?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Karen Harris Justice Obituary (2024) - Valley, AL - Vance Brooks Funeral Home - Phenix City - Legacy | Obituary",
-    "summary": "Karen Harris Justice Obituary (2024) - Valley, AL - Vance Brooks Funeral Home - Phenix City Legacy | Obituary",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: death (obituary)",
-      "source age: 1007.4 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "da09b0a4c0d24c488b69",
     "entity_id": "kathleen_barr",
     "entity": "Kathleen Barr",
@@ -51854,6 +51803,55 @@
     "score": 56,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "b023d067d951fd922862",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 00:37:33 GMT",
+    "captured": "2026-12-07T11:58:50Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BY1Rla0M3enpHZ0o3cmtXbWlEc1hNVTZOOURxNzluOEkwTmZjb05DVndsTkJwempiRXNuMGxoalpXeHU5SndnQU9iaWtIcndMM01LXzVUMHJvUHdBZWwwakRmYWNQdlJKMno0dWpMdWJGNEROeXc?oc=5",
+    "source": "Dark Horizons",
+    "title": "“Highlander” Reboot Won’t Hit Until 2028 - Dark Horizons",
+    "summary": "“Highlander” Reboot Won’t Hit Until 2028 Dark Horizons",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.5 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
     "status": "new"
   }
 ]

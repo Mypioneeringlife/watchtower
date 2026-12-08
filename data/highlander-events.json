@@ -1,176 +1,5 @@
 [
   {
-    "id": "ff7eab9261c9f871a7ec",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 30 Jul 2026 15:25:04 GMT",
-    "captured": "2026-10-19T20:36:45Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuUWQ3X016c041RDBVZm53SWJVZG9Hc0tsdDlvdjQtUEE1YXloX1FSZ251azVIMDl2N2o5RGdkQS1vQnhGUUt0cm1QVW90a1A2Q2c5czQ2M1cxc1BmdEo5ZmdBTERiaVBGSEE?oc=5",
-    "source": "BlueRidgeNow.com",
-    "title": "James Bruce Turner Obituary Jan 16, 2023 - Hendersonville Times-News - BlueRidgeNow.com",
-    "summary": "James Bruce Turner Obituary Jan 16, 2023 - Hendersonville Times-News BlueRidgeNow.com",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 81.2 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "1c757fc98decc13fcc7b",
-    "entity_id": "james_thorpe",
-    "entity": "James Thorpe",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_thorpe",
-        "name": "James Thorpe",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Deadly Exposure",
-          "Diplomatic Immunity",
-          "Indiscretions",
-          "Money No Object",
-          "Sins of the Father",
-          "The Modern Prometheus",
-          "The Valkyrie",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Deadly Exposure",
-      "Diplomatic Immunity",
-      "Indiscretions",
-      "Money No Object",
-      "Sins of the Father",
-      "The Modern Prometheus",
-      "The Valkyrie",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 20 Nov 2008 08:00:00 GMT",
-    "captured": "2026-10-19T20:36:45Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0k5MXVkejc3aU43TUFuc0tHbUhoaENkMmlncEZ5OWNaZVFtNFpNaFpZY3hOSXBGMDRfWFMyb1Y5V213a21tY3Y5TENvVU0zNVZ2SE1tRDhCSlhPZjQ2eEdQNFV3VzhmREhBUG5wM3R0cWhlUENoMU9OaFV4ZDBXVktfV0VQOHpC?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "James Thorpe Obituary (2008) - Allentown, PA - Morning Call - Legacy | Obituary",
-    "summary": "James Thorpe Obituary (2008) - Allentown, PA - Morning Call Legacy | Obituary",
-    "evidence": [
-      "matched entity: James Thorpe",
-      "event: death (obituary)",
-      "source age: 6542.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "421b7f8775976d512be6",
-    "entity_id": "james_thorpe",
-    "entity": "James Thorpe",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_thorpe",
-        "name": "James Thorpe",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Deadly Exposure",
-          "Diplomatic Immunity",
-          "Indiscretions",
-          "Money No Object",
-          "Sins of the Father",
-          "The Modern Prometheus",
-          "The Valkyrie",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Deadly Exposure",
-      "Diplomatic Immunity",
-      "Indiscretions",
-      "Money No Object",
-      "Sins of the Father",
-      "The Modern Prometheus",
-      "The Valkyrie",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 07 Feb 2023 17:13:03 GMT",
-    "captured": "2026-10-19T20:36:45Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTlBGcnBwY3p3R1JwY3praUpUX2k5M1Y0a1RHQ1JQdnBtdjVwYW91TVhfNUgxb296RVd2LVBCeHJQVDVfZzRlcXhDZ2czV1VaTjRHajg1T0dKLTBiYUFCTmYyWjQwd0gwd2F0RTg5VnRUQjhfeWhlTms0eVhqeVJqejB1aU90eEVfLWlBOXZHNUZibzJRYnotd0VhaWd2QQ?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "James THORPE Obituary (2016) - Whanganui Chronicle - Legacy | Obituary",
-    "summary": "James THORPE Obituary (2016) - Whanganui Chronicle Legacy | Obituary",
-    "evidence": [
-      "matched entity: James Thorpe",
-      "event: death (obituary)",
-      "source age: 1350.1 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "052062bc455ba38f8bcf",
     "entity_id": "larry_ferguson",
     "entity": "Larry Ferguson",
@@ -51848,5 +51677,148 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "70caaa8f5ae46c834e90",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 13:17:25 GMT",
+    "captured": "2026-12-08T20:46:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybU12dlNaREtYZl83dHd5dzhBRy1iTmhfc0pFcFZiUVAwMk9aSndjMHNTLWFkbVNpclAyZWdPMnRlSDh5UDFEdExsSDhTZ2dxUXNOaFN0V281ZGE1NkV4al9HZnZDc0s5ek9fSQ?oc=5",
+    "source": "MovieWeb",
+    "title": "Henry Cavill's \"John Wick With Swords\" Remake of Action Cult Classic Gets Release Date - MovieWeb",
+    "summary": "Henry Cavill's \"John Wick With Swords\" Remake of Action Cult Classic Gets Release Date MovieWeb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: remake",
+      "event: highlander_production (remake, release date)",
+      "source age: 1.3 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "52f434bfea210304a5cc",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 01 Dec 2026 14:19:41 GMT",
+    "captured": "2026-12-08T20:46:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakU4YXZJUERIZFJxX3NlV1FXX2UzNEhxeVlwRGhGYURxalpvSmVVdk5PVnFNa3RTMDRleG5mcm9Zc3hhMnl6c3ZQRHd6SmVjUnlvMFNOSHMyX2pLMTE4TGE2Z3lhaTNzY3NkM0c1am9VTjhaNDdhQ1h2THJoRE1TMjVyUDV2RFE4T2ZacUp6SzlFWHQyTUpZVkxRbXhGZVc3T0dKZ3Q3cWNTOGJYblF3?oc=5",
+    "source": "Yahoo",
+    "title": "Voltron Trailer: Henry Cavill Leads Live-Action Remake of Beloved 1980s TV Show - Yahoo",
+    "summary": "Voltron Trailer: Henry Cavill Leads Live-Action Remake of Beloved 1980s TV Show Yahoo",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: remake",
+      "event: highlander_production (remake)",
+      "source age: 7.3 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "18e5e864efdbf9817f53",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 06 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-08T20:46:42Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnlvTktUb1lucXlsaGJfWk5jVnZ6Ulh5bFUxdU84QlVVNl9RWUYxQ2hTN3VlVUxZY0s4REZQRlNLZDRHZXpXMExfSlZ6cThLTm5BckpqWmsxUUFSbWZVVGZjMk1xNVN2N1dMMG5EOE10R0g4SHYta18ySDhPMVFILUY1YURRbVBCWjJ1XzVyakxJZw?oc=5",
+    "source": "AOL.com",
+    "title": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like - AOL.com",
+    "summary": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like AOL.com",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 32.5 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

@@ -1,197 +1,5 @@
 [
   {
-    "id": "6b0021f1dc78607d0982",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Sat, 28 Oct 2023 07:00:00 GMT",
-    "captured": "2026-10-21T07:57:00Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxMDM2MlpCVU82RUVRblNMR1lCemFiaVlBUGY1TUx0b3k4NXgyX2RheUZrWkZkRlV2ZW50ODU5c3ZEQ3EyZFh1THZJXzJXNEQ1TzV0cEtXeDJyY1IwSDZWZ2FVUEt0Q1I4aHBYRw?oc=5",
-    "source": "Giant Freakin Robot",
-    "title": "If Highlander Continues, There’s Only One Way To Do It - Giant Freakin Robot",
-    "summary": "If Highlander Continues, There’s Only One Way To Do It Giant Freakin Robot",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 1089.0 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "13274337d38b32b19720",
-    "entity_id": "russell_mulcahy",
-    "entity": "Russell Mulcahy",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "russell_mulcahy",
-        "name": "Russell Mulcahy",
-        "kind": "person",
-        "roles": [
-          "cast member",
-          "director"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II",
-          "Highlander II: The Quickening"
-        ],
-        "score": 75,
-        "event_type": "other"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "cast member",
-      "director"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "other",
-    "source_date": "Tue, 22 Apr 2025 07:00:00 GMT",
-    "captured": "2026-10-21T07:57:00Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMk9IcUxYZ1YtRGdFZUpPWm11VGNHOTJZNW9ZNmY4aWNfUURrWDZYbk03Z2JMeUVhN3dONnpKMHIwZWZyUy11aUJ4WXhfcGtsakQ2a1p0M3dEV0NiTjU3VmdaS29TdzBIZnRUa1pvV1hmNEdINzN6Y3Vyb3VRaTg5ZmlFY0ljWHVMRU5oVHNNUEVLS1VuSUtrQjM5bFc1VDlGVDF2ZGhMNGNkb0xjV3FLNUxTNm9UUWVvblVLZDVQMDJ5M3VsdWoxWmdNU2JDUjBGbThGVk1fNXlXZ0EzLUJGOFI4X2k2ZkU1MlBGN0hmSkVIT0pGam1sbXNiN2wwUGEybkZMeE9UbVFNaHYyczVJSVJpMi14Q1k1T3c?oc=5",
-    "source": "Bounding Into Comics",
-    "title": "Kaiju History: 40 Years Ago, Ozploitation Director Russell Mulcahy Made His Best Movie Not Called ‘Highlander’ Or ‘The Shadow’ - And It Stars A Giant Killer Pig - Bounding Into Comics",
-    "summary": "Kaiju History: 40 Years Ago, Ozploitation Director Russell Mulcahy Made His Best Movie Not Called ‘Highlander’ Or ‘The Shadow’ - And It Stars A Giant Killer Pig Bounding Into Comics",
-    "evidence": [
-      "matched entity: Russell Mulcahy",
-      "explicit Highlander reference",
-      "context: Highlander, director",
-      "also matched: Highlander (70)",
-      "source age: 547.0 days"
-    ],
-    "score": 75,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "0bb2b1247b9f7e3bba59",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Thu, 29 Jan 2026 08:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdVlTck1uVFBzSFh3S1RMMFB2U1FyVnlvQWFYb04wcGgxUlpqOHphejJRMlhDalhGSDZjTHVhdXdOeHNmQmczWEpDWHZHVzR5Vi0tcFlYUEctY0ZyVUYzUkRJOHBFaFpVOUV4RndYYVZJeUVHMFJ2UlBWS0pvbmJjZUFRRktiOTdqa1ltSTh6TXJzZTZ3dmJBdGZxQm12SktHdnJsX0MzUEx0cFNsMTBMU1pOd3NxUmpmMzRTTlpRaWx3NG9Lb3NLVEQ1R3hsdmtTVVN0ZlFHNmotTU1oMWI2NkViZ2U?oc=5",
-    "source": "IGN Southeast Asia",
-    "title": "Henry Cavill Is Ready to Unsheathe His Sword in First Look at Highlander Reboot From John Wick Director Chad Stahelski - IGN Southeast Asia",
-    "summary": "Henry Cavill Is Ready to Unsheathe His Sword in First Look at Highlander Reboot From John Wick Director Chad Stahelski IGN Southeast Asia",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, director, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Henry Cavill (100)",
-      "also matched: Highlander (100)",
-      "source age: 265.3 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "ef3fc137fd16877cdb89",
     "entity_id": "henry_cavill",
     "entity": "Henry Cavill",
@@ -51876,6 +51684,163 @@
       "source age: 27.7 days"
     ],
     "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "7a2e3086b935f59334be",
+    "entity_id": "chad_stahelski",
+    "entity": "Chad Stahelski",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "chad_stahelski",
+        "name": "Chad Stahelski",
+        "kind": "person",
+        "roles": [
+          "reboot director"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 54,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot director"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 07 Jan 2026 20:25:25 GMT",
+    "captured": "2026-12-09T15:22:20Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WYTNwdlFmNG94OFlzd3RPUG9fVjBlaUluZ3Y5NktncjBxaEFWZzFhZVI3M2tNeUdxa3BaN0MwTzR0U3hBUkhnOUNuYm5DUQ?oc=5",
+    "source": "IMDb",
+    "title": "‘John Wick’ Director Chad Stahelski Signs First Look Production Deal With Lionsgate - IMDb",
+    "summary": "‘John Wick’ Director Chad Stahelski Signs First Look Production Deal With Lionsgate IMDb",
+    "evidence": [
+      "matched entity: Chad Stahelski",
+      "context: director, production",
+      "source age: 335.8 days"
+    ],
+    "score": 54,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "de61c1858832900a587b",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 12:35:00 GMT",
+    "captured": "2026-12-09T15:22:20Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZm16MVB3WTQtbllfaHlNQzQ0SzlFdnV1RWNNdUtONk1PblY3ZVNMRTZyME5RcmwzVmNEbXp2SUZ3OWgtQ3YyUVdhazFxWnFrRTZyT3lMTVJxWGdjVkFWQnRPcGRQMWVHUEFOQTVGTE5fdDlGRFE5VFdob1M2X0RVUk53Nmd2ZWtwVzZuaVU4MWt4WEVQSlBRQVZkVTF3ano5WmZiS9IBqgFBVV95cUxQQnFlWUhzYlFLS1M4QllMaXpWa2t2cmNoR0JlSzEzWVVTOFBhMkMxWFVEdUwyOG5WcTltLTd4NW9OQ2dEdmhoUkNsNjlNUDFraDc5QUw0NVlqOGlxYkdqT0ozWV9HQ3JCWk5LZG5kY2UxNDRKUVdKR3Z6VzRLa2trdl9VZEFST2F1RjFsN0tNcTBUWmVRY1hqRFEyV2ZUakJ5czJVQUJKRzFKdw?oc=5",
+    "source": "ComingSoon.net",
+    "title": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon - ComingSoon.net",
+    "summary": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon ComingSoon.net",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot, release date)",
+      "also matched: Highlander (100)",
+      "source age: 2.1 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "c4b03e79166fe36fdaf2",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Tue, 08 Dec 2026 20:40:47 GMT",
+    "captured": "2026-12-09T15:22:20Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkk4NC1wTno0djRKbnpDb0swMUxFV0JvaUFjWllRaXZzMVdydlktdkRzS1Zuc0RTSXgwU2Frenpob3NvWGNuMlZqbmNPTVR6dGltQWNFNzJkdnRtSWZiTGpiOFNULWpUanBqTUhQWl9GdkZpeGJjektxMzNqVlBSSHVHZ0J1YkU3TFR4X1lkQmhNLVVrRy1NdUZSU2FDN2VVdVdheFQta3FMX2w1dzNBRkJ3?oc=5",
+    "source": "Foro3D",
+    "title": "Highlander: The Original Screenplay arrives in comic form with Widen's initial script - Foro3D",
+    "summary": "Highlander: The Original Screenplay arrives in comic form with Widen's initial script Foro3D",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 0.8 days"
+    ],
+    "score": 70,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"

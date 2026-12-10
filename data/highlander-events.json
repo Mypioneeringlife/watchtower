@@ -1,794 +1,5 @@
 [
   {
-    "id": "ef3fc137fd16877cdb89",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "other",
-    "source_date": "Fri, 20 Jun 2025 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaTdnajM3cjdpckFtSzRzdVlzOFlxM1M5cFhRYUYzZTIzMG9yZ1hrYUxsNUJERjI5QVM3ZVlJUmw3aU50UVJydmdpd3NKaFBFRUd3Q2Y5aW9pRmluMUxvdXR5RnpXNXp6VVk1Nk9lYm9mUFFFRnlFbzlzNGtzRWU1TXVBSGxPZlNZVlV3UUctS0h6Y1NNbnIwRmp4MTlGblk4?oc=5",
-    "source": "Variety",
-    "title": "Russell Crowe Joins Henry Cavill in ‘Highlander’ - Variety",
-    "summary": "Russell Crowe Joins Henry Cavill in ‘Highlander’ Variety",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander",
-      "also matched: Highlander (70)",
-      "source age: 488.3 days"
-    ],
-    "score": 74,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "100a6410be7441cdb7dd",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Fri, 07 Apr 2023 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnRjQmo0ZTlYbi1pODJTcm43NGZPRUxTLW5ndVBuS0NUbi02TmFzOGZCNG5rRlNUZzdlelg1bDlXUU5hSWh4UWY5S1VBdm9tSFM2SFhPajRYdXo1QWFJS0dmVy1NNlF1M3hWQVZMLWtxMVJfNFBmdG1wdDFvQU9uVjBpUFJGbk1CSTRxVW93NDhrRF9LZ3FEa28zNEJWMXg4QmVZZkl2WXF3UUVUaTdJYXdfNmZyS00?oc=5",
-    "source": "Looper",
-    "title": "Henry Cavill's Highlander Reboot Should Ignore The Movies And Look Only To The TV Series For Inspiration - Looper",
-    "summary": "Henry Cavill's Highlander Reboot Should Ignore The Movies And Look Only To The TV Series For Inspiration Looper",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 1293.3 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "426e704efe930a7d00ab",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 78,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 20 Oct 2024 17:37:28 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaHdFclpMNTRUa2w2VHpzQVJRLS1HUFpRM1hlS0hLYnhGUlBIRG5RZnN0RndQYmpPbUc2Z1B1QkM0ZmVuM3c4RVhJNlhsYjctLXVmbnBNakJRUURmdDJFdWlFTGFEY19Cc09qeGZfWXdHOFVpaTIyRzBuQ25lcDJ6X3JOb0dJd2xNa1N3WEkyaE90MjNLY1pJRE1Jd1hoT2xaazZKTnhaUWtkalVVMjE4X1dOQ2txS29oUDZDcFlBOHlkc3lhcE5kN0RqbjlrWVdmZWFLWlllVjQwWXNSYW1DQ1VGX1g1SUU4RUFOaENpVmI?oc=5",
-    "source": "Warhammer Community",
-    "title": "The Exodite Himself, Clancy Brown, Explains What it’s Like to Play the Last Scion of a Dead World - Warhammer Community",
-    "summary": "The Exodite Himself, Clancy Brown, Explains What it’s Like to Play the Last Scion of a Dead World Warhammer Community",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "event: death (dead)",
-      "source age: 730.9 days"
-    ],
-    "score": 78,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "e5594118fcac60b4dfdb",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 78,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 26 Apr 2018 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFhFUDhlZnNLSzF5SE1JVUt2NjFGd1VfY0dUeGJGdmltSzdCRUdIWjkwdzQwanlnM3ltMTh4azlMLWM1MnBfWE1GblpGSng0ZVBFUGdJN215MkZPTkM4M3NScjNXTTRkOHlmVEltc0ZIbDg2UllFbC1saGZoVmo1MGUzdlJUUktrQWt1Qk02NXBUUQ?oc=5",
-    "source": "A.V. Club",
-    "title": "Clancy Brown on his diverse career, from playing baddies in Starship Troopers and Shawshank Redemption to voicing Mr. Krabs - A.V. Club",
-    "summary": "Clancy Brown on his diverse career, from playing baddies in Starship Troopers and Shawshank Redemption to voicing Mr. Krabs A.V. Club",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "event: death (dies)",
-      "source age: 3100.3 days"
-    ],
-    "score": 78,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "ab0d02ffe4dee399cff6",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 72,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Sat, 21 Apr 2018 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SX3daMFFCdkhUZUx0NVFKQk95ZXM3b2gyVHNWSEh2aF9CcW9zWEZkR3BqWDZ4dk9qa3NTbWhFOTY1OVlRNDgxMGJURC05UQ?oc=5",
-    "source": "Ain't It Cool News",
-    "title": "Wheels talks with the immortal Clancy Brown about HIGHLANDER, hanging w/ John Malkovich & SUPERCON! - Ain't It Cool News",
-    "summary": "Wheels talks with the immortal Clancy Brown about HIGHLANDER, hanging w/ John Malkovich & SUPERCON! Ain't It Cool News",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "context: Immortal",
-      "also matched: Clancy Brown (72)",
-      "source age: 3105.3 days"
-    ],
-    "score": 74,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "238fa611290f5ccc542e",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 58,
-        "event_type": "new_project"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "new_project",
-    "source_date": "Mon, 12 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEtHQVp5dWxaUDFQbWJCXzNHSkdCV1NfaWc2blNMMmdRYUgxcF9FOEkwOE55VHZudUFEcUYtVjEwMUNMTl9iUUJNdEdXcVd0Z1RiR0lTTDMzenNnaEhWMVBYTXVhME9MbDRjWVdCai1QUTRzY1ZRSW5KY1dLMW0yQ2p4S2dXcjBvaFlOdnBsS3dhMzJKS2VBOWpzTEZUcDNPUTlOWjBRQjgteC1MRFhSY2k5ZlRBYTJzdHpXS1JITQ?oc=5",
-    "source": "Kansas City Pitch",
-    "title": "Director Ryan Spindell and star Clancy Brown chat about their new film The Mortuary Collection - Kansas City Pitch",
-    "summary": "Director Ryan Spindell and star Clancy Brown chat about their new film The Mortuary Collection Kansas City Pitch",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "event: new_project (new film)",
-      "source age: 2200.3 days"
-    ],
-    "score": 58,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "b9d183ef9aaccfd1ffeb",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 64,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "interview",
-    "source_date": "Wed, 02 May 2018 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVFpQRjhOdC1pZWZQMEpPTXNNX0ZjUHZGOW5hQnl0N0FvNW1zYTk5MjNUOGxNZENUNzRVczZ1aVliekFyei1mangwTHczSnoxRjZDNTdkT0p6ZHpnNlFDaFdqN0pSc3pYRHVGV05OcTNzTlI3dXFVQUJCNEVKcHRVcU44aGVxcUlCcU5oV2RuVEY4WFJvVV9RVlFYY2JmRWlaXzNiQTdDdkU0TklYN2J30gG0AUFVX3lxTE9KYjdGWjk5Wi1lM01tYk40VHo5UldkRzdJNExNRTkyZ2N4TnMwZG1Lem5rWWxzeGpMdURHTDhQRWJYRmJ5N1FscXF0anFJYnlIRnlHTHkyOXFmUUlBaEkxLTZKWktsY19LeE15QWZLOGp0Q2dWZy1JdEs3cF9qVFNlci1NWVU1RjVSUDc0OWFnQWwtOVZ2Q3JwNWdySjRESnJhUVFZV2I2QW00YXk2Xy05eE4wVw?oc=5",
-    "source": "ScreenAnarchy",
-    "title": "Interview: Clancy Brown Talks SUPERCON, BUCKAROO BANZAI and '80s Nostalgia - ScreenAnarchy",
-    "summary": "Interview: Clancy Brown Talks SUPERCON, BUCKAROO BANZAI and '80s Nostalgia ScreenAnarchy",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "context: interview",
-      "event: interview (interview)",
-      "source age: 3094.3 days"
-    ],
-    "score": 64,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "94024fb20ce0cb235910",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 64,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "interview",
-    "source_date": "Mon, 12 Apr 2021 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTWpiaWV0N0RsUzRNUlZZc3Vpd29PN0ozUlpXYUZrQk91VVhybDFLQmowOU1xOWRSdndVSWFFY0QwaDdZZjIzVG1idU1QdERXd3ZialdnZ2UyRUpDSWF3aTRLV0JTOWJ1ZWN5V1Z3TW1FelA3VnVZQm9MV04xMEVjbnVQTkJfS3FyRWU1NHhOTERmRlIyNHV5YmpDclFlQTFJTGZGZW1LVUQtbERQUlgtZm5relVxVjZfUXZBVnV0b0QwLUdJRmQ5TWtpQ2NodW92TU5JdndvQmtoelRYWTZVZw?oc=5",
-    "source": "Looper",
-    "title": "Clancy Brown Talks New Horror Anthology Movie The Mortuary Collection - Exclusive Interview - Looper",
-    "summary": "Clancy Brown Talks New Horror Anthology Movie The Mortuary Collection - Exclusive Interview Looper",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "context: interview",
-      "event: interview (interview)",
-      "source age: 2018.3 days"
-    ],
-    "score": 64,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "51091517560b74f4bc6e",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 66,
-        "event_type": "appearance"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "appearance",
-    "source_date": "Fri, 24 Jul 2009 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0s3OVdubC1jeWQwbmJWSWtUQlQ4d3BIc2RDZExKbmFHUjU4ZF96U0ZVX2FIZmVtLVhHQWhaZ0JibFVQclBGVFh3Rm9aUHJQckRQU2NteW5UbE1rcGdBeGIwVUx3VFJkUmptcW1oNS1DUnZyc0h3QXZld0J0ZUxyTE1iWGVrWFBlX3ZPcVVPejBwZjhWNG5TSmNndmtKbnlJa2lYSmZRQ3kzcGJHRWh1cWlyVXpFVkJJNXc?oc=5",
-    "source": "SlashFilm",
-    "title": "Comic-Con: Voices Of Clancy Brown And Paul Giamatti In The Goon; No Director Announced - SlashFilm",
-    "summary": "Comic-Con: Voices Of Clancy Brown And Paul Giamatti In The Goon; No Director Announced SlashFilm",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "event: appearance (comic-con)",
-      "source age: 6298.3 days"
-    ],
-    "score": 66,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "22f8a3c8d381f8a41ead",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 64,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "interview",
-    "source_date": "Tue, 02 Mar 2021 08:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSjJ4S2oyalJpcUFZdHIyVE53NkY2SzVoQzF1cE5qTXB1eGg3cVFKaFNxOEdnVG8zWFVKdEhqNWhJbklnbnhzTkIzUXJybnBIZktqS3ZSeF9RUkRtOTJ6VW81LUVzdnBQOHdzWUNIOFM5dEJwZ2N1ZHM2Z1h5ektCSlQ1STBjVDVxM2Y5ZGRVNkZWNzg?oc=5",
-    "source": "ScreenRant",
-    "title": "Bill Fagerbakke, Carolyn Lawrence & Clancy Brown Interview: SpongeBob & Kamp Koral - ScreenRant",
-    "summary": "Bill Fagerbakke, Carolyn Lawrence & Clancy Brown Interview: SpongeBob & Kamp Koral ScreenRant",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "context: interview",
-      "event: interview (interview)",
-      "source age: 2059.3 days"
-    ],
-    "score": 64,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "e5bb64f464839e8fc7aa",
-    "entity_id": "clancy_brown",
-    "entity": "Clancy Brown",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "clancy_brown",
-        "name": "Clancy Brown",
-        "kind": "person",
-        "roles": [
-          "The Kurgan",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 64,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "The Kurgan",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "interview",
-    "source_date": "Wed, 14 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-21T14:04:17Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbWduV2FWeTB3bWxWalZJLWYwZWFiYXVISW1EVjF3Um0tcmNzaUswM2ZNc1ZMdDc2aWhROVVNOC0teko5Szg4NG1WOGxhMGNoVF9CTjllN1ZjWVhGNkhvRnRseEh0amwxOTE2ckVpUmZ0aVZRRmVaMS1ySkpqd0hUZkdLdlVxTlU?oc=5",
-    "source": "ScreenRant",
-    "title": "Ryan Spindell & Clancy Brown Interview: The Mortuary Collection - ScreenRant",
-    "summary": "Ryan Spindell & Clancy Brown Interview: The Mortuary Collection ScreenRant",
-    "evidence": [
-      "matched entity: Clancy Brown",
-      "context: interview",
-      "event: interview (interview)",
-      "source age: 2198.3 days"
-    ],
-    "score": 64,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "6c0dfd390a601f48eabb",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Sat, 17 Oct 2026 02:00:14 GMT",
-    "captured": "2026-10-21T18:50:40Z",
-    "urgency": "high",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHo4Wk5IM0hBbWpvU3RnS2NYSHZ6LXR5UnV3T2l6MFJFWjNzWGxIV3o4bUREbWZLNWhLX1phS3REV3REODA0WW5hRnRJbXhqZk1kUEo3VEdvMVAwSFlpTHlYQU9XMmdENEZEZGlDbjlTWkpoX2JTMzY3dUhPVFVjeVVnTnZBeUxs?oc=5",
-    "source": "Comic Book Resources",
-    "title": "10 Movies To Watch If You Can't Wait for Henry Cavill's Highlander Reboot - Comic Book Resources",
-    "summary": "10 Movies To Watch If You Can't Wait for Henry Cavill's Highlander Reboot Comic Book Resources",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 4.7 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": true,
-    "status": "new"
-  },
-  {
-    "id": "5644e3a64b766ae93258",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 78,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Wed, 31 Jan 2024 08:00:00 GMT",
-    "captured": "2026-10-21T18:50:40Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnhKZlh1RGgybTFVMEp6amg1blBHOE1ZenlQRFhzMXV3bF94Nk1naVFKbU9JZFp2SXJLenJ3VFpUN182UGc0c2xwdmYtMnZ2d2d1OEdmckx5aHkxMVdJOHR5TERvQ1JNXzZoWmtIbC1TMzhVTlltZm02VTl0N2FuQ3Z5aEtJZw?oc=5",
-    "source": "ScreenRant",
-    "title": "Henry Cavill's New Director Wants To Make A Superman Reboot Movie With Him In A Fresh DC Universe - ScreenRant",
-    "summary": "Henry Cavill's New Director Wants To Make A Superman Reboot Movie With Him In A Fresh DC Universe ScreenRant",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "context: reboot",
-      "event: highlander_production (reboot)",
-      "source age: 994.5 days"
-    ],
-    "score": 78,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "11f1736e322e71a6d01f",
-    "entity_id": "christopher_lambert",
-    "entity": "Christopher Lambert",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "christopher_lambert",
-        "name": "Christopher Lambert",
-        "kind": "person",
-        "roles": [
-          "Connor MacLeod",
-          "actor",
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II",
-          "Highlander II: The Quickening",
-          "Highlander III",
-          "Highlander III: The Sorcerer",
-          "Highlander: Endgame"
-        ],
-        "score": 100,
-        "event_type": "health"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "Connor MacLeod",
-      "actor",
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II",
-      "Highlander II: The Quickening",
-      "Highlander III",
-      "Highlander III: The Sorcerer",
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Sun, 09 Aug 2026 07:00:00 GMT",
-    "captured": "2026-10-21T19:18:51Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNelAxM3FlRDRPTmVIanJ6SU9HN21ZcFB1d050R3J4cDQxR0EyV1NPejlxN2dpZkxScnNQc1JHWk1heUpJMkxEa3FGU2cycHNuMmZ4SUNDMkk0cE1qeGY5V2Z3Y0k0dmNaNTUtc0JIb3VsemhkTks1bmpSaWJ2UldjYWVaTWRFSE85cDkwNEdhN0pXX1ExaWFqUnNpR2dIRXRwN2tUWlVUdUZOV2U3R1dRQ0NYSHBkeTNYeE5KU0I5VV9HZ1djNDBGdDV30gHSAUFVX3lxTE5iT1dHcDRwZWZNYnphSG1Yejcyam9KMWdvZXlrZXhzdExia2Y2VEYySUJxUENMZUp5OWNZLTFZbjhZM0JwenVmMk1mN0pKcmhKeTVuLUxiaExJd1luZFBSUTlJV1pfSGhfUS1fZjRKUEZWTzY3cURvelk3c2xvWXM3ckJqRUNvczJXbjI4eWFCZURsX1VpcU9FdGQzY3V6Z1V1d0Q4LVJrZWVJVElkOFNheVVZVVh5ajd2Ui1Xa0pweE1HRnRudkpYUmlyWXczWjMtZw?oc=5",
-    "source": "NBC4 Los Angeles",
-    "title": "‘Highlander' star Christopher Lambert leaves Pittsburgh fan convention early after health scare - NBC4 Los Angeles",
-    "summary": "‘Highlander' star Christopher Lambert leaves Pittsburgh fan convention early after health scare NBC4 Los Angeles",
-    "evidence": [
-      "matched entity: Christopher Lambert",
-      "explicit Highlander reference",
-      "context: Highlander, convention",
-      "event: health (health)",
-      "also matched: Highlander (100)",
-      "source age: 73.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "7d58d93a9e8a6b25adb3",
     "entity_id": "henry_cavill",
     "entity": "Henry Cavill",
@@ -51841,6 +51052,761 @@
       "source age: 0.8 days"
     ],
     "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "20b3c8388aa4f8c59f13",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Wed, 09 Dec 2026 20:35:40 GMT",
+    "captured": "2026-12-10T05:43:10Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcGN4bEw0SEhreUFlMWtyX001YkxSOHpOT29kY0hhd3AzeW9FRlByeWNhYzFKUWxRZmFNUzFvcDg5QmRNNHhHNklnZWxySXF0dWFMTUdFT0hsTUFXRm0xdTlheHFlRDZWdTYzNGYyTUQ1NVlIalNUQm1tdWhMSmotOVN4UmFubHFMckQwTko1LWtiLUF5WmRvcE9DVjZsN2dSUzY2ZXFjdEhXbzZsamlIY2ZHcTR5WmRyS1U1WFFpSERlZXB6WWdHbXdR?oc=5",
+    "source": "action-flix.com",
+    "title": "There Can Be Only… A 2028 Release? HIGHLANDER Reboot Reportedly Delayed to the End of the Decade - action-flix.com",
+    "summary": "There Can Be Only… A 2028 Release? HIGHLANDER Reboot Reportedly Delayed to the End of the Decade action-flix.com",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.4 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "74bc88f78b65d5290540",
+    "entity_id": "dennis_berry",
+    "entity": "Dennis Berry",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "dennis_berry",
+        "name": "Dennis Berry",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Archangel",
+          "Avatar",
+          "Counterfeit, Part 2",
+          "Deadly Exposure",
+          "Deliverance",
+          "Eye For An Eye",
+          "Eye of the Beholder",
+          "Finale, Part 2",
+          "Highlander: The Raven",
+          "Indiscretions",
+          "Legacy",
+          "Methos",
+          "Not To Be",
+          "Nowhere to Run",
+          "One Minute to Midnight",
+          "Patient Number 7",
+          "Pharaoh's Daughter",
+          "Prophecy",
+          "Reasonable Doubt",
+          "Run For Your Life",
+          "Sins of the Father",
+          "Something Wicked",
+          "Testimony",
+          "The Colonel",
+          "The Innocent",
+          "The Lamb",
+          "The Return of Amanda",
+          "The Revolutionary",
+          "The Samurai",
+          "The Vampire",
+          "Through a Glass, Darkly",
+          "Till Death",
+          "Unusual Suspects"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Archangel",
+      "Avatar",
+      "Counterfeit, Part 2",
+      "Deadly Exposure",
+      "Deliverance",
+      "Eye For An Eye",
+      "Eye of the Beholder",
+      "Finale, Part 2",
+      "Highlander: The Raven",
+      "Indiscretions",
+      "Legacy",
+      "Methos",
+      "Not To Be",
+      "Nowhere to Run",
+      "One Minute to Midnight",
+      "Patient Number 7",
+      "Pharaoh's Daughter",
+      "Prophecy",
+      "Reasonable Doubt",
+      "Run For Your Life",
+      "Sins of the Father",
+      "Something Wicked",
+      "Testimony",
+      "The Colonel",
+      "The Innocent",
+      "The Lamb",
+      "The Return of Amanda",
+      "The Revolutionary",
+      "The Samurai",
+      "The Vampire",
+      "Through a Glass, Darkly",
+      "Till Death",
+      "Unusual Suspects"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 29 Mar 2005 08:00:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXRnMGViUTc2VWZ4djBkTUVUS2xjMTB4bUVJR0xHWjMyX1pVcFFvbXJjeUlEV1pOX0loeDhhRG84dTBlOWl1WUFDWFVGUXFCMkdNQU5xV1NLVDJLMURLVXhPdnlPZGNmR2JKUzJjakNhTnZUcHhNR2lqMlRXZ1hsa0ZIbkxSc2dMaXFaYXBjZnU?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Dennis Berry Obituary (2005) - Logan County, OH - Springfield News-Sun - Legacy | Obituary",
+    "summary": "Dennis Berry Obituary (2005) - Logan County, OH - Springfield News-Sun Legacy | Obituary",
+    "evidence": [
+      "matched entity: Dennis Berry",
+      "event: death (obituary)",
+      "source age: 7925.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "47916dce72eb1bbca63f",
+    "entity_id": "donnie_yen",
+    "entity": "Donnie Yen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "donnie_yen",
+        "name": "Donnie Yen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 24 Mar 2026 07:00:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYUVmdENOZWVLSWE0MzZaajlaWVdUcXFBMVdxdTZUTVRTMDJncFRGbGliNVB3UjBvN1NRVE1nNUNZeHUzZnY4VzZnN2FWWnJLWlZ2Y3dORUxGM1Z6SEFBb29PUkNDZzdwMm1ER1dhNFl6b3I5Y1lnN1lwXzU5akRfZDZoTlp2SG9TYmc?oc=5",
+    "source": "Deadline",
+    "title": "'John Wick' Caine Spinoff From Donnie Yen Starts Filming - Deadline",
+    "summary": "'John Wick' Caine Spinoff From Donnie Yen Starts Filming Deadline",
+    "evidence": [
+      "matched entity: Donnie Yen",
+      "event: death (dead)",
+      "source age: 260.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "c2073d4284369f467aee",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Wed, 09 Dec 2026 20:39:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHJjb1NpVGlsUnZCdUF0LUkweEVaQm1waVRlSHdiaTZ3TkxSWUlMdE0ta3JORkswcnlldUFMOFc5NU1sLXdnWmdjOXNJUDlXVC1PUzduVU9DVWtxUVhCZWZib3JyNDY1N2lpQWJ5eU1TbWl3YnpnM1hlVjIzYmtlYnk0QWR6cEVBR1pRaVFrd3UyYlVOUEE?oc=5",
+    "source": "Louisville Public Media",
+    "title": "A razor’s edge: How one medical emergency pushed a Louisville mother into homelessness - Louisville Public Media",
+    "summary": "A razor’s edge: How one medical emergency pushed a Louisville mother into homelessness Louisville Public Media",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (medical)",
+      "source age: 0.4 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "4a49e236492668d08b64",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 54,
+        "event_type": "interview"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "interview",
+    "source_date": "Wed, 09 Dec 2026 23:38:34 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOM2YwRzdnQ092M0pnVnBPQTVkYUZqTWY5RkNraG5teWNIREhwZ2g3d3V3X09wa3FFWng1RWR2LVBhVEJWQ2FSSkdxX2lPMXp4Z29zLVg0cDFlVGRqOVVUQlRwdzdHTVdsVlJXMmNzTlRlUm5TVVg4NWtkb2JXMFFCNWFnY0QwRFFURDFQcXhNY2pQVlptWlVsdnV4eEI3cWt5T25iMGZpeFgzQlJfWVRJblVFUlpnUkw5SGw5ZHNhdE83YkI5b0NsQzMxckxOaEJqeXpZRTZFNDJTSGZoLXBvYW1DS19qU2JTck4zdmYxR2Q4YTR3YnVBdzVsN3RJUmQtckZMRXhYYkVsNWR3aUQ3cXlLSXdBMF9BQW1zVkliUkpKbmg5VzlsVmFtZw?oc=5",
+    "source": "kens5.com",
+    "title": "Is Matt Blake the SECRET Behind New York Yankees’ Historic ERA EDGE? | Locked on Yankees Podcast - kens5.com",
+    "summary": "Is Matt Blake the SECRET Behind New York Yankees’ Historic ERA EDGE? | Locked on Yankees Podcast kens5.com",
+    "evidence": [
+      "matched entity: Edge",
+      "event: interview (podcast)",
+      "source age: 0.3 days"
+    ],
+    "score": 54,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "a07a8c1c259650d1a856",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 54,
+        "event_type": "interview"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "interview",
+    "source_date": "Thu, 10 Dec 2026 05:22:19 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnROUy13UUdTYUdMdDZYVG13MjRsejBnc0JycXlvVl92RHYwS1dWZ1BXUXd3U2hQZkM3NHduSEthQTBuajJWUlI0SXh2cjgzcmpxV0NPZkF3cTRhX3Nkb0JyUU5CdGgzdjlpYWF6ZjdUTUY3T1ZaZ21yVE9Banh1WWIwZWEwOTdCdDlJbklR?oc=5",
+    "source": "Your Sports Edge",
+    "title": "Byrum Reflects on Hoptown Win, Looks Ahead to UHA - Your Sports Edge",
+    "summary": "Byrum Reflects on Hoptown Win, Looks Ahead to UHA Your Sports Edge",
+    "evidence": [
+      "matched entity: Edge",
+      "event: interview (reflects on)",
+      "source age: 0.0 days"
+    ],
+    "score": 54,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "47bc2ac9399c8715beeb",
+    "entity_id": "harvey_weinstein",
+    "entity": "Harvey Weinstein",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "harvey_weinstein",
+        "name": "Harvey Weinstein",
+        "kind": "person",
+        "roles": [
+          "producer"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "producer"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "legal",
+    "source_date": "Wed, 09 Dec 2026 22:58:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdDhCTS1YTUVHTEMwZ1RMQlFHUDVVYXVyLUdtR3lpd2xTUjZCd1J4X2hpcWVmYkVuV0Y2TUlHSGFXOGRGRHlZd0R6bGg5cDJDQVF2eFBvVEdseGhHTzh3RTBZZmJrVWh1c0cxRExRckpSX0s5MTJCZk56cmNBa1RxMmhlWnV4VVk4VWhkcnF1MlJ4ZGVWZHBSbHQ4VGdNMzVsMU15WkFPMEJmanFWN2VkeGFQTXdwTm9oMlZN?oc=5",
+    "source": "New York Post",
+    "title": "Hochul reappoints lefty judge who ditched Harvey Weinstein conviction to New York States’ top court - New York Post",
+    "summary": "Hochul reappoints lefty judge who ditched Harvey Weinstein conviction to New York States’ top court New York Post",
+    "evidence": [
+      "matched entity: Harvey Weinstein",
+      "event: legal (court)",
+      "source age: 0.3 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "0f9994f513e729798cef",
+    "entity_id": "harvey_weinstein",
+    "entity": "Harvey Weinstein",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "harvey_weinstein",
+        "name": "Harvey Weinstein",
+        "kind": "person",
+        "roles": [
+          "producer"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "producer"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 08 Dec 2026 11:18:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMzhTOUxCUUljM3JaZEdGZElGQU5JR0E5Vm1EVTc4OWhROTNoLVRLaUtGWThVWjZMRlRPWDdNWUFNaDdsTk10cDZKOWFvM2ZIb1dsZTlPWlQwWmlBWHZRSnA0ZzAyWGd1QUxpbG9lcHRBMmdXZXRTU1RkVkZDcm5JazZzc1RzcDkzUUg0?oc=5",
+    "source": "Deadline",
+    "title": "Zelda Perkins, The Harvey Weinstein Victim & Campaigner, Says Channel 4 & ITN Were “Dishonest” About NDAs - Deadline",
+    "summary": "Zelda Perkins, The Harvey Weinstein Victim & Campaigner, Says Channel 4 & ITN Were “Dishonest” About NDAs Deadline",
+    "evidence": [
+      "matched entity: Harvey Weinstein",
+      "event: death (dead)",
+      "source age: 1.8 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "bcc6ed661b528a7ff14e",
+    "entity_id": "mako",
+    "entity": "Mako",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "mako",
+        "name": "Mako",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander III: The Sorcerer"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander III: The Sorcerer"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 13 Oct 2026 07:00:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGl6WkQ0eGRfV0F5VE9ycHJoYlloMkVmUUxCTHdfRTFLb2U1cnphZlg3cVVuZHdIWnRqQTExRGhGR3g5T0g5REJMall2bnJWa3JKNlRNcnZwVHJDay0xb1RJSnNPUmxoQkdkWVZSdGpCREJvZEI2MDhQRE1qaU5pTW13UTNkZUs4dXNGYjZDRHBmWk9MN1E5TldmLWpyd1RfcWotQmZ1dWt2Ty1sQ2pzRdIBtgFBVV95cUxOSVFfX3FkYjNfb2dwN3V4cE1nMks2UFRWcEtiLUVLUmVOU2dwWXZlcldVN0tURElwQzQtdHpvYThGUUZrcjQ2WlVwVjZlSTJxVFpYUUxudnA0QW1RSGNlU1NlRXMweVJEQWlJUHM3WWhkNEVXWGRwdFBRNnAxcGVvT19zbDMzcHl5cXROTlBVRi1vN1lXTzM4bWFBTzNfcEVQSUV4akhBcnlSWUFYVE5zMTJBWHJsZw?oc=5",
+    "source": "FOX 35 Orlando",
+    "title": "SeaWorld Orlando temporarily closes Mako after Six Flags Georgia coaster death - FOX 35 Orlando",
+    "summary": "SeaWorld Orlando temporarily closes Mako after Six Flags Georgia coaster death FOX 35 Orlando",
+    "evidence": [
+      "matched entity: Mako",
+      "event: death (death)",
+      "source age: 57.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "e306c6cfe99848960440",
+    "entity_id": "michael_jayston",
+    "entity": "Michael Jayston",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "michael_jayston",
+        "name": "Michael Jayston",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander III: The Sorcerer"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander III: The Sorcerer"
+    ],
+    "event_type": "death",
+    "source_date": "Mon, 05 Feb 2024 08:00:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFNwZDhMMU8zZGNQeHpRT3E0VjU3QkEtVXZra0V5ME42QVA3b1ZhcE5zbUtKemY4M0ZXV1REcXNUR0ctdDhtNzUtel95Z1ZDTXFEdTFneFFkMEs5T3NlQ3lpM1lfQmZKVzM3V0NGcVR0VTZVZnpNZDl4WW5JVWFXdWU1SFVyQUlFQkc2RC1mbkZQQ2x5a19NdlZCem5ibDRZQTZGMEF5WWVyTGp2Mk1yWG5YMlE?oc=5",
+    "source": "Clacton Gazette",
+    "title": "Only Fools And Horses actor Michael Jayston dies aged 88 - Clacton Gazette",
+    "summary": "Only Fools And Horses actor Michael Jayston dies aged 88 Clacton Gazette",
+    "evidence": [
+      "matched entity: Michael Jayston",
+      "event: death (dies)",
+      "source age: 1038.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "6d00c2ff7908a20dccd4",
+    "entity_id": "patricia_gage",
+    "entity": "Patricia Gage",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "patricia_gage",
+        "name": "Patricia Gage",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: The Raven"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: The Raven"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 23 Aug 2012 07:00:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTRuYTdMZS1INXBraTlLbnVXREwzSXREdExoalNwSlZLZWJlcE5WS3czZG5SS3RQNzhlaUVZUS1BOWFRbXdDWnBQSFdDN25VMW94Z190OW05Ulo3R0FlaWxQZWxlSUEzQkEtWTZrZU5yUWxUTnpobkprUEZHZ0lWR1NpSWhZRGlvNzRadTFKUExQdw?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Patricia Gage Obituary (2012) - Torrance, CA - Daily Breeze - Legacy | Obituary",
+    "summary": "Patricia Gage Obituary (2012) - Torrance, CA - Daily Breeze Legacy | Obituary",
+    "evidence": [
+      "matched entity: Patricia Gage",
+      "event: death (obituary)",
+      "source age: 5221.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "18121faeeafbe6c4e6df",
+    "entity_id": "richard_martin",
+    "entity": "Richard Martin",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "richard_martin",
+        "name": "Richard Martin",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Armageddon",
+          "Black Tower",
+          "Diplomatic Immunity",
+          "Duende",
+          "Justice",
+          "The Stone of Scone",
+          "The Valkyrie",
+          "To Be",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Armageddon",
+      "Black Tower",
+      "Diplomatic Immunity",
+      "Duende",
+      "Justice",
+      "The Stone of Scone",
+      "The Valkyrie",
+      "To Be",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQk0ybGZTZkxyV3pqTlJtenZiRUI4Q3lEYVI2elNxVDNLcF95dFFUcXJaeVdpZVdXbHVpMXRJWGZXU0Vjbl9FaEk1ZFpqdTl3VXlWaEd0YXk3eTlOVjFQdzVxRUFHMkNvYk9ISWg4VEhCbDZNZjBrTDlRMlZFWlViTkRRTVdQMTQ2TFdCRGxzcnhJeWNyeDFLNnNrZ1EtSEdldEI0aGdxMVY?oc=5",
+    "source": "Tribute Archive",
+    "title": "Richard Martin Obituary | Wright-Beard Funeral Home | Cortland, NY - Tribute Archive",
+    "summary": "Richard Martin Obituary | Wright-Beard Funeral Home | Cortland, NY Tribute Archive",
+    "evidence": [
+      "matched entity: Richard Martin",
+      "event: death (obituary)",
+      "source age: 3.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "e21ec152125e591b74d4",
+    "entity_id": "terry_nelson",
+    "entity": "Terry Nelson",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "terry_nelson",
+        "name": "Terry Nelson",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "The Road Not Taken"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "The Road Not Taken"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 12 Sep 2014 07:00:00 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkNQdVhVeVR4R2lYdzdidmNBTldKR1RBbUg0VGFmRWp2c1BpNXJuX1I1SVVscVJ2bGdQNFRXTDdEVnI5bWktamxEdG0xUFRIZ0kyNGJHeHExTmItdU1oUUZIdW8xZV9Lb3IxUmVxWlRmejByVWh3b3ZyZXVCck03c0ZOUUYxU09IOWp2dGJQQ3lTdw?oc=5",
+    "source": "Legacy",
+    "title": "Terry Nelson Obituary (1946 - 2014) - Raleigh, NC - The News & Observer - Legacy",
+    "summary": "Terry Nelson Obituary (1946 - 2014) - Raleigh, NC - The News & Observer Legacy",
+    "evidence": [
+      "matched entity: Terry Nelson",
+      "event: death (obituary)",
+      "source age: 4471.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "d343eadae99930e06b64",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 86,
+        "event_type": "interview"
+      },
+      {
+        "id": "yoshiaki_kawajiri",
+        "name": "Yoshiaki Kawajiri",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Highlander: The Search for Vengeance"
+        ],
+        "score": 82,
+        "event_type": "interview"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "interview",
+    "source_date": "Tue, 08 Dec 2026 19:45:48 GMT",
+    "captured": "2026-12-10T05:43:11Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLS1FUWZPXzA5QmRSaGRRMXZZaEFRWDN4ZTNGNHZfR2ZQMkdOdGRBX3FmdU1hcE1vY3l6elZZWm5JblA2Vm1UVmotNVd6Ykl6eExyQWJvV0JtVW52bTJmSl9JMmdFdUs2VmIwendvRnF5MTFXSXVneThfY2VOcEJCQXVQZw?oc=5",
+    "source": "IMDb",
+    "title": "Highlander: The Search for Vengeance - Yoshiaki Kawajiri Interview (2008) - IMDb",
+    "summary": "Highlander: The Search for Vengeance - Yoshiaki Kawajiri Interview (2008) IMDb",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "event: interview (interview)",
+      "also matched: Yoshiaki Kawajiri (82)",
+      "source age: 1.4 days"
+    ],
+    "score": 86,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"

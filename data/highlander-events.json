@@ -1,240 +1,5 @@
 [
   {
-    "id": "7d58d93a9e8a6b25adb3",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 60,
-        "event_type": "new_project"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "new_project",
-    "source_date": "Thu, 24 Sep 2026 07:00:00 GMT",
-    "captured": "2026-10-21T19:18:51Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObDJxVlBESVZ2cDI2bUlkMFJhdWgwcEhWdUFiajVSNTdQdkotVXJlWERFd3VXaWM2XzJsaTUzVmFxbTVWM2ltYnl0WEJJUTRtWnVuTDVQZU9mcUU5TGoyNkI2clE0SHZaSHZkWFBCTGtuTlV0emxsS3ZzSzAwbHNGeHRKXzhuc1gzeFlfdzltRVZnMmJzbUZiMmlVYw?oc=5",
-    "source": "Comic Book Resources",
-    "title": "Netflix's New No. 1 Action Movie Starring Henry Cavill Gets Better With Every Watch - Comic Book Resources",
-    "summary": "Netflix's New No. 1 Action Movie Starring Henry Cavill Gets Better With Every Watch Comic Book Resources",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "event: new_project (starring)",
-      "source age: 27.5 days"
-    ],
-    "score": 60,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "1c6c237f475ad190129b",
-    "entity_id": "christopher_malcolm",
-    "entity": "Christopher Malcolm",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "christopher_malcolm",
-        "name": "Christopher Malcolm",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 20 Apr 2018 01:00:49 GMT",
-    "captured": "2026-10-21T19:18:52Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nYUJJaXU3aWowMWsybFVGYXc0bDJfSllVbThUMERvdGo0Q2s1Q1lyY2NwWmROXzh3RzlsYVhHQkZoOFVHTS0weG5CODRGQQ?oc=5",
-    "source": "IMDb",
-    "title": "Rocky Horror actor Christopher Malcolm dies, aged 67 - IMDb",
-    "summary": "Rocky Horror actor Christopher Malcolm dies, aged 67 IMDb",
-    "evidence": [
-      "matched entity: Christopher Malcolm",
-      "event: death (dies)",
-      "source age: 3106.8 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "d82f42997ac1ea4f021f",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "legal",
-    "source_date": "Wed, 21 Oct 2026 11:02:54 GMT",
-    "captured": "2026-10-21T19:18:52Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUFpsUXhaQTdGQURCNlp6QlRhei1VcHZyM0EwM2RSMmdsMFowWnViN2dmRTRydXRGUGUxRmdKamUzSkhCYW1tWVNpTy1LX094eHZmS0lQLWRYUmRNczhkUU5RUmJZUVBYRF9nU3lPa0lvRU1idWJ4YVFYN1V2TzVnLWhZY2lHWUMtemgxU1lRVlJXOHBRVko1clFNVklGeldSd0I3MkMtSQ?oc=5",
-    "source": "Engadget",
-    "title": "Two Dangerous Internet Security Issues Are Putting Site Admins On Edge - Engadget",
-    "summary": "Two Dangerous Internet Security Issues Are Putting Site Admins On Edge Engadget",
-    "evidence": [
-      "matched entity: Edge",
-      "event: legal (sues)",
-      "source age: 0.3 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "4420d757c912a72b6e0f",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 21 Oct 2026 17:45:00 GMT",
-    "captured": "2026-10-21T19:18:52Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVkNYMC1tbWc2WjJlLTBWdHdCNHprUmNoZXozZ1Rua05nLXpkLUVjc2tucFlkNmZRbVJSaU9teWU0dDBWeDJsMmVlejV2MDQtWXBiNzc5TXNzTjB4cjUzdzVVbW1LQ3c4T0s0aDdta1BEY2JnTEpuTTZPOXFZa3pSZHA5cGZlNXBNaVVIZlpaZ0h1NkJ0MUllQzBxQThHenNWWlN6cF9hZVJOcDNXVklQbQ?oc=5",
-    "source": "Sports Illustrated",
-    "title": "5 Realistic EDGE Trade Targets for the Jaguars Ahead of the NFL Trade Deadline - Sports Illustrated",
-    "summary": "5 Realistic EDGE Trade Targets for the Jaguars Ahead of the NFL Trade Deadline Sports Illustrated",
-    "evidence": [
-      "matched entity: Edge",
-      "event: death (dead)",
-      "source age: 0.1 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "1f75146e772e8b2b5e57",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 66,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Wed, 21 Oct 2026 17:33:15 GMT",
-    "captured": "2026-10-21T19:18:52Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTlVCRFFQZGRHLXVnZFoxVjZ5ZmJETWZJem9xUk9EcGlzeklHOG9VN3NTcG9pWWc2UExMdEc2dVdkb0VYTG9Remk3WW9Wc1lWVndwOE1HYXhTRjFBTHNpN0NVaGV2NERUcnZhUDRBUTA0cTl2dEVibXExcjdHc013T3JCSm9qd3NnT0R2MUtB?oc=5",
-    "source": "Bioengineer.org",
-    "title": "Weather-aware edge AI improves extreme-grid load forecasting - Bioengineer.org",
-    "summary": "Weather-aware edge AI improves extreme-grid load forecasting Bioengineer.org",
-    "evidence": [
-      "matched entity: Edge",
-      "event: highlander_production (casting)",
-      "source age: 0.1 days"
-    ],
-    "score": 66,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
     "id": "2efc11be9b1435b3ed92",
     "entity_id": "edge",
     "entity": "Edge",
@@ -51809,6 +51574,290 @@
     "score": 86,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "0e71836acd22af828aca",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 14 Jan 2020 08:00:00 GMT",
+    "captured": "2026-12-11T07:15:12Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQjBQaE5BalpZX2JoTXZpTTBHQVl1RDVKRWVnWjZsblA2c3lFU0Rya2MwWktDVWpQRmpmbVUxazBGdVd0d3FlZHNKOUJSZmhldi1WLXVPQmV4cTlFNVI2MGI4al9ub1NUQkg5Y2JaMVJicjZTSWJfZVNaWGw4c3YwQ253VlhiWE1jLVZBSnc2b25uQ1NEUFBobGNqZDdpR0hDQzJZ?oc=5",
+    "source": "Daily Mail",
+    "title": "Highlander actor Stan Kirsch dies aged 51 after suicide - Daily Mail",
+    "summary": "Highlander actor Stan Kirsch dies aged 51 after suicide Daily Mail",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "event: death (dies)",
+      "source age: 2523.0 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "423cffda6eeb69d816ec",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Thu, 10 Dec 2026 17:59:14 GMT",
+    "captured": "2026-12-11T07:15:12Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tTmZoUGJTdGVSbmIxa3NNWHdLQjhxZGFCYVZvaWNVcXNPQ1VKMEJPNE5rbkR1RnR6WGtxRmJuSzFKcVNYcFhzM19JdzZ3Mm84VEFmWnM3ZXkwR1ZaLTdYT0lvM1U2dkE?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill's Highlander Reboot Officially Confirms a Release Window, But It's Far away - IMDb",
+    "summary": "Henry Cavill's Highlander Reboot Officially Confirms a Release Window, But It's Far away IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Highlander (100)",
+      "source age: 0.6 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "77f0d8b3e1b9eb8474b5",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Fri, 11 Dec 2026 04:00:12 GMT",
+    "captured": "2026-12-11T07:15:12Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzQwX3Q3a09rR016MG9Fb0VLX3VXaTBDMTh2dlRmb3BOMVBXUV9ZSG1Ya3hHNlVTdG1mUGhtclRtd3FxWjl6UURhS3ItX09tRW11SnJkQzJJYVZzWkQ5YnVuakdfVTNzV3A5WTJfd01BSXkydEVQYVpWZnlWVE44Rm9nOC1ScWpSTFBJ?oc=5",
+    "source": "Comic Book Resources",
+    "title": "Henry Cavill's New '80s Space Opera Reboot Is Already the Sci-Fi Event of the Decade - Comic Book Resources",
+    "summary": "Henry Cavill's New '80s Space Opera Reboot Is Already the Sci-Fi Event of the Decade Comic Book Resources",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.1 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "333acd8924c32a4fcc3f",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Sat, 19 Apr 2025 07:00:00 GMT",
+    "captured": "2026-12-11T07:15:12Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XTWZrNkJsNFFJcmlVcE5oQ0lrWUdkaWRFaGZtSWQxVVVubmNNODdHbGdGaGVSVVVDdGd4LXhsbDJNdXd6eGpDT1A5cWtGRWY0OFRLNW1ZRktURnoweWNudy1kVjVNaHNHRy0wc1k0NC1KZTZHd05vNVM2N0E?oc=5",
+    "source": "Popverse",
+    "title": "Amazon is fully in the Henry Cavill business now after buying the movie rights to Highlander - Popverse",
+    "summary": "Amazon is fully in the Henry Cavill business now after buying the movie rights to Highlander Popverse",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 601.0 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "2038f1a9f6ca0cd36e2b",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 22:35:28 GMT",
+    "captured": "2026-12-11T07:15:12Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0U3WjhXQ2NyNG8tNGNpdmhzc2ExM0hNclA3cGY0bV9pTE81YTlYNEtxZDJ4dVR3bVBXT1djOWpodzA1TU00NzVTSTF2RmMwY240dkl4XzZWdW91UzU2SW9BRTJwMHczTVhjVGJCem1tS3FxSVJnREk5dVhiNkxYS2FGSVRVcVpZOExCWUVUNjVadGw1akVlQzY5Q21NYzhCbUN2bXo0UnplaGhCYzRtSVY4cGtaRThXS0FiZzJrQkxMR1IzWlRDOTNHZUxEdENXemk4aHI3bG8?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "title": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon - NewsBreak: Local News & Alerts",
+    "summary": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon NewsBreak: Local News & Alerts",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot, release date)",
+      "also matched: Highlander (100)",
+      "source age: 3.4 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
     "status": "new"
   }
 ]

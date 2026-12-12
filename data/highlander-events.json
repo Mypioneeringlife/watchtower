@@ -1,52 +1,5 @@
 [
   {
-    "id": "d73ad1ffa14024dd9794",
-    "entity_id": "stewart_copeland",
-    "entity": "Stewart Copeland",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "stewart_copeland",
-        "name": "Stewart Copeland",
-        "kind": "person",
-        "roles": [
-          "composer"
-        ],
-        "franchise_titles": [
-          "Highlander II: The Quickening"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "composer"
-    ],
-    "franchise_titles": [
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "legal",
-    "source_date": "Mon, 19 Jan 2026 08:00:00 GMT",
-    "captured": "2026-10-21T19:18:53Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXJWdzJRYWJiVkRqY3kzblEzWUlKekpBODVkN1FtaGx0V0hoUE9XOUhCODNmWmpGUmxnU05qTFRXcWQ4andwZkVKdkRlQ2FKc1Q5YlZ1dHlYQ1hieFNENVVnc3NDV1JHZzVLQ0QtUW1CRDZyYThQTjZmeUVmQ05vSGR1ZVpibVhRV29JZGVzQmNycVYzOENj?oc=5",
-    "source": "Guitar Player",
-    "title": "Police royalties case reveals Sting has paid Andy Summers and Stewart Copeland more than $800,000 since they filed their lawsuit. They claim more is owed - Guitar Player",
-    "summary": "Police royalties case reveals Sting has paid Andy Summers and Stewart Copeland more than $800,000 since they filed their lawsuit. They claim more is owed Guitar Player",
-    "evidence": [
-      "matched entity: Stewart Copeland",
-      "event: legal (lawsuit)",
-      "source age: 275.5 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "e0bd0afeb95ca0f7c119",
     "entity_id": "highlander_franchise",
     "entity": "Highlander",
@@ -51868,5 +51821,60 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "393904828801ce87d2e0",
+    "entity_id": "peter_wingfield",
+    "entity": "Peter Wingfield",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "peter_wingfield",
+        "name": "Peter Wingfield",
+        "kind": "person",
+        "roles": [
+          "Methos",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame",
+          "Highlander: The Series",
+          "Highlander: The Source"
+        ],
+        "score": 56,
+        "event_type": "award"
+      }
+    ],
+    "roles": [
+      "Methos",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame",
+      "Highlander: The Series",
+      "Highlander: The Source"
+    ],
+    "event_type": "award",
+    "source_date": "Tue, 03 Nov 2026 05:30:33 GMT",
+    "captured": "2026-12-12T01:51:40Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0VWxvdkM2Q0Q5eDNMT1E0Z0dwaVlIRlhOZnBNdUJmWUlOM2otaXB3Z0RuRFlzZl9PNkJkUzNxRklGRDhnSlAwZENDLUdwSzNnM3BEeWRrM2tLZi15SGFUVmtOR1Zzb09LeVB1UEZTb3c2QVVC?oc=5",
+    "source": "tvguide.com",
+    "title": "Peter Wingfield Biography, Celebrity Facts and Awards - tvguide.com",
+    "summary": "Peter Wingfield Biography, Celebrity Facts and Awards tvguide.com",
+    "evidence": [
+      "matched entity: Peter Wingfield",
+      "event: award (award)",
+      "source age: 38.8 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

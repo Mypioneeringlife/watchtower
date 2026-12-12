@@ -1,1326 +1,5 @@
 [
   {
-    "id": "e0bd0afeb95ca0f7c119",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 98,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Mon, 19 Oct 2026 21:27:20 GMT",
-    "captured": "2026-10-21T23:33:48Z",
-    "urgency": "high",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2dsQzdKQXd6cHBqRnpIOVIzQzV6dXhDVXIxeDVwZ09TSUNnZHJBNkFkUzQ0a0lVcU1HUjdFMHFtdHhtLVRxLVBSdlJGN0taQ1dMSXBtRHlyZ0tSTFl6LWlMa1U0LTFoTHAwaGh0dGlNVm0zaFVFZGEyOFkzNDZNaGRpUEZ4OGd4dFE?oc=5",
-    "source": "AOL.co.uk",
-    "title": "Forget Pre-Planned Stunts: 'Highlander' Fights Were Crafted on the Day of Filming - AOL.co.uk",
-    "summary": "Forget Pre-Planned Stunts: 'Highlander' Fights Were Crafted on the Day of Filming AOL.co.uk",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "event: highlander_production (filming)",
-      "source age: 2.1 days"
-    ],
-    "score": 98,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": true,
-    "status": "new"
-  },
-  {
-    "id": "eb4476f12ec9b17cd7da",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 68,
-        "event_type": "appearance"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "appearance",
-    "source_date": "Fri, 09 Oct 2026 03:36:44 GMT",
-    "captured": "2026-10-21T23:33:48Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SemR5RmlfNkJlR2ZsTm9vVUNnWlJlN2hSMEI1YU9SWkI4cHJFN3lWMEY2M3M5RlVweGQ1VFJxSmRud0lNZFJydzg0Tm1BZw?oc=5",
-    "source": "IMDb",
-    "title": "‘Enola Holmes’ Star Henry Cavill’s (43) Googlebook Launch Appearance Has Fans Asking Who Called Him Too Old - IMDb",
-    "summary": "‘Enola Holmes’ Star Henry Cavill’s (43) Googlebook Launch Appearance Has Fans Asking Who Called Him Too Old IMDb",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "event: appearance (appearance)",
-      "source age: 12.8 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "3290a8a55071dd26eebf",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Thu, 22 Oct 2026 03:53:00 GMT",
-    "captured": "2026-10-22T07:53:37Z",
-    "urgency": "high",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTlQTlZvTW5uV0tZSUpPYmJrSFJ5UExwaDU3OFZsclVWZXJGUk1YczFzWGJzckVwd3FnRXlYUlpkVHl1SWo4STFwRk8xREJZd19NYUhyLUdKR2hlR2NiVWtTNUFncXJrYkQ3ekZKZ3AtSjZlU3dIVzUtd1JZdTFYN0k1b0s5b0ZrejFNMmI5amk?oc=5",
-    "source": "Men's Journal",
-    "title": "Exclusive: Henry Cavill Promises the 'Highlander' Reboot Keeps Everything You Loved About the 1986 Original - Men's Journal",
-    "summary": "Exclusive: Henry Cavill Promises the 'Highlander' Reboot Keeps Everything You Loved About the 1986 Original Men's Journal",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 0.2 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": true,
-    "status": "new"
-  },
-  {
-    "id": "a101d5887bdb701ff4f1",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Thu, 22 Oct 2026 00:58:00 GMT",
-    "captured": "2026-10-22T07:53:37Z",
-    "urgency": "high",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbDlrM21zMFpxeWx5LUZLaGlXalVEdVRuNV9qLW5FTlVWZ0dZdE1INWNpaWxVbTUwN0NqbGxmRnpWYnc3eHJtd2FxWUViU1NkbWtlbk14cGs4UVN2d2hCeVhHcm9VMnBPNzdPTHhRR3Z2ajA4bkRiSGRJbzVCM3RuQnQzRzJQcTdNSFROcGJQR2l0M01oc01lcWFVeUU4azZPbFc1a2ZMQTRVbkdKT0E?oc=5",
-    "source": "Yahoo",
-    "title": "Exclusive: Henry Cavill Promises the 'Highlander' Reboot Keeps Everything You Loved About the 1986 Original - Yahoo",
-    "summary": "Exclusive: Henry Cavill Promises the 'Highlander' Reboot Keeps Everything You Loved About the 1986 Original Yahoo",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 0.3 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": true,
-    "status": "new"
-  },
-  {
-    "id": "f4ccaad12d38103cb070",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Mon, 04 Jul 2016 07:00:00 GMT",
-    "captured": "2026-10-22T07:53:37Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02NjdFRGFnT1pjTDNpR2hFSndwT3BOc2wtZG9yTXJxN1VIeFdZajczRXpHWjhDQkJNQ2NSQmc2TG1qakE3OV9xQ3VhMnNLM19MSUM0NGx1cjlVVHA2Nk96SVI3cWFRRk54Zm05R1RNMTBodXVv?oc=5",
-    "source": "Little White Lies",
-    "title": "Why there’ll never be another action fantasy film quite like Highlander - Little White Lies",
-    "summary": "Why there’ll never be another action fantasy film quite like Highlander Little White Lies",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 3762.0 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "1b66524443234f7ad5e0",
-    "entity_id": "henry_cavill",
-    "entity": "Henry Cavill",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot cast"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Thu, 22 Oct 2026 12:59:00 GMT",
-    "captured": "2026-10-22T14:02:08Z",
-    "urgency": "high",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX0NIRlhSTnJncnFyZ01aRDFoX3pNcjJqXzB0NUNWQXZzY3IzTkJIWlkzM2NzeFNiUTNVNkZoSTZaOVFtS19CdTU4NUlrU3d1YlFIcHhXMmptQmNYRUhWRlQ0UG5IQW9Bd191QWtsc3pRWDhEVTk1WWtmUlNnVFNkQmNxODUwZ2JJb2x4V21rTG1JZnRPWjQwU24wNEh4Z294MW5PTVg4XzZzczMtdk5SMG9ObnE?oc=5",
-    "source": "The Scotsman",
-    "title": "Highlander: Karen Gillan gives her verdict on Henry Cavill's Scottish accent in Highlander reboot - The Scotsman",
-    "summary": "Highlander: Karen Gillan gives her verdict on Henry Cavill's Scottish accent in Highlander reboot The Scotsman",
-    "evidence": [
-      "matched entity: Henry Cavill",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 0.0 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": true,
-    "status": "new"
-  },
-  {
-    "id": "980e85b747744f155687",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Sat, 15 Mar 2025 00:34:52 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RSktoN3VUVFlHZXY4WlZ4S09JdVpDS0JXbzh5T1VTNnQ2UlBrbG95bm1adzlqeklJaDVDVXFUZ0p6dzFFV2J5SmZfd1Jodw?oc=5",
-    "source": "IMDb",
-    "title": "If You Think Chad Stahelski’s Highlander Reboot is a Mistake, Henry Cavill’s Warrior Speech From Immortals is All You Need to See - IMDb",
-    "summary": "If You Think Chad Stahelski’s Highlander Reboot is a Mistake, Henry Cavill’s Warrior Speech From Immortals is All You Need to See IMDb",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Henry Cavill (100)",
-      "also matched: Highlander (100)",
-      "source age: 586.8 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "bb9991ebc56d6b33a064",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Thu, 02 Nov 2023 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcjdhLXVjUjJ6RFdlUDhsVVJkWTBmczR5MklYc2RBdkNUQ19oTzZJQy0zd1B2a2ozTTh0Y0VGSHdlNmlJNFJfRXFSQzM4ZjRWV0dVQVVaRkxLYXA5aU9odk03bGFxdTRDZi1YN1EyRS0zd3ZFWDZ4MTVYalVzY1FfWE9EY20?oc=5",
-    "source": "Collider",
-    "title": "'Highlander' Reboot Could Start Shooting \"Within a Year\" Says Chad Stahelski - Collider",
-    "summary": "'Highlander' Reboot Could Start Shooting \"Within a Year\" Says Chad Stahelski Collider",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 1085.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "95d72c186540a14f7ff0",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Mon, 01 Jul 2024 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObW5sMk14VVRBQmhWd3ZfU1lWZjZLSGFXNlhNTGRnTnN2TW9OQzRkSkVjQjdVV1hsTXBhdkdBaGFzYW1mUXFwU3B2dGl0SDJrNUJSVWFRSGJkN0hCOTNHaVdYbUJsUWJyN1RQbzRucGtNQ1hIQ0kxcDVISXpzQTFQZw?oc=5",
-    "source": "MovieWeb",
-    "title": "Henry Cavill Highlander Reboot Gets Major Update From Director Chad Stahelski - MovieWeb",
-    "summary": "Henry Cavill Highlander Reboot Gets Major Update From Director Chad Stahelski MovieWeb",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, director, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Henry Cavill (100)",
-      "also matched: Highlander (100)",
-      "source age: 843.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "a845567da16a5df9b54c",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Sat, 23 Nov 2024 08:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9heFlMc2I1c20wZTNaVVBXbFg2S3Q0czJYWFNHVU12LXM2UlZKNVZLR1FWZXRRNzFkcXF3OFlsNXcwNkZtUkZCTUZON3NiNU1aeDhSWU5PdVgxR1BCSnlieVBZRE44QjExX0JqNk9YWUg?oc=5",
-    "source": "Gizmodo",
-    "title": "Chad Stahelski Teases Highlander ‘s Martial Arts-Heavy Reboot - Gizmodo",
-    "summary": "Chad Stahelski Teases Highlander ‘s Martial Arts-Heavy Reboot Gizmodo",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 698.4 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "d212ef3b72a46a1e52b6",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Fri, 10 Nov 2023 08:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JbHNzV3JfYmZzSDBwVE1VS3FPbHBIdUNyWWpRTmVpWUF5SHU0eHpHUXNZTkpJZUUtRGRIUTFlYnRFUU1TZ29sXzg0OE9UUQ?oc=5",
-    "source": "IMDb",
-    "title": "Chad Stahelski’s ‘Highlander’ Reboot Starring Henry Cavill Aims for 2026 Release - IMDb",
-    "summary": "Chad Stahelski’s ‘Highlander’ Reboot Starring Henry Cavill Aims for 2026 Release IMDb",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Henry Cavill (100)",
-      "also matched: Highlander (100)",
-      "source age: 1077.4 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "be9a436b4a21b546c31c",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "other",
-    "source_date": "Sun, 23 May 2021 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVZRaUFweHFKRFQxSW1vNDNGRDdmck0zeEtEZThTYTg3QTBxTnlwTjdiNjFkQzVjQnlWUU1DQ3VOR2lzbzU4VXU5MFpwSGdIY2h5N2FsRWMwUW9sSl9LcGJwRzhtbTdzTTZaZ0pjanFQOHAyYms3ams2QWVMQzh3M2RiVTdYeVd3bGtfYlZBRQ?oc=5",
-    "source": "Flickering Myth",
-    "title": "Henry Cavill and Chad Stahelski Do Highlander? I’m There! - Flickering Myth",
-    "summary": "Henry Cavill and Chad Stahelski Do Highlander? I’m There! Flickering Myth",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander",
-      "also matched: Henry Cavill (74)",
-      "also matched: Highlander (70)",
-      "source age: 1978.5 days"
-    ],
-    "score": 74,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "c45a2b0c95e8aa3ad089",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "other",
-    "source_date": "Wed, 30 Aug 2023 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUtUMEQxOHhTeUZteHhVNi1UbW9zSWRGMnVvdnFSNmFhUmM2T3pXLWR4WU5qd1BZVjNsLWJ1WDlHelBSUjJPbkJ6azBDTFN6cE84V19lMWd6VjhnZmR5UTJoaElCa1l5ZzAwVnFCTERIekwwY2RmWW5uUTk1N2t3YUpsV1ItOVpWVGVrekpnQ0Z0dw?oc=5",
-    "source": "A.V. Club",
-    "title": "Chad Stahelski says Henry Cavill’s Highlander is still happening - A.V. Club",
-    "summary": "Chad Stahelski says Henry Cavill’s Highlander is still happening A.V. Club",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander",
-      "also matched: Henry Cavill (74)",
-      "also matched: Highlander (70)",
-      "source age: 1149.5 days"
-    ],
-    "score": 74,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "bcad3baa6cd11982feec",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Fri, 21 May 2021 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DbXlTcmduVDRUeThSczNVb3lmRS1KaXR4N0d1alFVdThaeHhtc2pxTzFqTlk3bXJzUGx4QUhGU1JvOW1VOUxEOG1LdHYwWXlRY0M2ZEhjbG40a3hBYmF3MFczeGo0WHo5amlfVE0wcl8wcXVmcHc?oc=5",
-    "source": "Collider",
-    "title": "Henry Cavill to Lead 'Highlander' Reboot from Director Chad Stahelski - Collider",
-    "summary": "Henry Cavill to Lead 'Highlander' Reboot from Director Chad Stahelski Collider",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, director, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Henry Cavill (100)",
-      "also matched: Highlander (100)",
-      "source age: 1980.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "dd26d03893bd3371c8e2",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "other",
-    "source_date": "Thu, 02 Nov 2023 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDJKRUlVY3dWWXRta1B2M3pBWk9BaU9rc3ZwNzhrS2UzVmIwY1VIZE90Z09NeWt1bU83c1RUNENaX0F2emExMjVqN3kyYUdkVnFpZlJsRXJ3cTkyOE9HUjA1eDFTY1NfSE55dTVuWUNLLW1kbm91U3RuRVJ5Y2RaTlV2eHVNcUdzdk5wYzNlTVA?oc=5",
-    "source": "Cinemablend",
-    "title": "Chad Stahelski Elaborates On Highlander, And How He Will 'Upgrade' It For A New Generation - Cinemablend",
-    "summary": "Chad Stahelski Elaborates On Highlander, And How He Will 'Upgrade' It For A New Generation Cinemablend",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander",
-      "also matched: Highlander (70)",
-      "source age: 1085.5 days"
-    ],
-    "score": 74,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "f6dcda35dfff0a2752c6",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Fri, 09 May 2025 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOODhrUlpieTc1eENoNXkwSWVrSGtXaXFWZ202VGNjQ295andvSEcwdFJfVFlmQURObjhrNjMwdTM4dEtLcFh1TEhVSVpYWXpPdFN1Qkw4SFlFZmczTXI5SjdPcnpqMGV5UmJTRWdPOEFwOWZLTlVvYXR6aGRIT3JHLVUwYUpuMHQwa1VWeDlZZk1Oc2ZmamVXTlFGVjljdw?oc=5",
-    "source": "World of Reel",
-    "title": "Chad Stahelski’s ‘Highlander’ Reboot to Shoot in September - World of Reel",
-    "summary": "Chad Stahelski’s ‘Highlander’ Reboot to Shoot in September World of Reel",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 531.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "0cc791601fc84b3731f7",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Thu, 15 May 2025 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQXFNbTVtYmlJblp0blhpUW5nZ2JBam92SGlfLWxCeGNRdE0tcFpvNFM5T3V6NDVPQ01WSVhaYldaTzFzcnhVSC1yWEJBNXNGYmpvamZZMkZBbHRUUDZXQ1l1Rm5iejdQZ2p2bzlVa2ptWmdWVGM3TnBvVkRQWDhFelZ6MkdmaUIxS2NScEtUSUVpeXJyVWZ0cXJRRVJrRlBLaXFlTGpfNUxrdWt1MUVSX1JQelBMcHU2Z3BOaQ?oc=5",
-    "source": "World of Reel",
-    "title": "Lionsgate Dropped ‘Highlander’ Reboot After Chad Stahelski Demanded $180M Budget - World of Reel",
-    "summary": "Lionsgate Dropped ‘Highlander’ Reboot After Chad Stahelski Demanded $180M Budget World of Reel",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 525.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "a60e80b279551bdb834e",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Fri, 21 May 2021 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ1NJTFo3WlJhWGNyWEw0Ukg3RTg1dDA0RzNSMm43clcwcm05RkIxS3VmNnd0dHZSSlR0RXVfa3FweDljdkljU0pNaDFNa3NiX2ZQa2s2NjFhYU1mQ2VZT2N5dEdXOHhLdDZlLS1jTW5KRlhjVjJnbWhybDFjdGRyblhDVmkyUkVGYm1FVDM2VlgtZzg?oc=5",
-    "source": "A.V. Club",
-    "title": "Henry Cavill in talks to star in Chad Stahelski's Highlander reboot - A.V. Club",
-    "summary": "Henry Cavill in talks to star in Chad Stahelski's Highlander reboot A.V. Club",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Henry Cavill (100)",
-      "also matched: Highlander (100)",
-      "source age: 1980.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "91c1c69505f3dbd9a57a",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "henry_cavill",
-        "name": "Henry Cavill",
-        "kind": "person",
-        "roles": [
-          "reboot cast"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Fri, 21 May 2021 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzJyd3lrMFdxcVRleXZlX0dQdXkxYlowOEFVUWR3MS1fZDFfLXliQzlpLTJRQW5rYjhEM2tfbElpQ1dRLVRSaGZ4S0dQNUtYa3Npd2ZBOFFGS3pLckVvOVdYaHVYeDhqUTFlSVlTbWJtb2NMaTctZ1AwZ3J1T2l2akhGOGJfNkZtd0swOEVWV05obmRick5Kam9GUUF5aW83aGZlSg?oc=5",
-    "source": "Murphy's Multiverse",
-    "title": "Lionsgate Eyeing Henry Cavill for Chad Stahelski’s ‘Highlander’ Reboot - Murphy's Multiverse",
-    "summary": "Lionsgate Eyeing Henry Cavill for Chad Stahelski’s ‘Highlander’ Reboot Murphy's Multiverse",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Henry Cavill (100)",
-      "also matched: Highlander (100)",
-      "source age: 1980.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "ce5fbfd39efab806c965",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 74,
-        "event_type": "other"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "other",
-    "source_date": "Fri, 24 Mar 2023 19:57:02 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2ZVRlRrSkxGS2F6c1c1SVdQc1MxT1JkQnctMzEycl9DeWV4azZ3M1pJX1pPZ3EtdkRrc21Ya0wxdzRoS20zYUdZRUpLYzJCNGVOUFhWM2p0YWFXeFdEeXlPVWRSckVCWkZhN3VGUGtqRkExYS1HNF9DczhlRUYzQklsZG16LTk2NVHSAY8BQVVfeXFMTXFaVFVtbkc0c203WlF4ZjhBbEtKU19HeEJRWjZZeU52NjJxT3V1R3REQ0ZQUkhNOWpvOUFsZ3psck9udnA4TEt5OEtYN3ozcmtxX3dWSHlkLUtfdVZ1VGRfZ3dNUlMweVFGLUZ6Szlubm5JSFNSbFF4ZUI5R1pMbTlvTndaalZTMDJSUEptdXM?oc=5",
-    "source": "JoBlo",
-    "title": "Chad Stahelski compares John Wick and his Highlander series - JoBlo",
-    "summary": "Chad Stahelski compares John Wick and his Highlander series JoBlo",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander",
-      "also matched: Highlander (70)",
-      "source age: 1307.9 days"
-    ],
-    "score": 74,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "a282ddc91cb87dda41ec",
     "entity_id": "chad_stahelski",
     "entity": "Chad Stahelski",
@@ -51871,6 +50550,1099 @@
       "matched entity: Peter Wingfield",
       "event: award (award)",
       "source age: 38.8 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "0502910fe6b5077a9e80",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 22 Sep 2026 15:52:44 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rQXBrdndrQ25LVGE3M1lCOXJfYUpIQnEzcU9LQzRlNTNlc0szRHBGeExEU2c4OFdhMkZLOXhrRmR5RjZLcWRBYjBmQThhQQ?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill's Highlander Reboot Will Use Parts of the TV Series - IMDb",
+    "summary": "Henry Cavill's Highlander Reboot Will Use Parts of the TV Series IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Highlander (100)",
+      "source age: 80.7 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "64af13ee28f5eb537095",
+    "entity_id": "clancy_brown",
+    "entity": "Clancy Brown",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "clancy_brown",
+        "name": "Clancy Brown",
+        "kind": "person",
+        "roles": [
+          "The Kurgan",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 66,
+        "event_type": "appearance"
+      }
+    ],
+    "roles": [
+      "The Kurgan",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "appearance",
+    "source_date": "Wed, 23 Aug 2023 07:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXRmSWhnd3lUNjhaTDhUcVdnWnlrcFh2Tkx2MjMxdmJWMnNaSmxaak9fVWV2a0xXVzJZTDV5V1ppQWIxbmJQV0pwWWNSY3hiX0FuMnppZVVibFFVR0xDYm9LRS1Lczk0c05fTDRNckltblY2bGkySHQ5TWRTSzRucUJsRkhCTXo0NHVoTC1uaVhCbVVUN29PaVdjaHFGS2JtdTRlVEthU29NRnVpcDdNVllQa3N5UQ?oc=5",
+    "source": "FandomWire",
+    "title": "Clancy Brown Makes Second Live-Action Star Wars Appearance In Ahsoka - What Was His First One? - FandomWire",
+    "summary": "Clancy Brown Makes Second Live-Action Star Wars Appearance In Ahsoka - What Was His First One? FandomWire",
+    "evidence": [
+      "matched entity: Clancy Brown",
+      "event: appearance (appearance)",
+      "source age: 1207.0 days"
+    ],
+    "score": 66,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "17f6cabff769559aae93",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Sat, 24 Sep 2011 04:56:43 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kQk5TdldtRUVNWUpyUVVmRzhWR21teXg2ZHZyWEliSUtLS0FBUnUtVUg0bkxGdVNxX3hLNFd3MmxMRXZLT2RqWDF4NTFKNzhvRkJoYy1VemNMbWdjdHpBTEQ2b21XYThYZXBPVkNtNA?oc=5",
+    "source": "Filmaffinity",
+    "title": "Image gallery for \"Highlander. The Search for Vengeance (2007)\" - Filmaffinity",
+    "summary": "Image gallery for \"Highlander. The Search for Vengeance (2007)\" Filmaffinity",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 5558.1 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "9b0ba03d4dc342e1cd84",
+    "entity_id": "dennis_berry",
+    "entity": "Dennis Berry",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "dennis_berry",
+        "name": "Dennis Berry",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Archangel",
+          "Avatar",
+          "Counterfeit, Part 2",
+          "Deadly Exposure",
+          "Deliverance",
+          "Eye For An Eye",
+          "Eye of the Beholder",
+          "Finale, Part 2",
+          "Highlander: The Raven",
+          "Indiscretions",
+          "Legacy",
+          "Methos",
+          "Not To Be",
+          "Nowhere to Run",
+          "One Minute to Midnight",
+          "Patient Number 7",
+          "Pharaoh's Daughter",
+          "Prophecy",
+          "Reasonable Doubt",
+          "Run For Your Life",
+          "Sins of the Father",
+          "Something Wicked",
+          "Testimony",
+          "The Colonel",
+          "The Innocent",
+          "The Lamb",
+          "The Return of Amanda",
+          "The Revolutionary",
+          "The Samurai",
+          "The Vampire",
+          "Through a Glass, Darkly",
+          "Till Death",
+          "Unusual Suspects"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Archangel",
+      "Avatar",
+      "Counterfeit, Part 2",
+      "Deadly Exposure",
+      "Deliverance",
+      "Eye For An Eye",
+      "Eye of the Beholder",
+      "Finale, Part 2",
+      "Highlander: The Raven",
+      "Indiscretions",
+      "Legacy",
+      "Methos",
+      "Not To Be",
+      "Nowhere to Run",
+      "One Minute to Midnight",
+      "Patient Number 7",
+      "Pharaoh's Daughter",
+      "Prophecy",
+      "Reasonable Doubt",
+      "Run For Your Life",
+      "Sins of the Father",
+      "Something Wicked",
+      "Testimony",
+      "The Colonel",
+      "The Innocent",
+      "The Lamb",
+      "The Return of Amanda",
+      "The Revolutionary",
+      "The Samurai",
+      "The Vampire",
+      "Through a Glass, Darkly",
+      "Till Death",
+      "Unusual Suspects"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 26 Jul 2017 07:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNckg3aG4tODlvUGM5eDczclRncTNtUnBJWlA5TE5JdWJIR0FncTBCMWxCLWJaSThWbU9LWEt4MG05OFJFaXVBU0wxbW8zT2RaR3o0OWhKZ1loRkYtM1ZXOGdrdGVTTjhudEZtNkxRbVZ1bHZNcERTQ09mS0JFem9ma1k2eEJxdw?oc=5",
+    "source": "Legacy obituary",
+    "title": "Dennis Berry Obituary (1950 - 2017) - Tallmadge, OH - Akron Beacon Journal - Legacy obituary",
+    "summary": "Dennis Berry Obituary (1950 - 2017) - Tallmadge, OH - Akron Beacon Journal Legacy obituary",
+    "evidence": [
+      "matched entity: Dennis Berry",
+      "event: death (obituary)",
+      "source age: 3426.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "46e04a3d550015540602",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Fri, 11 Dec 2026 20:30:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Ry05Tkc0bGRDSnpJc1pPblFvT3UwU0J1dU1aTmp2WktrVmdCRzByc00wTFhKcGMxQ1BKTVlCZ0dsNGQtaW9iRVEwQ05RcWx3V21fVTRvWWtDZnNUYmlmY3d1amQ2c28?oc=5",
+    "source": "Centre Daily Times",
+    "title": "Steelers receive promising injury update on Year 2 edge rusher - Centre Daily Times",
+    "summary": "Steelers receive promising injury update on Year 2 edge rusher Centre Daily Times",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.5 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "5d7b888ab46bbb44f363",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Fri, 11 Dec 2026 17:26:44 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkZKQ0FtTjdwUFF5ejRGSnE0WEJQX09DamctLWdCYzZIYkp0UUt2UFRBRFIwOWJDelRudXVlVHFXbzQtZ0NteS0zeHZwWmRxQlNla09EaTNLX1FVcWE2REZnNGdxUlpIM0JvQ3FNWHhFM3hmS0NUaC1FbnRkQURDLWhYcXZ0ZUVCR0F6LTE5aHY4NDU0UGt0T0dqbHR3THPSAaQBQVVfeXFMTnlEVFphekdMc093VVFoVUpYYzRnazQzc2c4d0FUQ09DSmVkTVV1WnFrX1NWSUdya1piQmRnWDU0SS14dmpySFhaOV9GNnc1Uk5mc0Z0N1JSRk1ycmFIWERieXNRLUgwei1HQ3F3Uzh4M19aVnJwSk5odVJqY04yVTdBZXpXZmI3UTNCS2lxQ0dLcllQQjUycmFRUzdQcG9CcENucjk?oc=5",
+    "source": "upi",
+    "title": "Health group on edge after 40% dengue case surge in Andean countries - upi",
+    "summary": "Health group on edge after 40% dengue case surge in Andean countries upi",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (health)",
+      "source age: 0.6 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "433c599bc9053d87a902",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Sat, 12 Dec 2026 01:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUZuLTQ3UTlDeWFhcVk1Y0Zzdms1a2NLYTI0S1FPSTgzYnRxQWpHQnVqcHNNQWg0ekdha0s4a2laUUt3dGc2QXU1UjV6WE41TkFialMtaHRoS1h4V0hLRWx5VTFiUHd3cUJ5UWlVWVJGbUlabW40ZTRQYU9mVy1xVTVNTmtUTy1HRktHMzhQOFhjSXdy?oc=5",
+    "source": "Niner Noise",
+    "title": "Dominick Puni injury news gives 49ers a better edge vs. Rams' Aaron Donald - Niner Noise",
+    "summary": "Dominick Puni injury news gives 49ers a better edge vs. Rams' Aaron Donald Niner Noise",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.3 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "6a9b899f30ff1001c0d4",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 11 Dec 2026 23:20:40 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMDB2dkRMN0hmN09ZeC1CTVBNeFBydHNMZE5vUkhhb3cyNVRjdGlDQVlXb3F6Rzk1aXJYUVdRZzF2RGNQUVJmTWFoZXhJRGNqNk1pZ0ZveFBzd3kyV3VYOUdZTGV6Z08wc0lHUVdFRjhmUVQyQUg5Tm1wLUx6YkFsZXI1TWtQRVRWVlRN?oc=5",
+    "source": "Pippen Ain't Easy",
+    "title": "Bryson Graham’s Pelicans ties are a unique trade deadline edge for the Chicago Bulls - Pippen Ain't Easy",
+    "summary": "Bryson Graham’s Pelicans ties are a unique trade deadline edge for the Chicago Bulls Pippen Ain't Easy",
+    "evidence": [
+      "matched entity: Edge",
+      "event: death (dead)",
+      "source age: 0.3 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "185733560332ace531f7",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 60,
+        "event_type": "appearance"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "appearance",
+    "source_date": "Sat, 12 Dec 2026 06:19:08 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUJodHF2dHpzVnBlRGZHaGpQY0t4T1RucWJwUzcwanNTbWt0RWpGb2F0anVyUVdET3JKQzRjMkNVenNjQV9haHpGS2RNUEN3U2lVUFZydkZMVXhFRFlTUXBvTFdnT3E4NjBNOFh4NmtQZWhvUFk0eG5fb2p2SkpLQndST0RRcWFnOGc?oc=5",
+    "source": "digitimes",
+    "title": "Open-cell monitor panels edge up while notebook panels slip in December - digitimes",
+    "summary": "Open-cell monitor panels edge up while notebook panels slip in December digitimes",
+    "evidence": [
+      "matched entity: Edge",
+      "event: appearance (panel)",
+      "source age: 0.1 days"
+    ],
+    "score": 60,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "94912d28b1998aaf834a",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Fri, 11 Dec 2026 19:20:09 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVTI3MkdTYUFjMHpycU1IdUtZdTg1YjYtT09ycVUtbjBBczZiY01qanFmcFlVZ1E3VzhHRVFvdm5iZFF6NU1Kb0JnVXd1UWFoY3YwSGRVeS1KdTExXzMxUldZX2tJRnQzUHR3ZGdBd3hMWUtiSDZxSVBMdnZVcDEwcWRzVzlmUUY0OVNMczVXeTVGZkhLbmZvdUplSS1BODVpcDZGbVJZYm05N0JFT3drZzRDX3ZDWnY1TXUwTkdnVHVfdm1zSFRMUE5OeE1GUm5DWGJqVHJHSEFwMDdudzl2RjhTRVJGVzJNOVVzQjN1OXEyWWU3d1E?oc=5",
+    "source": "Sports Illustrated",
+    "title": "Jahmyr Gibbs Injury Doesn't Erase Big Edge Over Jaxon Smith-Njigba in Kalshi Offensive Player of the Year Market - Sports Illustrated",
+    "summary": "Jahmyr Gibbs Injury Doesn't Erase Big Edge Over Jaxon Smith-Njigba in Kalshi Offensive Player of the Year Market Sports Illustrated",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.5 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "89ffc14d8ff0ccd94e1e",
+    "entity_id": "elizabeth_baxter",
+    "entity": "Elizabeth Baxter",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "elizabeth_baxter",
+        "name": "Elizabeth Baxter",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Bless the Child",
+          "Eye For An Eye",
+          "Legacy",
+          "Reasonable Doubt",
+          "Reunion",
+          "Saving Grace"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Bless the Child",
+      "Eye For An Eye",
+      "Legacy",
+      "Reasonable Doubt",
+      "Reunion",
+      "Saving Grace"
+    ],
+    "event_type": "death",
+    "source_date": "Sun, 26 Sep 2021 11:05:01 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0dlMDVCa1UwbVFGUXZRdEdXV3hxalFfbGhtZUJZTmVVbFpzczJkWlhwdDdMMXZTV0gyT3p4dFFqQmhZend0OUY3M0VOaVZDek1jdEIyZWVfNGs4NTJVaENCT3QyNVJ3NF9OYVAyanFwSF9qa3ZTclVvYTE4NzNxRk5hOU5RSi1xZ3ZfRTF4U05wSEU?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Elizabeth Baxter Obituary (1928 - 2020) - Fort Myers, FL - The News-Press - Legacy | Obituary",
+    "summary": "Elizabeth Baxter Obituary (1928 - 2020) - Fort Myers, FL - The News-Press Legacy | Obituary",
+    "evidence": [
+      "matched entity: Elizabeth Baxter",
+      "event: death (obituary)",
+      "source age: 1902.9 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "9896b4151a339bffaa7c",
+    "entity_id": "elizabeth_baxter",
+    "entity": "Elizabeth Baxter",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "elizabeth_baxter",
+        "name": "Elizabeth Baxter",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Bless the Child",
+          "Eye For An Eye",
+          "Legacy",
+          "Reasonable Doubt",
+          "Reunion",
+          "Saving Grace"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Bless the Child",
+      "Eye For An Eye",
+      "Legacy",
+      "Reasonable Doubt",
+      "Reunion",
+      "Saving Grace"
+    ],
+    "event_type": "death",
+    "source_date": "Sun, 17 May 2009 07:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcFZxSVlVeVhOUVpLa1NLc1JRcy00dk1hVHNYRFRDSEphUnl2Z1Bkem1lU0FldVNJTGctM1FqT1hubEhqTFBmVHVWUzdQbU1abUFQdHdUTndNWVFnNk5DdHlHZHBJLWhVZzFyVnhaRDFTYVZYa2NDNFBycUJXbE1hQ01CQlBkclBRbENjYTVfa2dvT05wa2R4M1RxTQ?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Elizabeth Baxter Obituary (2009) - Salt Lake City, UT - The Salt Lake Tribune - Legacy | Obituary",
+    "summary": "Elizabeth Baxter Obituary (2009) - Salt Lake City, UT - The Salt Lake Tribune Legacy | Obituary",
+    "evidence": [
+      "matched entity: Elizabeth Baxter",
+      "event: death (obituary)",
+      "source age: 6418.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "e950dce3cadea663ba5b",
+    "entity_id": "harvey_weinstein",
+    "entity": "Harvey Weinstein",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "harvey_weinstein",
+        "name": "Harvey Weinstein",
+        "kind": "person",
+        "roles": [
+          "producer"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "producer"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 12 Dec 2026 03:29:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUJoV2dxNHhCWEU1SmJkemFjTUgzZUhQLWlGZWJ0M1RXaGlWUWQyM2dFcGtqTjJyUW8tcU9sa1YyN0Z2TzJYd29ySnlLSGNMT2hCbkJXT25PSko3S1RRaWM3MElWU21hU2s1Um9YbU1mZ0VEdHNlbV9zdEUtcDEyVXQxOVJoZm95bk9OSVd3YVgwdUFHSVNVdF9WVnNVWFE?oc=5",
+    "source": "Deadline",
+    "title": "Breckin Meyer Explains Why Harvey Weinstein Cut His & Ryan Phillippe’s ’54’ On-Screen Kiss: “He Was Mad” - Deadline",
+    "summary": "Breckin Meyer Explains Why Harvey Weinstein Cut His & Ryan Phillippe’s ’54’ On-Screen Kiss: “He Was Mad” Deadline",
+    "evidence": [
+      "matched entity: Harvey Weinstein",
+      "event: death (dead)",
+      "source age: 0.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "8cd5c47532e8d44d69a8",
+    "entity_id": "larry_ferguson",
+    "entity": "Larry Ferguson",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "larry_ferguson",
+        "name": "Larry Ferguson",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 23 May 2018 07:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGtlTmhKSE10RXZGb2tsZEVOTmRaRVkxVllMZTJWRUNYbVAwajVHYTk0MVhRVkRZS3FCVXpEa3FkOVhlTFg1ZlhIUDZ2SUZ0TERENXFZVVZXMDhqTnlYckJnXzU2cmVmUHBxa0dnQ3ctRmtpRmZpbnFIQzI2eFR1R1ZZZnNQMU1KWFJzbVFDdGsyQVFrdjN1SQ?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "LARRY FERGUSON Obituary (2018) - Barboursville, WV - The Herald-Dispatch - Legacy | Obituary",
+    "summary": "LARRY FERGUSON Obituary (2018) - Barboursville, WV - The Herald-Dispatch Legacy | Obituary",
+    "evidence": [
+      "matched entity: Larry Ferguson",
+      "event: death (obituary)",
+      "source age: 3125.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "783fe39d0babb09a3f4a",
+    "entity_id": "michael_jayston",
+    "entity": "Michael Jayston",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "michael_jayston",
+        "name": "Michael Jayston",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander III: The Sorcerer"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander III: The Sorcerer"
+    ],
+    "event_type": "death",
+    "source_date": "Mon, 05 Feb 2024 08:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR0tvZjgwV2c3RDkxMjUwSnJfREhnaFhZVVk1d3RaNGZNZlFVaWJzTHpNZ0pQX2ZLMWFnd296eUlObDhQVkt0dmdpcDdIX3hTV25aQmJNbGpfVGJHTF9jb0VWeFozaEl6R3o2Sk9vaUQ2YXRlWmVaSEhfbmxWejRfbExGT0VBdzg0RjhiUVN1UnkyR2lWX2t5b3hLU1R6MWpuY1BjQWtsMU03ZXc?oc=5",
+    "source": "Northwich Guardian",
+    "title": "Only Fools And Horses actor Michael Jayston dies aged 88 - Northwich Guardian",
+    "summary": "Only Fools And Horses actor Michael Jayston dies aged 88 Northwich Guardian",
+    "evidence": [
+      "matched entity: Michael Jayston",
+      "event: death (dies)",
+      "source age: 1041.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "be314fcfcbc4ea337716",
+    "entity_id": "richard_martin",
+    "entity": "Richard Martin",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "richard_martin",
+        "name": "Richard Martin",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Armageddon",
+          "Black Tower",
+          "Diplomatic Immunity",
+          "Duende",
+          "Justice",
+          "The Stone of Scone",
+          "The Valkyrie",
+          "To Be",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Armageddon",
+      "Black Tower",
+      "Diplomatic Immunity",
+      "Duende",
+      "Justice",
+      "The Stone of Scone",
+      "The Valkyrie",
+      "To Be",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Mon, 16 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMYjBFd0tUcGstUUZsVlZhRFg4cHF1SVRPeG9yelZWajhTVW5tdVg4NmFXYTFPYWVIdExBeG5OanBpUXRMbjdUT1ppbXpVR3ZPaW45a2VVblRUOU1RWEd3cGxUejR1X0dVcDhRTV9uR0Z1cGpkUTJvbnk4UQ?oc=5",
+    "source": "Tribute Archive",
+    "title": "Richard Martin Dudko Obituary | Sarnia Cremation Services | Sarnia, ON - Tribute Archive",
+    "summary": "Richard Martin Dudko Obituary | Sarnia Cremation Services | Sarnia, ON Tribute Archive",
+    "evidence": [
+      "matched entity: Richard Martin",
+      "event: death (obituary)",
+      "source age: 26.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "734054e8e0d8c20f09d7",
+    "entity_id": "richard_martin",
+    "entity": "Richard Martin",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "richard_martin",
+        "name": "Richard Martin",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Armageddon",
+          "Black Tower",
+          "Diplomatic Immunity",
+          "Duende",
+          "Justice",
+          "The Stone of Scone",
+          "The Valkyrie",
+          "To Be",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Armageddon",
+      "Black Tower",
+      "Diplomatic Immunity",
+      "Duende",
+      "Justice",
+      "The Stone of Scone",
+      "The Valkyrie",
+      "To Be",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 07 Feb 2026 08:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEdKRWlNaXZ4Uk1UenNESXJNTXNqb2t6eTVYS29iVDY5Q3M1WDNtSHBaRHdjemtsVUlRSmhQMkpkQUxJWTNqbHhPRUdraTd1d0RMR3ZtUmFTYVNfbXBLazJUSFktR1RMU1o1NmR6N29tUTZsMnI0aHgxNGZTelhWVQ?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Richard Martin Doan Obituary (2026) - Brooksville, FL - Brewer & Sons Funeral Homes - Brooksville Chapel - Legacy | Obituary",
+    "summary": "Richard Martin Doan Obituary (2026) - Brooksville, FL - Brewer & Sons Funeral Homes - Brooksville Chapel Legacy | Obituary",
+    "evidence": [
+      "matched entity: Richard Martin",
+      "event: death (obituary)",
+      "source age: 308.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "3d354ffa6ac800fd2f4d",
+    "entity_id": "robin_davis",
+    "entity": "Robin Davis",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "robin_davis",
+        "name": "Robin Davis",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "For Tomorrow We Die",
+          "The Lady and the Tiger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "For Tomorrow We Die",
+      "The Lady and the Tiger"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 02 Jan 2015 08:00:00 GMT",
+    "captured": "2026-12-12T07:44:30Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oT2ZTVXhadmRJcTQzWGNhZDllZmNCdVBZRDJlOTFfOU5QcmdBd2RDcXcyNl92d2ZjaDhEeHBPTzJseEVrZTRyMWtnRU80OTRpN283ZjhFVmNOczdUcUI4LWJhQk9ORElla0c3RGJjSUhmYUVEdWJLQkJJNm9DQQ?oc=5",
+    "source": "The Tribune 242",
+    "title": "Obituary for Anishka Robin Davis-Darville - The Tribune 242",
+    "summary": "Obituary for Anishka Robin Davis-Darville The Tribune 242",
+    "evidence": [
+      "matched entity: Robin Davis",
+      "event: death (obituary)",
+      "source age: 4362.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "bf9f260d7b742be1d793",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "death"
+      },
+      {
+        "id": "stan_kirsch",
+        "name": "Stan Kirsch",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: The Series"
+        ],
+        "score": 100,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 15 Jan 2020 08:00:00 GMT",
+    "captured": "2026-12-12T07:44:31Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1JqVUdkX2tDOXkyMVhPY1FLbDdNTGkyd0NZTzEyeDltMFpycEMtZVZybnVRSjd6clRpbEJ3ckZTbmxoR1IwZ2pHaXBRdHpYNHktUUxqdUVUbDFkbTY1UG9TWmtoTG5PejVxeFdVNm00OEdhNEQ1TTgzclhPMEVGUXB2aF92MWZPakZlY29YcUUyWWc1WUFCX0VwSmJ5cjNVY3U1a29TOTBQWXU0UzNaQ3NObFFFNFZZQUt3LQ?oc=5",
+    "source": "13newsnow.com",
+    "title": "Actor Stan Kirsch of TV's 'Highlander' dead at 51 - 13newsnow.com",
+    "summary": "Actor Stan Kirsch of TV's 'Highlander' dead at 51 13newsnow.com",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "event: death (dead)",
+      "also matched: Stan Kirsch (100)",
+      "source age: 2523.0 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "6fbfbc43ff4203623503",
+    "entity_id": "virginia_madsen",
+    "entity": "Virginia Madsen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "virginia_madsen",
+        "name": "Virginia Madsen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "legal",
+    "source_date": "Tue, 10 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-12T07:44:31Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU29OejEyaXJJeTJMVHk3bUdUYnI5c3AwTzJadUlrdHdqOGRoOWxLVWtHRjZNbF9GSEVpUHotazZsVXpwZWtfd08tMTVZekNyNVBjNVV4eXQtVUdMS2poZzdFRTBtdW9aRXZKQkYzVGNnVDNGYnltTHFkaFpVeUgzRnJ1OEFHeW9RV2VmR1g3VQ?oc=5",
+    "source": "KTLA",
+    "title": "Son of Virginia Madsen, Antonio Sabàto Jr. arrested after fatal hit-and-run - KTLA",
+    "summary": "Son of Virginia Madsen, Antonio Sabàto Jr. arrested after fatal hit-and-run KTLA",
+    "evidence": [
+      "matched entity: Virginia Madsen",
+      "event: legal (arrest)",
+      "source age: 32.0 days"
     ],
     "score": 56,
     "route": "Corrupted Chronicle research",

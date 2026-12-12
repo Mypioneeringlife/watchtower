@@ -1,131 +1,5 @@
 [
   {
-    "id": "a282ddc91cb87dda41ec",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Wed, 26 Aug 2020 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SVGo5d2w4Sk5QVldjZ2Mtd0MwNW9fckR5My1rbndmSWZocHBtSlJBLXJQdzh5TTNKMGxWM3FyaU9zXzJFVklKbkZ4N0lWREt3YVRzWGxzVTQzWEVwejEwQmVrODhDWUhUbkR5N2VxUGlDa0k?oc=5",
-    "source": "MovieWeb",
-    "title": "Highlander Remake Will Hopefully Be Next for John Wick Director Chad Stahelski - MovieWeb",
-    "summary": "Highlander Remake Will Hopefully Be Next for John Wick Director Chad Stahelski MovieWeb",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, director",
-      "event: highlander_production (remake)",
-      "also matched: Highlander (100)",
-      "source age: 2248.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "36b16239f12249fc054d",
-    "entity_id": "chad_stahelski",
-    "entity": "Chad Stahelski",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "chad_stahelski",
-        "name": "Chad Stahelski",
-        "kind": "person",
-        "roles": [
-          "reboot director"
-        ],
-        "franchise_titles": [
-          "Highlander reboot"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      },
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "reboot director"
-    ],
-    "franchise_titles": [
-      "Highlander reboot"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Tue, 09 Aug 2022 07:00:00 GMT",
-    "captured": "2026-10-22T18:44:43Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0hOMjZzSk9pQVp3aS1wTkJKTUZIRWF3YUpCamt5MWNRTUZrc0UxY0lRbzJYV2puRUJhTUNHdGluNnZrUXBOLWxRVS00SENXR0ZMVUNKYVZ2NGtGcHdONnlRRFR1VGU3am14Vm9pMnVXZEp3RnlnaU1HWExqZ2Eyc2ZMWGxoUGNkbXRndGl4WFppZXM?oc=5",
-    "source": "MovieWeb",
-    "title": "Highlander Reboot is Closer Than it's Ever Been, Says Director Chad Stahelski - MovieWeb",
-    "summary": "Highlander Reboot is Closer Than it's Ever Been, Says Director Chad Stahelski MovieWeb",
-    "evidence": [
-      "matched entity: Chad Stahelski",
-      "explicit Highlander reference",
-      "context: Highlander, director, reboot",
-      "event: highlander_production (reboot)",
-      "also matched: Highlander (100)",
-      "source age: 1535.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "5fb96d467623f2bc1618",
     "entity_id": "chad_stahelski",
     "entity": "Chad Stahelski",
@@ -51648,5 +51522,115 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "cadfdff605067653ad67",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 07 Sep 2026 19:29:47 GMT",
+    "captured": "2026-12-12T17:14:45Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rYjB2VWlnUVlDdl94SzB0ZVA1TW1la0w2WTlERzVndzhWM2QtbXBPRXpnVVd0b1ViNWp4TXNQbXZ4dllNNG80RS1XQW82SVZ6S1lOSloxOGdWd21kSFVUMQ?oc=5",
+    "source": "IMDb",
+    "title": "Before ‘Highlander,’ Henry Cavill’s Forgotten Fantasy Epic Is Officially Back on Streaming - IMDb",
+    "summary": "Before ‘Highlander,’ Henry Cavill’s Forgotten Fantasy Epic Is Officially Back on Streaming IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 95.9 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "c1d08ff35997301e0bd5",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Thu, 10 Dec 2026 23:00:12 GMT",
+    "captured": "2026-12-12T17:14:45Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXVRbW9NQWpRYVlkQW8tQ05vQkJuNi01U1ozai12ZGU4dTBneWd5aDZuQ3lYTnNqdGZhZU9tX0xoSWgyMDFDaWJoOWlaakVnMTRuMWM2SkRucWZaMG9tM2x1TEFqaURyQmRtSmNzeHM2blEtWndSUzg3TzRlVjc4aThwSkpIWS01ZzdMT0VWcHNfWXJHQ294anFWaXlsaVpU?oc=5",
+    "source": "Yahoo",
+    "title": "Henry Cavill's Voltron Reboot Is the Sci-Fi Event of the Decade - Yahoo",
+    "summary": "Henry Cavill's Voltron Reboot Is the Sci-Fi Event of the Decade Yahoo",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 1.8 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

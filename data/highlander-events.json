@@ -1,107 +1,5 @@
 [
   {
-    "id": "c154fc0412badc6e028d",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Sun, 08 Jan 2023 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:34Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05N00tdlljNlJmWVgxUHMxb19URnd2RzRJenJibFk1WTdCNnVSdTg3SlBoak14NklGU092SmViNkpnRmN2b1lsUDVXMUYtYTBnZ0Y1WUNVY04yUUVzMlVkOUNUQlM4ZEpTUHJVclpNSWNCbzdCSEloRGFn?oc=5",
-    "source": "Movieguide",
-    "title": "HIGHLANDER: THE FINAL DIMENSION Review - Movieguide",
-    "summary": "HIGHLANDER: THE FINAL DIMENSION Review Movieguide",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 1383.5 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "bd7991df8edf73340ee7",
-    "entity_id": "charles_wilkinson",
-    "entity": "Charles Wilkinson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "charles_wilkinson",
-        "name": "Charles Wilkinson",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Brothers in Arms",
-          "Courage",
-          "Double Jeopardy",
-          "Obsession",
-          "Shadows"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Brothers in Arms",
-      "Courage",
-      "Double Jeopardy",
-      "Obsession",
-      "Shadows"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 25 Jun 2023 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:34Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDR0dExYSXJJR2JUNEtVaC1qR3pzUlh3djJEX0ZyRFdRMmVhN29hVGhQQTJycWtZRG9qTzc2aVhUbjlmRTJoZFNydG1Nb1g0SnhNVUJOUm1aYnhkRUdsZUdWck1MU2tNZ2RQVWhUZlA0RkwtMHdYLXl1N0ZnUXhWc3NnQzFpcW1adnlpS1NnT0ZFZGhFcm5J?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Charles Wilkinson Obituary (2023) - Boulder, CO - The Daily Camera - Legacy | Obituary",
-    "summary": "Charles Wilkinson Obituary (2023) - Boulder, CO - The Daily Camera Legacy | Obituary",
-    "evidence": [
-      "matched entity: Charles Wilkinson",
-      "event: death (obituary)",
-      "source age: 1215.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "da99c9a652e9e010afc9",
     "entity_id": "charles_wilkinson",
     "entity": "Charles Wilkinson",
@@ -51560,6 +51458,115 @@
       "source age: 32.9 days"
     ],
     "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "952415739e24ba332d65",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 06 May 2026 07:00:00 GMT",
+    "captured": "2026-12-13T08:51:09Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNalAzOVBzUmZtMWktUjEzZXZ3RE5tV0FWOVZ4WEQ4cFZHdFQzTnZQT1A4dDhzbHkzMVYyZFZleGYwcVByRnByR1V4ckNSUFBTSVR2YlBOa3k3XzFYU0tPOV9vUDRKZndrZ25rWWVvN056LTdySGxjbEdMM1cxd25ONUFoTHJQOGpTRWE0VUNPaHR6eXpSdjVNWU03Yw?oc=5",
+    "source": "ComingSoon.net",
+    "title": "Henry Cavill’s New Look & Another WWE Superstar Revealed in Highlander Set Photos - ComingSoon.net",
+    "summary": "Henry Cavill’s New Look & Another WWE Superstar Revealed in Highlander Set Photos ComingSoon.net",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 221.1 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "e6527e1e491ce4fe4050",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 02 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-13T08:51:09Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTUpuY1VyX1hNRFdBcmFJWHJiX1ZqNkpFUnluVTRkcUpucGRFNHVWYXo2SVlfdmdXNW9CaEdxNmE1cUhLSlRERjhrMU9RcmhrbXNqUUNrQlVkell4Z0lVSlhscGZMZjJ0NW5mNUF1b1o1R0g3M0ZCenFpU3I4aVJrU05hejI2ZGtjd1lfQmYyMzhsb3ZCREg0?oc=5",
+    "source": "fortressofsolitude.co.za",
+    "title": "Highlander II Turns 35: The 0% Rotten Tomatoes Sequel That Got a Director’s Cut Where the Aliens Never Happened - fortressofsolitude.co.za",
+    "summary": "Highlander II Turns 35: The 0% Rotten Tomatoes Sequel That Got a Director’s Cut Where the Aliens Never Happened fortressofsolitude.co.za",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 41.0 days"
+    ],
+    "score": 70,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

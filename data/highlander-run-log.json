@@ -2,6 +2,24 @@
   "version": "2.1.0",
   "runs": [
     {
+      "started_at": "2026-12-14T05:40:31Z",
+      "finished_at": "2026-12-14T05:41:36Z",
+      "mode": "once",
+      "scope": "all",
+      "entities_checked": 151,
+      "bootstrap_reset": false,
+      "items_checked": 7439,
+      "unique_items_discovered": 7205,
+      "baseline_items": 0,
+      "new_events": 10,
+      "qualifying_events": 0,
+      "notification_candidates": 0,
+      "notes_written": 0,
+      "historical_suppressed": 10,
+      "errors": 5,
+      "pruned_bootstrap_notes": 0
+    },
+    {
       "started_at": "2026-12-14T05:16:11Z",
       "finished_at": "2026-12-14T05:16:18Z",
       "mode": "once",
@@ -1060,24 +1078,6 @@
       "notification_candidates": 0,
       "notes_written": 0,
       "historical_suppressed": 0,
-      "errors": 0,
-      "pruned_bootstrap_notes": 0
-    },
-    {
-      "started_at": "2026-11-20T22:14:47Z",
-      "finished_at": "2026-11-20T22:15:32Z",
-      "mode": "once",
-      "scope": "all",
-      "entities_checked": 151,
-      "bootstrap_reset": false,
-      "items_checked": 4858,
-      "unique_items_discovered": 4769,
-      "baseline_items": 0,
-      "new_events": 27,
-      "qualifying_events": 6,
-      "notification_candidates": 0,
-      "notes_written": 6,
-      "historical_suppressed": 5,
       "errors": 0,
       "pruned_bootstrap_notes": 0
     }

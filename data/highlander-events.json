@@ -1,60 +1,5 @@
 [
   {
-    "id": "da99c9a652e9e010afc9",
-    "entity_id": "charles_wilkinson",
-    "entity": "Charles Wilkinson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "charles_wilkinson",
-        "name": "Charles Wilkinson",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Brothers in Arms",
-          "Courage",
-          "Double Jeopardy",
-          "Obsession",
-          "Shadows"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Brothers in Arms",
-      "Courage",
-      "Double Jeopardy",
-      "Obsession",
-      "Shadows"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 28 Sep 2021 13:46:50 GMT",
-    "captured": "2026-10-22T19:14:34Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1BaWmRIOHFQME5BNlo3Q3VaNHlyLWl0YTFmdmtDODdjcnVjZ3M5VWx0VzA1VW81WnBORktJQ08teVdwck5PYVJfeGpvQ3kwazA5T0dlUUprbnVLc2lZMUNHWmx6VzlKV1VIOFdrWnNjWjktMDVuV2JmbW1lWUdra2V1OHlBN2wtdW1acW1lMkMxdw?oc=5",
-    "source": "NJ.com",
-    "title": "Charles Wilkinson Obituary (1927 - 2020) - Newark, NJ - NJ.com",
-    "summary": "Charles Wilkinson Obituary (1927 - 2020) - Newark, NJ NJ.com",
-    "evidence": [
-      "matched entity: Charles Wilkinson",
-      "event: death (obituary)",
-      "source age: 1850.2 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "ddaba878ba5839c6013d",
     "entity_id": "dan_gordon",
     "entity": "Dan Gordon",
@@ -51570,5 +51515,68 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "2a60a753a157f4c415fb",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Sun, 13 Dec 2026 21:45:12 GMT",
+    "captured": "2026-12-14T05:16:18Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaFdYWjZmUG5kam1zYWZPUmJlV3YzTE9tRVBVN2Z2Wl9zV2hoTmdkcUFBMTdTWlV3WE5NZzI4ZnAwaWl2M2M3bUFReWFwSmFudk9oUDlRUHhTbEMzMVRZTmxxdFpSWGxRdnpJSmpHdDNha1RON3hNNEVfVUZDek56NThHM3Bxbll2R1lqUEF1emhaNU5ZQWJxQw?oc=5",
+    "source": "Collider",
+    "title": "‘Highlander’ Officially Returns Ahead of Henry Cavill’s Remake - Collider",
+    "summary": "‘Highlander’ Officially Returns Ahead of Henry Cavill’s Remake Collider",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, remake",
+      "event: highlander_production (remake)",
+      "also matched: Highlander (100)",
+      "source age: 0.3 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
   }
 ]

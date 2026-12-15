@@ -1,264 +1,5 @@
 [
   {
-    "id": "b09a54d4a0a6eb7c032a",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "legal",
-    "source_date": "Thu, 22 Oct 2026 09:35:02 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWlTVkwzRF9Hc29QMEMzeGZYNUprOUFPVWxFbndjeWFSSEdiS3RONHJoZlo1OHlqdG84WV9pelRqR0d3ekhBdTN6elI4S2RzbHVvOEFERnlMbXRiU3c1WW1uenZXbmRzUXRLaFFJR0FoZHJGbENPWXMtSGktc1R6aGJTN191Rm41blNLaC01eEFQckUxWFM4ZXg4cmpaZGdzZ1I4T3haUzd2OWhpYm5R?oc=5",
-    "source": "Bloomberg.com",
-    "title": "Malaysian Court Stops Opposition Bloc’s Deregistration: Edge - Bloomberg.com",
-    "summary": "Malaysian Court Stops Opposition Bloc’s Deregistration: Edge Bloomberg.com",
-    "evidence": [
-      "matched entity: Edge",
-      "event: legal (court)",
-      "source age: 0.4 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "c3e62e94395a242b7570",
-    "entity_id": "james_bruce",
-    "entity": "James Bruce",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_bruce",
-        "name": "James Bruce",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "The Messenger"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "The Messenger"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 15 Oct 2026 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xR055M3R6M3VTeVB4YXViTlR5QjlEOWpOYkdoVFgyMUhYbDd5bWxKSTRiSC1FV25kZGgzU3FGellYeWpILWVzdWlkMmlwQ01RM3VsUXB1cjlXRnNYUWd0ZVBOX29aZw?oc=5",
-    "source": "Smith & Kernke Funeral Homes & Crematory",
-    "title": "James Bruce Gilmore Obituary Oct 15, 2026 - Smith & Kernke Funeral Homes & Crematory",
-    "summary": "James Bruce Gilmore Obituary Oct 15, 2026 Smith & Kernke Funeral Homes & Crematory",
-    "evidence": [
-      "matched entity: James Bruce",
-      "event: death (obituary)",
-      "source age: 7.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "9d35d840fcbb618ffc61",
-    "entity_id": "james_thorpe",
-    "entity": "James Thorpe",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_thorpe",
-        "name": "James Thorpe",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Deadly Exposure",
-          "Diplomatic Immunity",
-          "Indiscretions",
-          "Money No Object",
-          "Sins of the Father",
-          "The Modern Prometheus",
-          "The Valkyrie",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Deadly Exposure",
-      "Diplomatic Immunity",
-      "Indiscretions",
-      "Money No Object",
-      "Sins of the Father",
-      "The Modern Prometheus",
-      "The Valkyrie",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 08 Sep 2018 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ndmNNTFhpYy1pSHR0VnFZRFJPMzZnb2FyTHk1cjl2cm9UUDJoaXJ2VG1xTEJHUkRhMmxYWS05RHdreVpPcVByZHVvY0J5Z1pXZzMxN3k1ejQxY3VPMmNKYWJJSQ?oc=5",
-    "source": "Rose Funeral Home | Meadville, PA",
-    "title": "James Thorpe Lasher Obituary Sep 8, 2018 - Rose Funeral Home | Meadville, PA",
-    "summary": "James Thorpe Lasher Obituary Sep 8, 2018 Rose Funeral Home | Meadville, PA",
-    "evidence": [
-      "matched entity: James Thorpe",
-      "event: death (obituary)",
-      "source age: 2966.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "9e0e91d12127585e7576",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 09 Apr 2024 07:09:16 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNEV4Q0ZEeHdWbERjbVc0SF8yb1psbWJnMTZkNFNmTUFKbm12ZTZfdW1kRHN4ODcwaHFxeEFuTDJ4aHB6Y2E0SUw3dU9xWHBKVVA3RDFyc3paN29oMjk4OWFKYWxLZHdKYnVKaE13?oc=5",
-    "source": "Orange County Register",
-    "title": "Karen Harris Obituary - Orange County Register",
-    "summary": "Karen Harris Obituary Orange County Register",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: death (obituary)",
-      "source age: 926.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "43803f962bd8f8af13f4",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 60,
-        "event_type": "appearance"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "appearance",
-    "source_date": "Tue, 19 Apr 2016 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHMyWFdOS0RXcnRIU3FFbVBCVVVMWHlCaXlIVWpwQ0RqY2hqNGQtSE41Z3dkOE5BUXZJSlp3TWZ5TWVOeE51RUpaUktORXlvYkpiM1lUb0FkdlZFc2VwaXNLaFVEZlQzLUJOZThCVnZuRk1RQTA2Q2VfVjFLTkR1S1lKbDkzQXR2?oc=5",
-    "source": "Bain",
-    "title": "Karen Harris in Council on Foreign Relations Panel Discussion on China's Five-Year Plan - Bain",
-    "summary": "Karen Harris in Council on Foreign Relations Panel Discussion on China's Five-Year Plan Bain",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: appearance (panel)",
-      "source age: 3838.5 days"
-    ],
-    "score": 60,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "3a85fa71aecbce47f0bf",
     "entity_id": "mako",
     "entity": "Mako",
@@ -51563,5 +51304,302 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "c4973fabd815ea849574",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 15 Jun 2026 07:00:00 GMT",
+    "captured": "2026-12-15T05:33:23Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnJaM0c5SHhTc1pCbFdVaXRzQ0JSa2t3SjdiREVVMGg0QjdKQVFLSS1EcjhyaW93WjN3bHRyMjdLcHJLYi1vQWdsUy0wd0J5bnFIYk1fbTEwUFpIajhodEU3VER5czZoZmJJbmFPM0ZyQWd2d0lsNHllQkJTN1JQQXdPWU5rZzhKUllyTzJ1b3ozV2JaQVHSAZsBQVVfeXFMTk01MG1vMVo1dVRKeWlFcm1lbHlFb2h1dS1KZTF4SlNXMy12c2Q2Z2FfZGg0Vkl0VlJKdGRpUi0ycWtHTERFOFRSWVpRNjNjaHhMaHJiNWprMU1YYzNKM3NneHhhekZLN3BrRl9KVXp2VDI1Mm96ckVDSTZmcWxuRWVmUUwyRWtPTHZaSDg1dzhoaUZkZXdycE5yWjA?oc=5",
+    "source": "SuperHeroHype",
+    "title": "Russell Crowe Has Big News for Henry Cavill’s Long-Awaited Highlander Reboot - SuperHeroHype",
+    "summary": "Russell Crowe Has Big News for Henry Cavill’s Long-Awaited Highlander Reboot SuperHeroHype",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Highlander (100)",
+      "source age: 182.9 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "edad193e480f572e5a01",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 06 May 2026 07:00:00 GMT",
+    "captured": "2026-12-15T05:33:23Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNalAzOVBzUmZtMWktUjEzZXZ3RE5tV0FWOVZ4WEQ4cFZHdFQzTnZQT1A4dDhzbHkzMVYyZFZleGYwcVByRnByR1V4ckNSUFBTSVR2YlBOa3k3XzFYU0tPOV9vUDRKZndrZ25rWWVvN056LTdySGxjbEdMM1cxd25ONUFoTHJQOGpTRWE0VUNPaHR6eXpSdjVNWU03Y9IBoAFBVV95cUxQLXcyZlhfS3BIQzVoY0k0R1R5TXo5SE1IRDc2WHhHc3hackgtRlJqSWNqZ21fay1tS2dUb3pjSGkxVzhwNDNrY1d4V0MxU1lsWEYtWmJWbkRPaWZvYmU5ekh4RTJ4d1Bvbzh0SDFVNzUxREF0RU1MQXctYW9qRWNJbENIUzZ6U2lvOE9MblJQVlByWXc5T2lybEY5eDhta1lI?oc=5",
+    "source": "ComingSoon.net",
+    "title": "Henry Cavill’s New Look & Another WWE Superstar Revealed in Highlander Set Photos - ComingSoon.net",
+    "summary": "Henry Cavill’s New Look & Another WWE Superstar Revealed in Highlander Set Photos ComingSoon.net",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 222.9 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "7fc64d60f62c8773e7dd",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Tue, 05 May 2026 07:00:00 GMT",
+    "captured": "2026-12-15T05:33:23Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMWV3TGppMVFEVXNTSGdzZkhOb2NGNDJ5MHN0TTM2YjVQbFNyaUI3Z05NaVEyM29RYXY0bUtfNWhQemstYXQwemh3UWk0VmFrb3FJRHR2dUVhTDdtTkRiVE5aVHQ1M1hYOHRfTnVxVUpjcmpMYkRwb1Ita3dDdVZmRmx4YzlQQUVCb1FMeHZDOVk2NjZFc25vaHA4VzAyU1ljVUpFYUE4TkhETlRTOHd4ZlZNV2NoTmMwMFc3ckNwbll0NkpSd2REN09lZHZZR2ZuSGIxTkdJamoxUQ?oc=5",
+    "source": "ComicBookMovie.com",
+    "title": "Highlander Set Photos Reveal WWE Superstar Drew McIntyre, Henry Cavill, Karen Gillan, And Kevin McKidd - ComicBookMovie.com",
+    "summary": "Highlander Set Photos Reveal WWE Superstar Drew McIntyre, Henry Cavill, Karen Gillan, And Kevin McKidd ComicBookMovie.com",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 223.9 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "6ea26826f8327a1d2981",
+    "entity_id": "christopher_lambert",
+    "entity": "Christopher Lambert",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "christopher_lambert",
+        "name": "Christopher Lambert",
+        "kind": "person",
+        "roles": [
+          "Connor MacLeod",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II",
+          "Highlander II: The Quickening",
+          "Highlander III",
+          "Highlander III: The Sorcerer",
+          "Highlander: Endgame"
+        ],
+        "score": 80,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "Connor MacLeod",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II",
+      "Highlander II: The Quickening",
+      "Highlander III",
+      "Highlander III: The Sorcerer",
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Mon, 10 Aug 2026 07:00:00 GMT",
+    "captured": "2026-12-15T05:33:23Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGE4elhlLWFUSUJwVERUcE5NZ0NROXRYV01udDQwRk5XVEdPb1JRNHR2Y1p3ei1FQlNLVDU2STl3Q1c1Mkp1VE0wNVJtMno4Tmo4Qlkyd0Z0Wmh2Q1p2WGFaU09kSkFXSUYzVmphc3RXRFFCaS1fTUpvUWJKWV91bTlkREFfaW9mQ25vZ0ppQ2MyWmxoZmRsZA?oc=5",
+    "source": "PopCulture.com",
+    "title": "Actor Christopher Lambert Collapses, Rushed to Hospital - PopCulture.com",
+    "summary": "Actor Christopher Lambert Collapses, Rushed to Hospital PopCulture.com",
+    "evidence": [
+      "matched entity: Christopher Lambert",
+      "context: actor",
+      "event: health (hospital)",
+      "source age: 126.9 days"
+    ],
+    "score": 80,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "eafbeed9578c0028e383",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Tue, 15 Dec 2026 03:00:12 GMT",
+    "captured": "2026-12-15T05:33:23Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSGxybmk4NHFNMUpwTjNBZlJUSzBuMERxZEd6N3MtUGFVRlZUWlkweFFFT2pYeTNCM0pBODhzc0VNZXRNWFBOLVNTQWJpaFdud1p4dlVzRk9Wa3BPdmR1VG1yQmRSR25FUlVwR1NsRFZTUHRtV1BWcWlzYzYxRERNQW42OA?oc=5",
+    "source": "Comic Book Resources",
+    "title": "7 Giant-Robot Movies and Shows to Watch Before Henry Cavill's Voltron Reboot, Ranked - Comic Book Resources",
+    "summary": "7 Giant-Robot Movies and Shows to Watch Before Henry Cavill's Voltron Reboot, Ranked Comic Book Resources",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.1 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

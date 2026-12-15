@@ -1,1457 +1,5 @@
 [
   {
-    "id": "3a85fa71aecbce47f0bf",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 21 Oct 2026 14:17:50 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFJVeGFkQ3pIRGVyOEZYckZOTW1rZHY5X2t5Z1FFbFI2OTJ6WnJTeE41LTQ5QTJzWEJIeDFyMUhrVmxfNEdnOGxYa3VDdm43UFhuODZ0Rm1JUTBFdHJOcERKSWduU2o5em9XUEx2ZHNpVEp6bkdGSXVVRWI4U0RhT0I0OFZOeU04Y016OUFGUkIwSS1BSjNERXBETm43VWtKR21GSG52QmdTenBOSXRpOExMcw?oc=5",
-    "source": "FOX 35 Orlando",
-    "title": "SeaWorld Orlando reopens Mako after temporary closure following Six Flags death - FOX 35 Orlando",
-    "summary": "SeaWorld Orlando reopens Mako after temporary closure following Six Flags death FOX 35 Orlando",
-    "evidence": [
-      "matched entity: Mako",
-      "event: death (death)",
-      "source age: 1.2 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "9c22bec17a8b703df797",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 13 Oct 2026 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUV91UGNnT0VJSmpYdlhxUjRPb1gycTlpRFczbkVYU1R2Rm53V2hCX2dCVGc1ZTRyZnpKYUEyWUYyenV0RFNyREU4Y1prNUd4UjRjVkI0c1MwYlRuRFhQYkRSdWJlbGZhbGVWZGJDZ0haczQyN2RWb241WVBLdzRqVmRDajB3bnJ0WlpTR2xVTkt3SGdla05xeFV3M1prZDI2SW5nbzYtZ2NTbE5EOFZDeWttQ2pHTXRGU0NmOFhDclB1NnZwYW04UzdIWDY1Zw?oc=5",
-    "source": "Spectrum News 13",
-    "title": "SeaWorld’s Mako reopens following deadly incident at Six Flags Over Georgia - Spectrum News 13",
-    "summary": "SeaWorld’s Mako reopens following deadly incident at Six Flags Over Georgia Spectrum News 13",
-    "evidence": [
-      "matched entity: Mako",
-      "event: death (dead)",
-      "source age: 9.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "24ca7d8af5acec92197c",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 08 Aug 2024 11:42:38 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12ZWFVU0tXWk54a0dpbnZwRXJibnZLcExCcFMydUxTWkVoOXZ0eVpteFFFVl9qZWtzV2Rna01GcDRjR1Juam5YME5LemxTUHVsYTE1RW45Sm9CaE80alR3cXdlUWo4WFluYlE?oc=5",
-    "source": "www.newcomerrochester.com",
-    "title": "Richard Martin Boyce Obituary Jan 14, 2020 - www.newcomerrochester.com",
-    "summary": "Richard Martin Boyce Obituary Jan 14, 2020 www.newcomerrochester.com",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 805.3 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "659c41b301ed16ad0acc",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 19 Jul 2024 04:51:27 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IdFVfSWlsVE56Z3hUaXRWSmYydGhMV0Jaa3VUUC1sbThLMEwxUWlnMHlQX01CN19rQ1R5S0NXaGgybGY1UWNwWkwxS0h0c1phaGpZMUJhLVhuZ0t6RUtxbWE4WWVSelZjZHlV?oc=5",
-    "source": "Hall-Wynne Funeral Service & Crematory",
-    "title": "Richard Martin Sumrell Obituary Jul 31, 2014 - Hall-Wynne Funeral Service & Crematory",
-    "summary": "Richard Martin Sumrell Obituary Jul 31, 2014 Hall-Wynne Funeral Service & Crematory",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 825.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "56f429c60bfb592579cb",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 29 Jul 2025 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nTWlURkt4Z3B4VktrQTlhVnV4OGFIZ1JyZTBVc2N0d2dmTzJFUnB2RklWak84X1czT1VxYmRCV0FuMXBlV080bGZPUDhnS1RpWmI2MlpFbG8tSEdaUDdPLXJBOUVTcGdkUUxFSnkyNUg1TUZkNVE?oc=5",
-    "source": "Young Colonial Chapel Funeral Home, Inc.",
-    "title": "Richard Martin's Obituary, Visitation & Funeral Information - Young Colonial Chapel Funeral Home, Inc.",
-    "summary": "Richard Martin's Obituary, Visitation & Funeral Information Young Colonial Chapel Funeral Home, Inc.",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 450.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "d667d0055a1d34e1d66d",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 03 Jul 2025 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3lvVmVQWW56QXhfUmJtTGJTeFBOTmJVcFlidHBmQkhzbTR6SFp2dktBNHZ0QlFDYnlmRUl6MTR0enJPZmp0OW1HYTRtUEFxMFpiZHN1RlVZYUNFUjdKQmhudU5fQUQ5YnhYTmVBVG5fMmpTeG8yNUZibmNuZFBCODBFZGR6NUZxOVZ1WHVMeUxhU1RT?oc=5",
-    "source": "MassLive.com",
-    "title": "Richard Martin Obituary (2025) - Springfield, MA - MassLive.com",
-    "summary": "Richard Martin Obituary (2025) - Springfield, MA MassLive.com",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 476.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "01ff02acfe079c597039",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 26 Aug 2022 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SalJIWGpDbU5JS0lNMXZlV3I4STdJckN2cDZXZHpWeXVWOFotWXJuaTJLa2xhRVM3NjI5SUZJVnU5QXgzWGNrWXVIdmh2X0s0UDEyN21jLV9Ea19IWWN0VU1CMFV1Tnh5RlZPbA?oc=5",
-    "source": "Osheim & Schmidt Funeral Home",
-    "title": "Richard Martin Lindenmeyer Obituary Aug 26, 2022 - Osheim & Schmidt Funeral Home",
-    "summary": "Richard Martin Lindenmeyer Obituary Aug 26, 2022 Osheim & Schmidt Funeral Home",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 1518.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "321a5567673fd10b63ab",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 02 Jan 2024 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3MHBDc2lMOFgxZG1uVmVkeDZ6eW5fOHEzNTMyRFUySm4zMFFkOWNGbU9ldUFyRDJXVjBMWmd4LXBUcWk5RnY3M1ZLSElabm5ka243amVOQzlfUQ?oc=5",
-    "source": "Baue Funeral Homes",
-    "title": "Richard Martin, Sr. Obituary Jan 2, 2024 - Baue Funeral Homes",
-    "summary": "Richard Martin, Sr. Obituary Jan 2, 2024 Baue Funeral Homes",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 1024.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "51c7d3bd9b75508a5a4a",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 07 Nov 2024 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWTNQV200YVFrMGRseXpwaGs0WEVpeTI4V1hRd1pULTRnb1BZbkJ6Y2pSdVd6Uzk3TEQxcDl5dWpKZG51dUltb0VlQWZtMHI2QzNZSU1GOExoWTlUbjc2OU1zeVdOTnFOR3ZIX3B3ekZPbHNFdHk0WmZYcGxweGVfZUU3TllHQQ?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Bradenton, FL - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Bradenton, FL Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 714.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "d28aace7f9bcc42a8bf8",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 28 Jun 2025 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNXy0wWFdPLW5RUXBJcXV1UnVXdkxkdG1PMlQ4V01zWTI0Yy1lcXBNYUw1ZU13OU5oY05fSmlwQlhOd0NZbUxHbjQ1cUgwTG1SWlZIa3BBb2hOczd2SHFvUVlNYVoxWEozYUNqZUFCeVFhQUI5MFZydWVPLW16eldpdElKYzhabmg3RGc?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Falls Church, VA - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Falls Church, VA Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 481.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "e4fbb234ee7153e5411d",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 04 Dec 2018 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzUzVDZ2pOdlM2cW5fS1k4UmloVXdBamtZTWc1SUFiazhSOTYwbnZiai00LWtWbklySzV5YVo2bDNTeXpaeDJtN0ZlMzFnZE5WWWVmREVZaEx3N3BoNjJEU013bGdyTHJVUUgtMU5ERWM?oc=5",
-    "source": "Cress Funeral and Cremation Services",
-    "title": "Richard Martin Jr. Obituary Dec 4, 2018 - Cress Funeral and Cremation Services",
-    "summary": "Richard Martin Jr. Obituary Dec 4, 2018 Cress Funeral and Cremation Services",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 2879.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "28bcaa264a7b2c977f6e",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 03 Oct 2024 23:39:19 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DQ3pCdjh5MnozU3c1bTFtb3JCbUpPNGNwWEJtR3hON3doejZxdDEzb21SeC1xVGFVYlh2SWpSZEZzYnlxVGlmSkJlNkpNaGUyX2VjUDhxS25UQ0p4NHltWVpR?oc=5",
-    "source": "Dove Cremations & Funerals",
-    "title": "Richard Martin Obituary - Dove Cremations & Funerals",
-    "summary": "Richard Martin Obituary Dove Cremations & Funerals",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 748.8 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "134fde9e8262ee6b9642",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 17 Apr 2020 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aVGdFVzQ3YWNoUC0tdVV5Vk55d2dhNDBXNGxoOTNBQUhydzdSZFVNSXhraVprYTlqVHl0T1FmUnRuNU1kdHBlX2xhZzZoRzg0X3M4aDU4Uzc5RXZRMTM1WTBGZkkySzhiMTVBWFpVLUxWUXBsRW94STJB?oc=5",
-    "source": "Tharp Funeral Home & Crematory",
-    "title": "Christopher Richard Martin Obituary Apr 17, 2020 - Tharp Funeral Home & Crematory",
-    "summary": "Christopher Richard Martin Obituary Apr 17, 2020 Tharp Funeral Home & Crematory",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 2379.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "21c02b491b34ed0630b9",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 18 Jul 2019 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzd0J6QkxmYVMyTUFLdFVkcWJpX2ZjdXFVdHdaVGVLYkZmMzJKWTNOMXgzR2FEUG1wVGltaDhZM1RSU2dadVVZSmpqU0tKNDFsc1B1alJMRXpQVU1ZNmtqY3Etc2pFcVlFZ3FNSDVCS3hGc1h0VTlfaA?oc=5",
-    "source": "Harper Funeral Home",
-    "title": "Richard Martin Heronema Obituary July 18, 2019 - Harper Funeral Home",
-    "summary": "Richard Martin Heronema Obituary July 18, 2019 Harper Funeral Home",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 2653.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "3be60a2abe563ee5b60d",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 02 Mar 2021 22:29:50 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM3V1YlBENndxMktzcUwwcWJGZmc2SWw1eWRMcXhqOVNFR2ZUZ2EyV0JnOWFvYUpkYW9kYWl5ZFFWNXZrLWRtZmlTX093M3pkNUxaNTNtV3VwSjJ0Tlg2WmhFLXFPUXpzYmMxTjBsM1Zqdm9Td2R2MXp3TTduVnNacFk0dWQ?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Old Town, ME - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Old Town, ME Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 2059.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "4d72be7232940f20d284",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 09 Nov 2023 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDc5QUZacDJ3ZHp6NUJGTTdEZGwtbkdFYjBvTDFRR0hZVEtWcnZtZGZuYy1ZSHZNdjc2OHBQYUo1ei1IazRxLWhROHZELUJ4bVFlcExYSVk0ZGVMNWJpNmNrZWJLeFNBa3RyaUtSc3RoVlIzTy1YWElUZVRJNmpsNm5mVjNfWmhBZkRJ?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Staten Island, NY - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Staten Island, NY Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 1078.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "9046590929e3962bc41c",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 13 Jun 2024 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0pxd0xZamRIUHhfdGJ1MkRySG96cElPeVdiUWI4REZ3ZkFhdGRQd2JCTU5qRU5kTll1aDlPb1FZcDZ1cEpNQjNwV2FSYkVhRkxKMHZ6OUNvV0NKYk9Dd1pYOUdITGRMS0JMOHJ2bVJuLVUxNG8zVUZTQmt4YTNtWUlWRFU?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Stafford, VA - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Stafford, VA Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 861.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "3c99aaa9fce3ea944e63",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 22 Nov 2023 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjBVbm5qbkJsd1VZcV9UbjRyREExXzUxcmItX1VDZGZJdzhvVjBrQTBLTnEtY1MwV196THdsTW1NZEdLU0h5ejZ6amNOS0RaRnNkd3ozRUVPTFEtWWxwS3JRYmZZTGVHRkhMc1Q4RnhkeV9rU1Vyc0N1THltMHNlVzZFZ3FCc2g0?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Kansas City, MO - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Kansas City, MO Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 1065.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "2bb5bad41ed051b53c09",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 19 Sep 2022 19:08:25 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2s2RjhvakJNSy1YN29ERnJMOTY0MTdkLWs0d2phMzluUUp3ODRuXzRERVFYUXJxVk9EdGNqUHBnQmZsODZfM05JaHQwM044WlBra051Qm10bm45aExiUTlNME1ZaFdWYmNJV21rSlRZSGhmUUo1RW16cEFrOUhqOHJR?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - St. Paul, MN - Dignity Memorial",
-    "summary": "Richard Martin Obituary - St. Paul, MN Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 1494.0 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "83f14bd35646bf5fe068",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 15 Mar 2012 07:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TaVVHcF9RR2NXb21BVVlZMkIzcloyUzc4U3NHTTlnZGhHaEtZY0RmVkg1QzZFTnB4ZW40VFlUZ3A2TG9lN3ZYblpGUWR0SE9aSEZqZnl1Z1oyNlRmQVA4SFNuQVBWNlJDdWlycFZNQQ?oc=5",
-    "source": "Diehl-Whittaker Funeral",
-    "title": "John Richard Martin Obituary Mar 15, 2012 - Diehl-Whittaker Funeral",
-    "summary": "John Richard Martin Obituary Mar 15, 2012 Diehl-Whittaker Funeral",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 5334.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "39cf3ce20e7dcbadd55d",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 15 Dec 2015 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUNkZnMFhqVVZQQ2VTTWNGOXdQSUNGd3oxcVZLeWlIeWJJQ3FSYy1Meko0Vnh4RWVuZHBXM01tZko5akxBWWgyQ1RqNFZmY1BkZ2R6cnNwbFB2ZzZGZFZBZ2VQcXU?oc=5",
-    "source": "Fundy Funeral Home",
-    "title": "Obituary for Richard Martin Rice - Fundy Funeral Home",
-    "summary": "Obituary for Richard Martin Rice Fundy Funeral Home",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 3964.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "a6328c87ec06f0f4d6dd",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 22 Apr 2018 20:56:25 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUw1ZF9odW1uTEdyUy1WaDNTdkc1anJPeDFXcnVTUDgwODA2VF9GZ3RaejNFWkFkN1VOMHdhMkJwZnA1Qy1GeGlRa0l2bHhYNGotbno1Z0IxTFlxei1LSmlyQWFIc1o3QmUwd3l2bHRTZGlWZXZ6aWlHRk5UVTAtSFZB?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Atlanta, GA - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Atlanta, GA Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 3104.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "6ee9fa647a86465c0f63",
-    "entity_id": "scott_peters",
-    "entity": "Scott Peters",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "scott_peters",
-        "name": "Scott Peters",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Haunted",
-          "Reluctant Heroes",
-          "The Immortal Cimoli"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Haunted",
-      "Reluctant Heroes",
-      "The Immortal Cimoli"
-    ],
-    "event_type": "health",
-    "source_date": "Fri, 16 Oct 2026 17:14:25 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTGRKNXZjOGpPLXlqNW1ILU5TNnpHNk9YSld6ak5IR3lPV2tEQ0IxeGFOM2xXUTNFZmNOeXVlQWl5cVNXRnlKVW44Nl84QUVFSG1tOUtRSTJwR255bUl4WmQtYzVrSTdVaGFiQjdibkhRWVFlTklfWWduRzVlQVN0ajVjOEN2aEFvTnh6bVJXTUF0Zkd6U2ZtZm5taUZqekxnM1FwaTVPb0dMaXM2MTlRa01QTFAtckN0TmNTX2VGX2x0ZXpCamxJR0pLcWZQRzd3aTZqaTY2TmlENnRBOWtxMExyM0VTSTZNeTVCLVBERmJGNWs?oc=5",
-    "source": "Investing.com India",
-    "title": "Scott Peters makes significant trades in California State Government and Charlotte-Mecklenburg Health - Investing.com India",
-    "summary": "Scott Peters makes significant trades in California State Government and Charlotte-Mecklenburg Health Investing.com India",
-    "evidence": [
-      "matched entity: Scott Peters",
-      "event: health (health)",
-      "source age: 6.1 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "feaca02a66c80610e78d",
-    "entity_id": "steve_arnold",
-    "entity": "Steve Arnold",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "steve_arnold",
-        "name": "Steve Arnold",
-        "kind": "person",
-        "roles": [
-          "director of photography"
-        ],
-        "franchise_titles": [
-          "Highlander: The Source"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "director of photography"
-    ],
-    "franchise_titles": [
-      "Highlander: The Source"
-    ],
-    "event_type": "health",
-    "source_date": "Thu, 29 Jan 2015 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY1kwWDFGS0JOX2lEeUFBRzJud1N6LU0wQUVURHJvaWpHQ3ZNdlRidDZjNzBxZGVMbmROb0ZkVF9LNGRPRVVDX1RjNlp0NHRnX3U4R3gzZ2dweDUyUjJhSFNHd0pLVzFZMUhGME9zMDQyUFhkNmNwbkdTSUJZUHdzdVF0UkdTUG9nVjkzYUF3ekx5NUYyMXJlRkU4V3lHNUUycDZkNHlVb1VxNGw0WDI0WVg3cWk1UGdSQXZfYktqTnNkaUpkaUpkTQ?oc=5",
-    "source": "Stroud News and Journal",
-    "title": "VIDEO CHAT:Forest Green goalkeeper Steve Arnold on his comeback from injury - Stroud News and Journal",
-    "summary": "VIDEO CHAT:Forest Green goalkeeper Steve Arnold on his comeback from injury Stroud News and Journal",
-    "evidence": [
-      "matched entity: Steve Arnold",
-      "event: health (injury)",
-      "source age: 4284.5 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "5debefdf3ce4c604c7b0",
     "entity_id": "terry_nelson",
     "entity": "Terry Nelson",
@@ -51601,5 +50149,1219 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "9ccc35828c032bcb25ff",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 08 Mar 2021 08:00:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2FVZGcwMDBUMlV3ZDlwdG53X2NVMm5XQkt2QUhycUhud2dIVVpvRUdBTHJjR3IzNjJBTHR2UDRyY0I4SlFtOTk0TE5SZ3lYRDJ1TUJ1UDNrdFRSTU5LNDdjWmN5OHZIMmxIbTJMN1lwYlFjc0VWaTZRQ0stVWhMbGdwR2tpSlc4NGU2NEFvYw?oc=5",
+    "source": "Gizmodo",
+    "title": "Highlander's Endless Imagination Gives It an Enduring Legacy - Gizmodo",
+    "summary": "Highlander's Endless Imagination Gives It an Enduring Legacy Gizmodo",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 2108.2 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "47c761f64fa3ffd89ff0",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 24 Aug 2022 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YaF9yUGVVaGoyNXJrM25zTklUWjVOUzQ2aExaUW54VGFGbEZOMll6OVZaY19ZQVV4dTYxVFhQbE9wa1h3Wm5vUEY1R1VhWWc?oc=5",
+    "source": "Blu-ray.com",
+    "title": "Highlander 4K Blu-ray (UPDATED) - Blu-ray.com",
+    "summary": "Highlander 4K Blu-ray (UPDATED) Blu-ray.com",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 1574.2 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "e5a5d4b06e62e048ffcd",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 14 Dec 2026 17:10:20 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORmFSdk5UYjlha2NjQVJTMjFDTEQycGk4eTVzN21vOGpMbk9SZHo5VGY5LUtfLTF4bVZpcDg2dkRjWXpNM3JJcndTTXF6M1ZwdHBBenk2RExuUTBpUHZZWFNzTERFcVZxOXl3eFQ5WWJkNUhhcTBiOWt5ZGZ1M19XengwX3BPaEFELUE?oc=5",
+    "source": "IMDb",
+    "title": "Highlander (1992) - IMDb",
+    "summary": "Highlander (1992) IMDb",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 0.8 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "e45abfc9a4384b751bd7",
+    "entity_id": "alexandra_vandernoot",
+    "entity": "Alexandra Vandernoot",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "alexandra_vandernoot",
+        "name": "Alexandra Vandernoot",
+        "kind": "person",
+        "roles": [
+          "Tessa Noël",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: The Series"
+        ],
+        "score": 53,
+        "event_type": "award"
+      }
+    ],
+    "roles": [
+      "Tessa Noël",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: The Series"
+    ],
+    "event_type": "award",
+    "source_date": "Mon, 19 Jul 2021 08:05:05 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZMlVCVDdJbTFRSHBzOTBUNDNMZmZXSTVMQmNwbTBKeEJ0N2hPMUhxYmI5aUFBM0FCNmVYdUJpSnI5ekNyN2ZpMmtyZGtRQXVscDZDU1hfREVaMm9mdE9kTzJNYVRRZmVwdzJMc0k4c2J3WHBLMGxHX1JGSW0?oc=5",
+    "source": "TVGuide.com",
+    "title": "Alexandra Vandernoot Biography, Celebrity Facts and Awards - TVGuide.com",
+    "summary": "Alexandra Vandernoot Biography, Celebrity Facts and Awards TVGuide.com",
+    "evidence": [
+      "matched entity: Alexandra Vandernoot",
+      "event: award (award)",
+      "source age: 1975.2 days"
+    ],
+    "score": 53,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "718c1d4eef8a6f797ba6",
+    "entity_id": "alan_north",
+    "entity": "Alan North",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "alan_north",
+        "name": "Alan North",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 31 Oct 2024 20:03:08 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lTmc4cW5WQkVhejI4LU5QUkxCT0NQTmIteXFhWTRUNENpY0FJcVlnV1liYWZuWkRRcUItNDMtZnhjWDFtaVl6SlNJMTRrRFZZUXNwOXpfWQ?oc=5",
+    "source": "Zwick and Jahn Funeral Homes",
+    "title": "Timothy Alan North Obituary May 9, 2013 - Zwick and Jahn Funeral Homes",
+    "summary": "Timothy Alan North Obituary May 9, 2013 Zwick and Jahn Funeral Homes",
+    "evidence": [
+      "matched entity: Alan North",
+      "event: death (obituary)",
+      "source age: 774.7 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "cb2f9ba531e6400cf893",
+    "entity_id": "charles_wilkinson",
+    "entity": "Charles Wilkinson",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "charles_wilkinson",
+        "name": "Charles Wilkinson",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Brothers in Arms",
+          "Courage",
+          "Double Jeopardy",
+          "Obsession",
+          "Shadows"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Brothers in Arms",
+      "Courage",
+      "Double Jeopardy",
+      "Obsession",
+      "Shadows"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 28 Sep 2021 11:59:46 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2ROTGtTVWtRcFRvQjNsMGNhNnZIcTZERFo5T05yZWRITjJPSERQVnMwM3FSU2xyM3R1NTB1TGk0Q2R1N2hkYlhXNGRtRml6WnVESV9zaF9NQXlObXVGQXBmS2o2d3hHa19zVXJveDZfeW56Sy1Ca1BmLXVIMWloaDVxajJwSGlrRjJRVW50WFc?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Charles Wilkinson Obituary (1955 - 2018) - Fort Smith, AR - Times Record - Legacy | Obituary",
+    "summary": "Charles Wilkinson Obituary (1955 - 2018) - Fort Smith, AR - Times Record Legacy | Obituary",
+    "evidence": [
+      "matched entity: Charles Wilkinson",
+      "event: death (obituary)",
+      "source age: 1904.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "59c98322a62d5f7f82ed",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Mon, 14 Dec 2026 18:28:29 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWjlvclB4bnhlMTBJRHdCSzE0eGFGREI5YVZQU2tsTnRUUUFNSDNBYnh4ZEQxNnd6cjQ1cW81ang2Ni1wTE5pUG1qWXB6dDJNbkpvRkdid3Iybk15Q0t5cFkxVzBuQm84MThKV0c2WExsOW05UlpFRDhOWm5nMUh4VTlKZWd1cV85RGc?oc=5",
+    "source": "Yahoo Sports",
+    "title": "Jalyx Hunt injury: Eagles edge rusher reportedly suffers broken hand - Yahoo Sports",
+    "summary": "Jalyx Hunt injury: Eagles edge rusher reportedly suffers broken hand Yahoo Sports",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.7 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "395e6aab6e10ebbeda32",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 15 Dec 2026 01:21:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUHN2dmd6b1pMWEpxbHJVV0xvN3dibzA1S2V3T3Zab1NoR09LMEsyaHdBdjBhSnhWS2o3Smk3TFJmQWVOeWpLdWdaZUVyNDRONk4xQlpyTDlZZXhiT2JRMUJlUDJZYS1Kb1EzX25DX1U5N1oxUC1GbXBoWUt1LS1hX3BiRlBoTGliZzVJZi1Ga2ZzNklQVFZLSHdDcjV4ZEItS1NvQmdLejlXRlNORVUtRGp3WEM5QVRYUUF4ZG9OTTlXRUFqODdHZg?oc=5",
+    "source": "Blazer's Edge",
+    "title": "State Will Extend Deadline on Moda Center Financing Bill - Blazer's Edge",
+    "summary": "State Will Extend Deadline on Moda Center Financing Bill Blazer's Edge",
+    "evidence": [
+      "matched entity: Edge",
+      "event: death (dead)",
+      "source age: 0.4 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "1d85dde76ef04c159924",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Mon, 14 Dec 2026 18:28:29 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOTFHQWctV1ZQUllMS2dNMk8wRDlfSlhsa2ZId1dwTXpocm1BX0Z5U3pfbFZHLWhCM0VhVno4NWJ0NExoX2JLTnpDRERvdldkUXdUeHUyOW82N1FJaF9pd092Vl90UDA0cDBJMnpiV0J6VG1WYXNGRU8yNW1mV2k0bjdSSzl6Qjl1NDBVYmRZaGs1dG5wV3ZROHduS1JXcGV3M0dfcWhKcy1YYk5Na0d2Qk1ZeHl3WVlEUjNjNDU1VlhjSDI5UXNvR2ZpS3ZPQzZXd1drWm1B?oc=5",
+    "source": "Bleeding Green Nation",
+    "title": "Jalyx Hunt injury: Eagles edge rusher reportedly suffers broken hand - Bleeding Green Nation",
+    "summary": "Jalyx Hunt injury: Eagles edge rusher reportedly suffers broken hand Bleeding Green Nation",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.7 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "b3821627887bae6d7c80",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Mon, 14 Dec 2026 17:59:12 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQlgydlRzX2VCeHlsSVZsMnBSbmxIU191WkpjTEJtOFhYMVBRRUtIMjAwb1hvcWZfY3pyR1JYUzBXWktrQ2I3eVBGa19FN1RxcG15OV94UmZyMTZFNGpqM2dmMmFKV2swOFFxeVFYVVMyakNEYjlYX0M1NVhRYjZ1LWZjQzA2TUhoMHJCNkRiTzR2Q1VERGNaTVdDNWRkdlg3ZlhnQkIzRFc?oc=5",
+    "source": "Fox 59",
+    "title": "Keller Edge Legal Minute: How Should You Choose a Personal Injury Lawyer? - Fox 59",
+    "summary": "Keller Edge Legal Minute: How Should You Choose a Personal Injury Lawyer? Fox 59",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.8 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "ed1ba934f9c94a77e562",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Tue, 15 Dec 2026 03:14:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOb0dWZ01FLTdBZ04xUHo0cGEwbzliNXAxeXNFREpEUWVMcDRGUXZ0WXUtSHlfU1Bna2pZQ3hSSndacldUQkRPeVB5VjNqbzdPVE5HUGhfYmxyb3pxRXFwamkwSS0xa2IzajdZaHlSWDhiejJHX2lfUk10ZF9ZdkJIQ3lKT1FwS0hGR052T0lka00tclVJWFdDN3RoZFZ5Xy1DS1BWU1ZoeGxxTm1yV3BDWkdobGFmbDN0T2VFUkNqWGpCdWJVZjVQQkZpMTVKYlV6NVIzNXZTVnpKdXdyMDhlc280VnljWEtuZEZueVlWdnZwVm9ic0tPZjUwbVhISDlYNmRibnpid1ZaMGRYOUFPNGhNQTAtWFA2anJEMEhtbjdDOHE1eXFjVGVPeTBROVlHdjN1Sw?oc=5",
+    "source": "KTVB",
+    "title": "Is the BYU Cougars’ College Football Playoff Edge Actually Their Surprisingly Good Health Status? - KTVB",
+    "summary": "Is the BYU Cougars’ College Football Playoff Edge Actually Their Surprisingly Good Health Status? KTVB",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (health)",
+      "source age: 0.4 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "6b0f99a808dca1d60d6f",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 54,
+        "event_type": "interview"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "interview",
+    "source_date": "Mon, 14 Dec 2026 23:34:34 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaHFveGdoOTlIVHhIbkVob2ZIZGZ2VnVtX0ZDVjhBOFhieEllMC1MNFlWR2NickJuMHN5U1ZZdTQ4WUt3RGtYemhONmVQQjRTUUV2T2JZS3JwQk5FWWNlczhBRk95MFNaWWxYdzlCU2w0TjhFZjZQUnZYbXRpVkhKX1RPcnhLOTlISmRqY0phQkMzUnF4d0FrZWI5eUM4WjNWYm5JRUdPM085VUpFTlVGSHYxcHY4Rm9adXc?oc=5",
+    "source": "Your Sports Edge",
+    "title": "VIDEO – Landon Swann Reflects on Career Night for Wildcats - Your Sports Edge",
+    "summary": "VIDEO – Landon Swann Reflects on Career Night for Wildcats Your Sports Edge",
+    "evidence": [
+      "matched entity: Edge",
+      "event: interview (reflects on)",
+      "source age: 0.5 days"
+    ],
+    "score": 54,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "83fe2aacd649170c11a2",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Tue, 15 Dec 2026 07:44:53 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xUHowb1dQSUh4R3EyNW16dy1ydmlBWkZsc0RvWlNiNTNHT2stQVZzTUt4NkhJOTMyQW5PUVlaV3FjYk94c3RPUXhiSmx6bmhXZjlVeU91NkVEeEU3UlRnbERWYlR6NklHd0laUUwyNnNFYk8tbURKRVBDV0RkLWs?oc=5",
+    "source": "Vietnam Investment Review - VIR",
+    "title": "The Connected Edge: The Future of Healthcare - Vietnam Investment Review - VIR",
+    "summary": "The Connected Edge: The Future of Healthcare Vietnam Investment Review - VIR",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (health)",
+      "source age: 0.2 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "34278de86353a5602886",
+    "entity_id": "elizabeth_baxter",
+    "entity": "Elizabeth Baxter",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "elizabeth_baxter",
+        "name": "Elizabeth Baxter",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Bless the Child",
+          "Eye For An Eye",
+          "Legacy",
+          "Reasonable Doubt",
+          "Reunion",
+          "Saving Grace"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Bless the Child",
+      "Eye For An Eye",
+      "Legacy",
+      "Reasonable Doubt",
+      "Reunion",
+      "Saving Grace"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 08 Jul 2020 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmt3R3g0YnVpX1FxT2U4cUhJaXpIWFhKTW5NdGYyMTkxaHFESDRmV0owVkJjaGdERkMtWkFqcUhMZHExZkZKQXVtYnM1WE1LZFlPMGNBWUE2c0RSb0JNT1k1cGhlRlNwenlrTDFwNlBHd3FEb0xNM1NfMFotcWdKa1o0T0M0TEt6WnpfMVhKTQ?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Elizabeth Baxter Obituary (1929 - 2020) - Los Angeles, CA - Los Angeles Times - Legacy | Obituary",
+    "summary": "Elizabeth Baxter Obituary (1929 - 2020) - Los Angeles, CA - Los Angeles Times Legacy | Obituary",
+    "evidence": [
+      "matched entity: Elizabeth Baxter",
+      "event: death (obituary)",
+      "source age: 2351.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "ef6fd2dbe24124f85e77",
+    "entity_id": "harvey_weinstein",
+    "entity": "Harvey Weinstein",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "harvey_weinstein",
+        "name": "Harvey Weinstein",
+        "kind": "person",
+        "roles": [
+          "producer"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "producer"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "legal",
+    "source_date": "Thu, 23 Apr 2026 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTktuVEZ3YldTWjNaQjQ5c04zOEllZURGdmRzLUJmWTZHUEtWN3lMdEQ3Zi0tQ0lCdTdERkJWdlg2Ni1scjREeGtpcEJKMkpoVzN2aFVxQkM5ZFhlR2FwNUxERTFrRlpRUWlXcFlXTzc3ckUtLTh4NWJoNUdBUGUxTTc5b1ZQX1FpcEZzY25rWl83U0pNQmpDZEpNWE0yUGxBc3RQS2lMdw?oc=5",
+    "source": "Courthouse News Service",
+    "title": "Harvey Weinstein asks California appellate court to toss rape conviction - Courthouse News Service",
+    "summary": "Harvey Weinstein asks California appellate court to toss rape conviction Courthouse News Service",
+    "evidence": [
+      "matched entity: Harvey Weinstein",
+      "event: legal (court)",
+      "source age: 236.2 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "cd93024fd12c8eb1595a",
+    "entity_id": "james_bruce",
+    "entity": "James Bruce",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_bruce",
+        "name": "James Bruce",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Haunted",
+          "The Messenger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Haunted",
+      "The Messenger"
+    ],
+    "event_type": "death",
+    "source_date": "Sun, 25 Oct 2026 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YYjdDU1V0VWYtODZrNGdGb2o5UlB2THV4bm5ocVBhR3RVWGc5dXlIUXpLZm1PQXJDSURMWXZwYXF1R2xzbXhGOTh6Z3VNMnNnS2FTNFk5Ni1pUGtzczJYQ19GVmpfSUl4NC1PVEpKbWc4WW04RmE0?oc=5",
+    "source": "​​Lewiston Sun Journal​​ ​​​ ​​​",
+    "title": "Obituary: James Bruce Johnson - ​​Lewiston Sun Journal​​ ​​​ ​​​",
+    "summary": "Obituary: James Bruce Johnson ​​Lewiston Sun Journal​​ ​​​ ​​​",
+    "evidence": [
+      "matched entity: James Bruce",
+      "event: death (obituary)",
+      "source age: 51.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "d8cce1f7c678e2fd8ff9",
+    "entity_id": "james_thorpe",
+    "entity": "James Thorpe",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_thorpe",
+        "name": "James Thorpe",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Deadly Exposure",
+          "Diplomatic Immunity",
+          "Indiscretions",
+          "Money No Object",
+          "Sins of the Father",
+          "The Modern Prometheus",
+          "The Valkyrie",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Deadly Exposure",
+      "Diplomatic Immunity",
+      "Indiscretions",
+      "Money No Object",
+      "Sins of the Father",
+      "The Modern Prometheus",
+      "The Valkyrie",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 22 Jan 2020 08:00:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORUVJX242cF9WWVRnM2laNlBNLUw2eGxNRFlFRDdDbXdoMXdFTkJHRmhyNXVmYzZxMmtHeFAxcHpDU0FhTHNwUkJTdmFwNXFlaWdSSG5JdlJxWER2UDVqQkc2X2cxU24xNWx0OFo0eXhmZURhbmhma1RjVUNoWlQxNzhBZw?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "James Thorpe Obituary (2020) - Oxford, NC - Betts & Son Funeral Home, Inc. - Oxford - Legacy | Obituary",
+    "summary": "James Thorpe Obituary (2020) - Oxford, NC - Betts & Son Funeral Home, Inc. - Oxford Legacy | Obituary",
+    "evidence": [
+      "matched entity: James Thorpe",
+      "event: death (obituary)",
+      "source age: 2519.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "82b12d704a65c95d309d",
+    "entity_id": "karen_harris",
+    "entity": "Karen Harris",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "karen_harris",
+        "name": "Karen Harris",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Rite of Passage",
+          "The Cross of St. Antoine",
+          "Timeless"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Rite of Passage",
+      "The Cross of St. Antoine",
+      "Timeless"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 04 Apr 2007 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY3RYN1VWaVRpalBoQUl2R3ZadWtWS25uU184djhTeHEzejhyc05GM0d3Z1VVNVJfd0k5Ul9DakViam5MeVFzdk8ybnZXdkZkbFhLQlkzZHh4QmRiWk5OeThmbkNRSXVvZlFHTmxwaUNJVTFfU0NsUnVZMmZjUERlRXVRQVpaNTN1Q3c?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Karen Harris Obituary (2007) - Montgomery County, OH - Dayton Daily News - Legacy | Obituary",
+    "summary": "Karen Harris Obituary (2007) - Montgomery County, OH - Dayton Daily News Legacy | Obituary",
+    "evidence": [
+      "matched entity: Karen Harris",
+      "event: death (obituary)",
+      "source age: 7195.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "07f7ca5bdb239a86d710",
+    "entity_id": "peter_ellis",
+    "entity": "Peter Ellis",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "peter_ellis",
+        "name": "Peter Ellis",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Dramatic License",
+          "Manhunt",
+          "Studies in Light",
+          "The Fighter",
+          "Unholy Alliance, Part 1",
+          "Unholy Alliance, Part 2"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Dramatic License",
+      "Manhunt",
+      "Studies in Light",
+      "The Fighter",
+      "Unholy Alliance, Part 1",
+      "Unholy Alliance, Part 2"
+    ],
+    "event_type": "death",
+    "source_date": "Sat, 30 Jan 2021 08:00:00 GMT",
+    "captured": "2026-12-15T12:01:10Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlMtbW1EWFRUcHdPeUV1VE9NWUpzVm5ONjdLRGhITk1mUHJsSHdsbWtPbjBPRzdmYlpsNnlxeVZCM18yOTNLZGxPSFJ4eV81V1JvT3J6MjF4SDNxZ3ZJZTVTNEs5VWVna29FWGQyZEVNNmhHN3hFeXpiWTkwMy1aU2REdThkYzZoQ0FpN3gyTW9WeEJjdVE?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Peter Ellis Obituary (1933 - 2021) - Clifton Park, NY - Albany Times Union - Legacy | Obituary",
+    "summary": "Peter Ellis Obituary (1933 - 2021) - Clifton Park, NY - Albany Times Union Legacy | Obituary",
+    "evidence": [
+      "matched entity: Peter Ellis",
+      "event: death (obituary)",
+      "source age: 2145.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "2a05bf38d8090df63828",
+    "entity_id": "peter_mohan",
+    "entity": "Peter Mohan",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "peter_mohan",
+        "name": "Peter Mohan",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "The Revolutionary",
+          "The Zone",
+          "Under Color of Authority"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "The Revolutionary",
+      "The Zone",
+      "Under Color of Authority"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 10 Mar 2023 02:10:26 GMT",
+    "captured": "2026-12-15T12:01:10Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzN2NXVUR0xCYmlOcXJQeFNhY3U0MFp6Y2F1eDh5VE10bk9EOFVUR0d2dUN5OFpvQWJycGhXS2duY1hQUklJYXc5bnkxSVBFOHd0M1pNa2R3UVg5TThhSEJ6NGF4SDQwVnhhM3FtdkFFcHhjbmtGMG9tS1AxUFVUQ050MHNKWEpPaHc?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "PETER MOHAN Obituary (2012) - Toronto Star - Legacy | Obituary",
+    "summary": "PETER MOHAN Obituary (2012) - Toronto Star Legacy | Obituary",
+    "evidence": [
+      "matched entity: Peter Mohan",
+      "event: death (obituary)",
+      "source age: 1376.4 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "3dcf61b939f2fd28680a",
+    "entity_id": "richard_martin",
+    "entity": "Richard Martin",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "richard_martin",
+        "name": "Richard Martin",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Armageddon",
+          "Black Tower",
+          "Diplomatic Immunity",
+          "Duende",
+          "Justice",
+          "The Stone of Scone",
+          "The Valkyrie",
+          "To Be",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Armageddon",
+      "Black Tower",
+      "Diplomatic Immunity",
+      "Duende",
+      "Justice",
+      "The Stone of Scone",
+      "The Valkyrie",
+      "To Be",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 21 Jul 2026 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:10Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajVtb3ZOeTVUSGhpTGZnWFdrcVVmRFVrbnRJSVBKanZ0bDVia0t5cDhFcmpEMWhPZG5SbmpXMkZYLUNSRmJURUdxTnhVSVV6SXVwQl9oTFpZbjJrMldUcVpRNGwta2RaMmJaRGExUlR4N2dEaUVGanNRZi1jdk1qMC13?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Daniel Richard Martin Obituary (2026) - Milford, OH - John H. Evans Funeral Home - Milford - Legacy | Obituary",
+    "summary": "Daniel Richard Martin Obituary (2026) - Milford, OH - John H. Evans Funeral Home - Milford Legacy | Obituary",
+    "evidence": [
+      "matched entity: Richard Martin",
+      "event: death (obituary)",
+      "source age: 147.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "b13b0c4c7d248e5550a0",
+    "entity_id": "robin_davis",
+    "entity": "Robin Davis",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "robin_davis",
+        "name": "Robin Davis",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "For Tomorrow We Die",
+          "The Lady and the Tiger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "For Tomorrow We Die",
+      "The Lady and the Tiger"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 19 Jun 2020 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:10Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1NoMlZQRWpsaFU1Q3FtbzJfZEszcWtoRzM2SjhfU2tqMnd5SnhvZ010TkhXQkVfRnUyNHFnZDRCeVhIaG5LWnhLSW1lOHdUMGlKT0ZsT19aUERVbTRKVGZ2a1M0WGFKQ3p4aGhxWXNZQlhHYVl5SklPLU95cDRtNGRRMjRQdTFhZWc?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Robin Davis Obituary (2020) - Atlanta, GA - Atlanta Journal-Constitution - Legacy | Obituary",
+    "summary": "Robin Davis Obituary (2020) - Atlanta, GA - Atlanta Journal-Constitution Legacy | Obituary",
+    "evidence": [
+      "matched entity: Robin Davis",
+      "event: death (obituary)",
+      "source age: 2370.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "32b50ae57601ed252fc8",
+    "entity_id": "sean_connery",
+    "entity": "Sean Connery",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "sean_connery",
+        "name": "Sean Connery",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II: The Quickening"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-15T12:01:10Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVmpCbk90VnBoU0ppZlpHUDIzM1dyZDZHb2xseWNzcFBxdENCYXg1eHctaXpCX2F4QkljSzhYSTc1UkNzeXpkeWFOY2ZHMVZWT25Ccm94WEFkVFZiT0xJbG9wRmpldTYwQmswNk5NdHJPUkxXcUU2ZkdkWFpPWVZqZA?oc=5",
+    "source": "Yahoo Lifestyle Canada",
+    "title": "Michael Caine felt 'lonely' as friends like Sean Connery and Roger Moore died before him - Yahoo Lifestyle Canada",
+    "summary": "Michael Caine felt 'lonely' as friends like Sean Connery and Roger Moore died before him Yahoo Lifestyle Canada",
+    "evidence": [
+      "matched entity: Sean Connery",
+      "event: death (died)",
+      "source age: 12.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "d41787d4fe55a7d3a4f9",
+    "entity_id": "thomas_j_wright",
+    "entity": "Thomas J. Wright",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "thomas_j_wright",
+        "name": "Thomas J. Wright",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Free Fall",
+          "Mountain Men",
+          "See No Evil",
+          "The Gathering",
+          "The Road Not Taken",
+          "The Sea Witch"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Free Fall",
+      "Mountain Men",
+      "See No Evil",
+      "The Gathering",
+      "The Road Not Taken",
+      "The Sea Witch"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 14 Oct 2025 07:00:00 GMT",
+    "captured": "2026-12-15T12:01:10Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNckJSTDhRZVZSS1daMXJraWJGNzRueWZ6RE8yRU5pREZUdWxjUDN2NWMtX0kwdlEwMGh5N0JuVWMxYnhGNllNcHNESUo5Vkd1WDhrZGlJd0NmX3NPV3FxdUw2S0tvUGNMbVNhME9OTEpkZVNJQ0RzUV8xMXRMOEIyeDZB?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Thomas J. Wright Obituary (2025) - Gladwin, MI - Rivertown Funeral Chapel (Ramsay FH Group) - Kawkawlin - Legacy | Obituary",
+    "summary": "Thomas J. Wright Obituary (2025) - Gladwin, MI - Rivertown Funeral Chapel (Ramsay FH Group) - Kawkawlin Legacy | Obituary",
+    "evidence": [
+      "matched entity: Thomas J. Wright",
+      "event: death (obituary)",
+      "source age: 427.2 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

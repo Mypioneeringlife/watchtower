@@ -1,52 +1,5 @@
 [
   {
-    "id": "5debefdf3ce4c604c7b0",
-    "entity_id": "terry_nelson",
-    "entity": "Terry Nelson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "terry_nelson",
-        "name": "Terry Nelson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "The Road Not Taken"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "The Road Not Taken"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 04 Feb 2023 08:00:00 GMT",
-    "captured": "2026-10-22T19:14:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44MUZNZ3UxWHNVRnNwVlNqQVd6dDFvSUlSUVBrSW5vYjBBTmR5ampWd3BkbFp4N0RnOE1Fbk5WRHNmb1VBeU5USEt2SVJyakFWR1ZTSnpKSlExbm9GNDdtczdnSDZGZ01uck9xZ1o2X1dyTEdYbmc?oc=5",
-    "source": "Star Tribune Obituaries",
-    "title": "Terry Nelson Obituary | 2025 - 2023 - Star Tribune Obituaries",
-    "summary": "Terry Nelson Obituary | 2025 - 2023 Star Tribune Obituaries",
-    "evidence": [
-      "matched entity: Terry Nelson",
-      "event: death (obituary)",
-      "source age: 1356.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "53f43f5f4d191a4ac8dd",
     "entity_id": "highlander_franchise",
     "entity": "Highlander",
@@ -51363,5 +51316,52 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "391cd96531f33870c6d4",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Tue, 15 Dec 2026 21:20:03 GMT",
+    "captured": "2026-12-16T03:53:16Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90R3l2cGswNTRRcnNHNW0wX0RGTzJRRDZ2Z0cwN0xHT1ZNb19PTU1TX0lvdkRzcDllamFYZ3dPak9rNlBKSTBtTERnb2xaVWUxQXBuWWF1V2hlMEM4NG1DUUFCYWhJbWIzaUVDLS1Gb2VDbkd4NHJxTlBB?oc=5",
+    "source": "Collider",
+    "title": "40 Years Later, New ‘Highlander’ Release Brings a Deleted Scene to Life - Collider",
+    "summary": "40 Years Later, New ‘Highlander’ Release Brings a Deleted Scene to Life Collider",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 0.3 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

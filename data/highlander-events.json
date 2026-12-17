@@ -1,62 +1,5 @@
 [
   {
-    "id": "2c845f39b254b010b1bd",
-    "entity_id": "peter_ellis",
-    "entity": "Peter Ellis",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "peter_ellis",
-        "name": "Peter Ellis",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Dramatic License",
-          "Manhunt",
-          "Studies in Light",
-          "The Fighter",
-          "Unholy Alliance, Part 1",
-          "Unholy Alliance, Part 2"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Dramatic License",
-      "Manhunt",
-      "Studies in Light",
-      "The Fighter",
-      "Unholy Alliance, Part 1",
-      "Unholy Alliance, Part 2"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 19 Sep 2020 07:00:00 GMT",
-    "captured": "2026-10-23T19:14:24Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXRZRTZjVGRMbl93emdpeXB1RFRXa0xlZkVEQkp0VnA4dmJJb09NbmE1VzlBdUVqaUNETXNfYU1aWlp6UGtMMjBMTk1nMllIOWRsMG5lbmI5dDZ5eDZuLU9hYWI2NF9kTzhITWl6VmlDYVVMZzhDS3RFSDJFWlpNampyYnBsb1FPT004VTJyajBmLUplTUtSRllDZ0liVXMtd1dxanZEM2V1RE5MUl9EZjlQZ1o1YjQ?oc=5",
-    "source": "RNZ",
-    "title": "Death, mana and Peter Ellis: lawyer Natalie Coates - RNZ",
-    "summary": "Death, mana and Peter Ellis: lawyer Natalie Coates RNZ",
-    "evidence": [
-      "matched entity: Peter Ellis",
-      "event: death (death)",
-      "source age: 2225.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "b654fe9c7de218eb4e75",
     "entity_id": "peter_ellis",
     "entity": "Peter Ellis",
@@ -51316,5 +51259,68 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "97dfd526822f5e8c5d9d",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Wed, 16 Dec 2026 22:52:30 GMT",
+    "captured": "2026-12-17T01:33:16Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lQzMzS0tqdkhFSlhwWmFIcTRrSHNEM2doVTJLVnJsODJTNlp5eWM0aDVXX3J2cWdyeVBlNENpaVMzdTNORFJBUkFZSE01VUJuaVBweWQtX2E0RDdFemE5S1JBdUQ5S2s?oc=5",
+    "source": "IMDb",
+    "title": "‘Highlander’ Officially Returns Ahead of Henry Cavill’s Remake - IMDb",
+    "summary": "‘Highlander’ Officially Returns Ahead of Henry Cavill’s Remake IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, remake",
+      "event: highlander_production (remake)",
+      "also matched: Highlander (100)",
+      "source age: 0.1 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
   }
 ]

@@ -1,52 +1,5 @@
 [
   {
-    "id": "b8369ebaf6b33470c02e",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Fri, 25 Dec 2020 18:13:04 GMT",
-    "captured": "2026-10-25T18:25:20Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LUnFTZVFNM256cGpFOHBtUlZzUU9RcWJaMW9jY0RMS0ljOW85S05ldkVwWEoxdEt6LWZpTnZJTEhmS20wNDB3MlpOWDB0NzVJbDJfbzc5dXBSb1FneGtGTXhpRWhVU0JEMmY2U1J5bw?oc=5",
-    "source": "IMDb",
-    "title": "Highlander (1986) - IMDb",
-    "summary": "Highlander (1986) IMDb",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 2130.0 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "d28e2b9a37c772cb68dc",
     "entity_id": "highlander_franchise",
     "entity": "Highlander",
@@ -51134,5 +51087,53 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "61687d0c71ee112594ea",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Thu, 03 Dec 2026 21:36:11 GMT",
+    "captured": "2026-12-17T23:47:43Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wMjI2dmFiM3lfS0U3TkMyZGQ1b3paV2lpUUVGUWo2Wk9YZzZQVUppaXhhZDhrUnJfUWxfLVJfRmdsMF9paDJNOGh5UGV6RWpiWnM5SXk1YTF0VFRNVDZsUg?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill Transforms in Epic First Look at '80s Sci-Fi Action Reboot From Prime Video - IMDb",
+    "summary": "Henry Cavill Transforms in Epic First Look at '80s Sci-Fi Action Reboot From Prime Video IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 14.1 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

@@ -1,62 +1,5 @@
 [
   {
-    "id": "b654fe9c7de218eb4e75",
-    "entity_id": "peter_ellis",
-    "entity": "Peter Ellis",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "peter_ellis",
-        "name": "Peter Ellis",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Dramatic License",
-          "Manhunt",
-          "Studies in Light",
-          "The Fighter",
-          "Unholy Alliance, Part 1",
-          "Unholy Alliance, Part 2"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Dramatic License",
-      "Manhunt",
-      "Studies in Light",
-      "The Fighter",
-      "Unholy Alliance, Part 1",
-      "Unholy Alliance, Part 2"
-    ],
-    "event_type": "legal",
-    "source_date": "Thu, 25 Mar 2021 07:00:00 GMT",
-    "captured": "2026-10-23T19:14:24Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcUgyQ2RCLVFtaUxnUzBqcHF0QXh3MFJmRUVqX2xrYWk1VWg3dUlJQjBieDFnZWU3enpOTHNPZTVZVHcwY3U2dHl2WXppVkZlc3BPM3ZJODZHWkI5bjRDU29YT2trOGxyTFFHWFpwM1JoRkVkNktNSU1Gcmpkdzc0SHhqWFhWMTRQWklwLU90R1BjSTRueFhjOTNrN08xeUZEYVF6RDU3aFBhM2x5Tk5UME85YnRYTnBTaVE?oc=5",
-    "source": "RNZ",
-    "title": "Supreme Court considers whether to admit new evidence in Peter Ellis appeal - RNZ",
-    "summary": "Supreme Court considers whether to admit new evidence in Peter Ellis appeal RNZ",
-    "evidence": [
-      "matched entity: Peter Ellis",
-      "event: legal (court)",
-      "source age: 2038.5 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "d2133a604aeeec5dc9a4",
     "entity_id": "peter_ellis",
     "entity": "Peter Ellis",
@@ -51321,6 +51264,53 @@
     "score": 100,
     "route": "Corrupted Chronicle research",
     "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "575a318b719076fc155d",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Tue, 15 Dec 2026 21:20:03 GMT",
+    "captured": "2026-12-17T08:46:30Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM0hHd1BwMnRqSkhKTEFEMDA0N0ZRWVMwZjNwYlA0a3JWejVuLVVSUnRiajVKV215UHg3d2E0VWFlbmdJNnNPZHJvc1FMSWJuc2tRYlVlMktaaFI3WlVSSUh6c01ubzRwTk1kb3g5UzMyZllVMUswRVNZM1Q0cmFUXzJremI1cm0xRDAwQmkwVnYxX1NmUU5uQzB1bG9QMTBtSVE?oc=5",
+    "source": "Yahoo",
+    "title": "40 Years Later, New ‘Highlander’ Release Brings a Deleted Scene to Life - Yahoo",
+    "summary": "40 Years Later, New ‘Highlander’ Release Brings a Deleted Scene to Life Yahoo",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 1.5 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
     "status": "new"
   }
 ]

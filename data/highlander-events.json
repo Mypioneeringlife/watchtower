@@ -1,66 +1,5 @@
 [
   {
-    "id": "3f615a10aafac8d5d42c",
-    "entity_id": "james_thorpe",
-    "entity": "James Thorpe",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_thorpe",
-        "name": "James Thorpe",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Deadly Exposure",
-          "Diplomatic Immunity",
-          "Indiscretions",
-          "Money No Object",
-          "Sins of the Father",
-          "The Modern Prometheus",
-          "The Valkyrie",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Deadly Exposure",
-      "Diplomatic Immunity",
-      "Indiscretions",
-      "Money No Object",
-      "Sins of the Father",
-      "The Modern Prometheus",
-      "The Valkyrie",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 16 Jan 2009 08:00:00 GMT",
-    "captured": "2026-10-26T20:30:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenMteF9VMGNYV3djNHFCSVhPWkVHbGVlSlpIOW5BNXZBYUpJb0J3OUZadXFjcXczcnp5M21mbXJreFFETTZzcVBtV011bVl1SElkTC1YMXpDV3ZzU1VmZlJJZFc4QmZzVmxDbXdBNDIySVllMkFXdjdRZXlibWlqZzV3?oc=5",
-    "source": "Los Angeles Times",
-    "title": "James Thorpe dies at 93; former director of the Huntington Library put it on the map - Los Angeles Times",
-    "summary": "James Thorpe dies at 93; former director of the Huntington Library put it on the map Los Angeles Times",
-    "evidence": [
-      "matched entity: James Thorpe",
-      "event: death (dies)",
-      "source age: 6492.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "5bf918a8aee2af86a69e",
     "entity_id": "mako",
     "entity": "Mako",
@@ -51121,5 +51060,53 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "b2cd87b7de22653e37e9",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Fri, 18 Dec 2026 20:33:45 GMT",
+    "captured": "2026-12-18T23:50:37Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWV3a0l5SWdsTFc2bnpyYkNyYlJaMURYZnp4bVRwNlFIRlJnb08wbzk4cXFnZm9nbG9RVjRydU9PbjRBQXhvTlVYUkVVVlc0aUQ3MzZxcnpjYjhVZ0IwbS13LXBFQVlmNGRzS0RwOHYzSmNIRlJWTjFDYkNtYWc4OTY1emFCZ0dVaE1WQWxR?oc=5",
+    "source": "Comic Book Resources",
+    "title": "Henry Cavill's Upcoming 80s Movie Reboot Is Already Better Than Peak Game of Thrones In Every Way - Comic Book Resources",
+    "summary": "Henry Cavill's Upcoming 80s Movie Reboot Is Already Better Than Peak Game of Thrones In Every Way Comic Book Resources",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.1 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

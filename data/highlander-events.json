@@ -1,52 +1,5 @@
 [
   {
-    "id": "d28e2b9a37c772cb68dc",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Wed, 16 Apr 2025 22:15:49 GMT",
-    "captured": "2026-10-25T18:25:20Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFQjVjcGZwb2Y5NEl6ZFBKZ1VWRGxxQnRFVnI4UWtYRVgtRUV6WGdER2Zock5qalNrc1AwTEJ2TUxySl83bmVENjlhNnFSelZyTnBMeC1BOXM4cmpiMmVSSDJaVFo1RFlQejMxT1pKazJyZWc?oc=5",
-    "source": "IMDb",
-    "title": "Highlander: The Raven (1998) - IMDb",
-    "summary": "Highlander: The Raven (1998) IMDb",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 556.8 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "aa80365f4ec7d62deecd",
     "entity_id": "henry_cavill",
     "entity": "Henry Cavill",
@@ -51134,6 +51087,55 @@
     "score": 78,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "3f270b23bbd2b3d6c2f9",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-18T08:41:30Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXJGcmJnMEhMYnhwelpZYm4xN1phYlRzUExWTktGYkdFWWRTTEE0cllEVFNvR1dLOVdHSGFwM3dKd3Z4dTIteDFvZFhwLTQxUVhjajlpdEVUMW9saWdOUC1HYl9tRmJROTAzUXQwY3V1NTN4cWFMOGpUb3VubVJMSEVOaUZHTVozNTgwV3ppaHY?oc=5",
+    "source": "AOL.co.uk",
+    "title": "‘Highlander’ Reboot Will Reportedly Release in 2028 - AOL.co.uk",
+    "summary": "‘Highlander’ Reboot Will Reportedly Release in 2028 AOL.co.uk",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 11.0 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
     "status": "new"
   }
 ]

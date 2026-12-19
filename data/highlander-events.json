@@ -1,52 +1,5 @@
 [
   {
-    "id": "7beb6e166f0547305d87",
-    "entity_id": "brad_wright",
-    "entity": "Brad Wright",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "brad_wright",
-        "name": "Brad Wright",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Counterfeit, Part 1"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Counterfeit, Part 1"
-    ],
-    "event_type": "health",
-    "source_date": "Wed, 22 Jan 2020 08:00:00 GMT",
-    "captured": "2026-10-27T20:06:30Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIZXI5dF9WbzJEZkVZSFpIM3VIalRCTTNKQW5iRmwxa0VkdFZkRGRHOWdQa1d4SXhSeTdfX3E1bVJSaVlaNmJYWXZ4Vko0WW9obFBmSE9fQV9qZ1Z3RnlFNVFoNDBDN0FBVjBKZEpvMk9hZjRNdU92Z05URQ?oc=5",
-    "source": "lifehealth.com",
-    "title": "Brad Wright Named President of FPA- Mass - lifehealth.com",
-    "summary": "Brad Wright Named President of FPA- Mass lifehealth.com",
-    "evidence": [
-      "matched entity: Brad Wright",
-      "event: health (health)",
-      "source age: 2470.5 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "6310c9f89bd3c38b8a06",
     "entity_id": "brad_wright",
     "entity": "Brad Wright",
@@ -51098,5 +51051,68 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "bca16f992cd156b1ef56",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-19T23:22:27Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXFwUlJNR1paRVF4XzlZYTJMZ0hkZWw1OERTR0RGbktMc1ZEcUNONHJJZ053SjRObHZXelVBOFVwOG1rR200dGdjdW8tQWFFSzVvM2NKaTMybnRUeWh5aFE1c1pxeFJqelRTem9TUFRMSzVGWHVpMHNYdVQ0SWhjZlBlTVk5dzNJ?oc=5",
+    "source": "AOL.ca",
+    "title": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon - AOL.ca",
+    "summary": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon AOL.ca",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot, release date)",
+      "also matched: Highlander (100)",
+      "source age: 12.6 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
   }
 ]

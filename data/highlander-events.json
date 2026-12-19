@@ -1,119 +1,5 @@
 [
   {
-    "id": "cd0f57108d7c526d89f1",
-    "entity_id": "peter_ellis",
-    "entity": "Peter Ellis",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "peter_ellis",
-        "name": "Peter Ellis",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Dramatic License",
-          "Manhunt",
-          "Studies in Light",
-          "The Fighter",
-          "Unholy Alliance, Part 1",
-          "Unholy Alliance, Part 2"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Dramatic License",
-      "Manhunt",
-      "Studies in Light",
-      "The Fighter",
-      "Unholy Alliance, Part 1",
-      "Unholy Alliance, Part 2"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 23 Jun 2023 07:00:00 GMT",
-    "captured": "2026-10-26T20:30:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16REYwelhQVGU0NmdqV0ZKTmF2ZnhtZFotNUt5aDBCQ3J0NU5MRUtRZG04bEN3YzVvUDRmVDBSOXJ3OWRiNFo4MFdsaXc3REMzWDQ2eUxpVQ?oc=5",
-    "source": "Ball Funeral Home",
-    "title": "Obituary for Peter Ellis Hanley - Ball Funeral Home",
-    "summary": "Obituary for Peter Ellis Hanley Ball Funeral Home",
-    "evidence": [
-      "matched entity: Peter Ellis",
-      "event: death (obituary)",
-      "source age: 1221.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "c9d89eaeacc55f033bd8",
-    "entity_id": "peter_ellis",
-    "entity": "Peter Ellis",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "peter_ellis",
-        "name": "Peter Ellis",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Dramatic License",
-          "Manhunt",
-          "Studies in Light",
-          "The Fighter",
-          "Unholy Alliance, Part 1",
-          "Unholy Alliance, Part 2"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Dramatic License",
-      "Manhunt",
-      "Studies in Light",
-      "The Fighter",
-      "Unholy Alliance, Part 1",
-      "Unholy Alliance, Part 2"
-    ],
-    "event_type": "legal",
-    "source_date": "Sun, 30 Oct 2022 07:00:00 GMT",
-    "captured": "2026-10-26T20:30:18Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVkVYdHl3V0k1Yzg0SlNkRGxveUhWblpQb3FjT1VLeW13eC1FUlhTNGJxN0FUQzBHS0pDNGdYTm0xLTR6Qm9ycmpPM1J6bEx5enNyZlZFcTBNVUFrMURtTUZxVHFmTG05SklveGJ3YVZiV2lyQTNRMmZydGMwdFdobnVESQ?oc=5",
-    "source": "Newsroom",
-    "title": "The Peter Ellis Series: Four women arrested - Newsroom",
-    "summary": "The Peter Ellis Series: Four women arrested Newsroom",
-    "evidence": [
-      "matched entity: Peter Ellis",
-      "event: legal (arrest)",
-      "source age: 1457.6 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "ec9d4a18a0fc8760e1cf",
     "entity_id": "richard_martin",
     "entity": "Richard Martin",
@@ -51120,6 +51006,144 @@
       "source age: 3813.1 days"
     ],
     "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "0c6748e0df39396c9789",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 21 Sep 2026 07:00:00 GMT",
+    "captured": "2026-12-19T14:31:08Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YUzZVQVJWQnFIXzE3aGgtYndyVGFMalphVG94N0plaUEyQk13RjdjV2ZNTjdUZEFKUE42S0N5UnhNTEpOdWw0UV9sRFJyZURXRFpwSXBWTzhzd3dLT053WEVWYmtHVFNPSzBlckZ6NXZ6RmRmd3VPdHhKcWN2R2M?oc=5",
+    "source": "ScreenRant",
+    "title": "Highlander Confirms New December Comic Ahead Of Henry Cavill Era - ScreenRant",
+    "summary": "Highlander Confirms New December Comic Ahead Of Henry Cavill Era ScreenRant",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 89.3 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "22ed864f1ce8aac1f655",
+    "entity_id": "chad_stahelski",
+    "entity": "Chad Stahelski",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "chad_stahelski",
+        "name": "Chad Stahelski",
+        "kind": "person",
+        "roles": [
+          "reboot director"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 74,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot director"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 28 Jul 2025 09:19:40 GMT",
+    "captured": "2026-12-19T14:31:08Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBudFRsLUg0bTYzd1Z4dUpRaTlDUTFjOW9jTjVSYV9tMDRFMXpsVV8zaGtRTEpqOEp1MFFZbmNPVzRWT2VBLTRvQm9IemxEQQ?oc=5",
+    "source": "IMDb",
+    "title": "Russell Crowe Arming Up Opposite Henry Cavill In Chad Stahelski’s ‘Highlander’ At Amazon MGM Studios & UA - IMDb",
+    "summary": "Russell Crowe Arming Up Opposite Henry Cavill In Chad Stahelski’s ‘Highlander’ At Amazon MGM Studios & UA IMDb",
+    "evidence": [
+      "matched entity: Chad Stahelski",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Henry Cavill (74)",
+      "also matched: Highlander (74)",
+      "source age: 509.2 days"
+    ],
+    "score": 74,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

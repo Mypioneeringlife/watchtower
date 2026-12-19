@@ -1,146 +1,5 @@
 [
   {
-    "id": "5bf918a8aee2af86a69e",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 13 Oct 2026 07:00:00 GMT",
-    "captured": "2026-10-26T20:30:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUUZPeU5FWW83UjRBNjVWN29jcHF5WlVwRHB4QUhuUXAxaXVvUm9fdzJRekp6Q2RLelJqNDVqMlhFbjk2dGgxVGYxX2pJQ0tRclpfeDBTNWRzWFN3bDNXTHBBWmJUR1hfd24tWC1QX3owLUpJaFNTSklPektKWm5EcU9jVW02cE1PcnZTLUFFb0FRVTEwY1pyeU03SXhxcGVUMXNVSk05S3VwMXlnSE93M090VldyTTZBaDdpNzd4LTJoVUVBUGJaLWp4WjhLMXdBS2l2NmZQNzU?oc=5",
-    "source": "WKMG",
-    "title": "Mako coaster at SeaWorld Orlando back open after Six Flags rider death - WKMG",
-    "summary": "Mako coaster at SeaWorld Orlando back open after Six Flags rider death WKMG",
-    "evidence": [
-      "matched entity: Mako",
-      "event: death (death)",
-      "source age: 13.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "ef21dcb4d9b5d0e7c377",
-    "entity_id": "michael_jayston",
-    "entity": "Michael Jayston",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "michael_jayston",
-        "name": "Michael Jayston",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 05 Feb 2024 08:00:00 GMT",
-    "captured": "2026-10-26T20:30:17Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFowZWFSSXV6RmpRTmJhei1EdzA0b2VWOEtGQld6MmlmZ3hVZk5KSlFjeHJDMFN4LTJ6dnJKT1dQNUZPcEQxbG44VUxzRnpUNmE3TXlObm54N2FZeENMMFFQQmp0QnYyZFg0UkpqUGV6Vi1zdWhDakx5cVpNVEYwQWVIMjRtblUya2dTSVJtNXdrRW5CWUNUanE2VGR6VVpIRHRMbUZHNjc?oc=5",
-    "source": "East London and West Essex Guardian Series",
-    "title": "Only Fools And Horses actor Michael Jayston dies aged 88 - East London and West Essex Guardian Series",
-    "summary": "Only Fools And Horses actor Michael Jayston dies aged 88 East London and West Essex Guardian Series",
-    "evidence": [
-      "matched entity: Michael Jayston",
-      "event: death (dies)",
-      "source age: 994.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "58eedb63b94874f64bb7",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 70,
-        "event_type": "other"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "other",
-    "source_date": "Wed, 13 Jan 2021 05:43:39 GMT",
-    "captured": "2026-10-26T20:30:17Z",
-    "urgency": "low",
-    "impact": "low",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wOUJ1OWpYbThtSWF1TjNIR2hmZHdmc1F4c3VxZUpNOWdpNmRkZ0JvN1kzQzhJZUF3dzJzYXNjTGRZOGU3SEpfWGJDWEJsUk40dUxYZ0JUWk1QVlVPc1Z2eGRFNEwyNDhyZ3dNZ0ZhOA?oc=5",
-    "source": "IMDb",
-    "title": "Highlander: The Raven (1998) - IMDb",
-    "summary": "Highlander: The Raven (1998) IMDb",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "source age: 2112.6 days"
-    ],
-    "score": 70,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "cd0f57108d7c526d89f1",
     "entity_id": "peter_ellis",
     "entity": "Peter Ellis",
@@ -51108,5 +50967,161 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "2f152c6d1fa701678d7a",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 04 Mar 2026 08:00:00 GMT",
+    "captured": "2026-12-19T08:27:11Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN195UGlVYk9uZ1ZrcUdsTW9abGlIQzNJZFlvREdhWWY3eGFVZ05FRDhMT3NSTkp5YWU3WUxVWXZhb0FTcGRibkNSVjNSaVp2ejJ4eVQ2VkhUMFUzTGlYbGZXbGRjLVhpdVFuZE9XcGpGa3dlWFFGOXJhUFlKMzk4WVRJLWJycUwxd1JGdE1iRTBTS2hhSXBjTXR6Z2lVaHFwbi14bkJOR3pndGo2V1RtTW5IWjREUQ?oc=5",
+    "source": "SuperHeroHype",
+    "title": "Original Highlander Returns in Surprising Way Ahead of Henry Cavill Movie - SuperHeroHype",
+    "summary": "Original Highlander Returns in Surprising Way Ahead of Henry Cavill Movie SuperHeroHype",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 290.0 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "6938c0eccf428cdf10a7",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 03 Apr 2026 07:00:00 GMT",
+    "captured": "2026-12-19T08:27:11Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObGFGblJvZVhadFNwTVFyMV80RXQ5c0p6ZEtGSXozSjJuNzhaT2FUZjF1cl9SdlVZM051WmtmSlk2S3dhSlBXS005eG1zZXFNLVp5eU94bnRfbWxDemVLbmgtNFNfbGN0bnhRenVyZDg4NDNmRGxHT3dsV1BoaGJBWEY3QkhXbHk3d0VxYVpwS0U3MDR6eExEblJ5UmxzOFZxRnBZbmlfeDEwWlB3MDVZLUx1ZzdXWTg?oc=5",
+    "source": "Live for Films",
+    "title": "Highlander is returning to cinemas and getting a new 4K UHD Collector’s Edition - Live for Films",
+    "summary": "Highlander is returning to cinemas and getting a new 4K UHD Collector’s Edition Live for Films",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 260.1 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "4db8edf2191a601d46df",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Mon, 11 Jul 2016 07:00:00 GMT",
+    "captured": "2026-12-19T08:27:11Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZnlHQnFmUXhKOFZaeHhEWXl4czR6bFFNblVKWVJtUWlzaGFlY2hDbG0yTUdHUGtqVHpVY3EyUkFGZS12V1llcWR5S2xHUnFrS1QtdXdHWkpLamRCcnBOOFQ0d19pbFE?oc=5",
+    "source": "Empire",
+    "title": "Highlander: a history - Empire",
+    "summary": "Highlander: a history Empire",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 3813.1 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

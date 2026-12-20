@@ -1,99 +1,5 @@
 [
   {
-    "id": "fca096d079f66bba1c1c",
-    "entity_id": "brad_wright",
-    "entity": "Brad Wright",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "brad_wright",
-        "name": "Brad Wright",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Counterfeit, Part 1"
-        ],
-        "score": 52,
-        "event_type": "new_project"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Counterfeit, Part 1"
-    ],
-    "event_type": "new_project",
-    "source_date": "Tue, 19 Apr 2016 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:30Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeHFuSGpNQ3RBV0ViVzFvOFNQdTNxSFB5d0FlNGxLVUFxdXd4ZktIVWRNbHRPVjRQYUVYb19TS3hrWG1aN3poNkpONzBDRF9DVVVpVUFhZmpYX0lQMndNVFRIUVI5RTVKWmtkWmoxeWRtRHBDNGFscnFxV3JJZHdjcDBTRTRUMGRhQWJ4RU04WGZCWUJ1RXhza2NFYUlCSmFWMVhFaENCbTVROG5qZ0tweFJzRE1mTmxqbTYtR0N3?oc=5",
-    "source": "About Netflix",
-    "title": "Travelers, Starring Eric McCormack and Created and Written By Brad Wright, Coming to Netflix - About Netflix",
-    "summary": "Travelers, Starring Eric McCormack and Created and Written By Brad Wright, Coming to Netflix About Netflix",
-    "evidence": [
-      "matched entity: Brad Wright",
-      "event: new_project (starring)",
-      "source age: 3843.5 days"
-    ],
-    "score": 52,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "7b52ffe50bf0dc0c836f",
-    "entity_id": "bruce_payne",
-    "entity": "Bruce Payne",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "bruce_payne",
-        "name": "Bruce Payne",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 27 Mar 2005 08:00:00 GMT",
-    "captured": "2026-10-27T20:06:30Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41WTJDVUNuYzVnVWt1OENfMUc2U2QzdHFWTEozTnN1NWJQaF8yUlVjZHpfV2c2YkFBaHU0TnVEREdUWm1OYWJDTlVpUjZLT3Q2WTM2MUE0NnM2ZERKS3I1WHRyLXNvQnc5MUtMc2NqeFZ4Q3BKV1RCY1p3?oc=5",
-    "source": "Bliley's Funeral Homes",
-    "title": "Obituary information for Charles Bruce Payne, Sr. - Bliley's Funeral Homes",
-    "summary": "Obituary information for Charles Bruce Payne, Sr. Bliley's Funeral Homes",
-    "evidence": [
-      "matched entity: Bruce Payne",
-      "event: death (obituary)",
-      "source age: 7884.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "1f62d8e3145c241b9fff",
     "entity_id": "damon_dash",
     "entity": "Damon Dash",
@@ -51126,6 +51032,151 @@
       "event: highlander_production (reboot, release date)",
       "also matched: Highlander (100)",
       "source age: 13.0 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "21264ba55beaf16ff3f5",
+    "entity_id": "adrian_paul",
+    "entity": "Adrian Paul",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "adrian_paul",
+        "name": "Adrian Paul",
+        "kind": "person",
+        "roles": [
+          "Duncan MacLeod",
+          "actor",
+          "cast member",
+          "director",
+          "producer"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame",
+          "Highlander: The Series",
+          "Highlander: The Source",
+          "Homeland",
+          "Methuselah's Gift",
+          "Revelation 6:8",
+          "The Modern Prometheus"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "Duncan MacLeod",
+      "actor",
+      "cast member",
+      "director",
+      "producer"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame",
+      "Highlander: The Series",
+      "Highlander: The Source",
+      "Homeland",
+      "Methuselah's Gift",
+      "Revelation 6:8",
+      "The Modern Prometheus"
+    ],
+    "event_type": "other",
+    "source_date": "Thu, 21 Feb 2019 08:00:00 GMT",
+    "captured": "2026-12-20T18:45:08Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWGNMMHZKaUpVM04zbk5iLXRiUkpfRlh1V3dqRmVWSE4yYTZqdFhvS1VOSzJIUkpKUEo3TUhzOXcxdFRhMWg2OEZRMnpjazhUR2tTWTdtQW9wZWJlN0Y5NUc2VG9mYkpiaXhJaUwyWXpBQjVPeDRFN0M2VGpDMkxqM2E3SDc5Zm9uY2JYQUlXc2dMT1p4Q2M2Z2w5SHNHZGUwVndRNw?oc=5",
+    "source": "Regina Leader-Post",
+    "title": "Highlander actor Adrian Paul coming to Sask Expo Regina - Regina Leader-Post",
+    "summary": "Highlander actor Adrian Paul coming to Sask Expo Regina Regina Leader-Post",
+    "evidence": [
+      "matched entity: Adrian Paul",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 2859.4 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "2aa2601ce67457602064",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 20:18:18 GMT",
+    "captured": "2026-12-20T18:45:08Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdFBwRDdUMFRuVldHTFNQa2dkamJscUZzczM2bjFKclBneXphV2dYTWZ4WmhuUVRPcG8wdk9TUGFMTEt3WTR6TzFHQ1dGTHc1cWpZYm1LN3lJak1tem9LVUItYmRPeW55bkZoQm45SGVTZm9NN0tsQ3d6ZFZFQnV0cXhFMUhQVV90Tzh4QzZCeWdHeXc0a3VkTGhRMm5ia3ZUbFBJLXR6cnF2ei1oWEcydllJdTAwQW9YN0tjdndBR0NzVHY0Nm9aTFZKeEpUcnRlSEZqU3F6OUQwbzct?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "title": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon - NewsBreak: Local News & Alerts",
+    "summary": "Henry Cavill’s Highlander Reboot Release Date Window Gets Confirmation From Amazon NewsBreak: Local News & Alerts",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot, release date)",
+      "also matched: Highlander (100)",
+      "source age: 12.9 days"
     ],
     "score": 100,
     "route": "Corrupted Chronicle research",

@@ -3373,6 +3373,46 @@
       "enabled": true
     },
     {
+      "id": "philip_linzey",
+      "name": "Philip Linzey",
+      "kind": "person",
+      "priority": 60,
+      "poll_tier": "extended",
+      "aliases": [
+        "Philip Linzey"
+      ],
+      "search_queries": [
+        "\"Philip Linzey\""
+      ],
+      "include_any": [
+        "Highlander",
+        "director of photography"
+      ],
+      "exclude_any": [],
+      "roles": [
+        "director of photography"
+      ],
+      "franchise_titles": [
+        "Bless the Child",
+        "Epitaph for Tommy",
+        "Eye For An Eye",
+        "Revenge of the Sword",
+        "Run For Your Life",
+        "Studies in Light",
+        "The Fighter",
+        "The Return of Amanda",
+        "The Watchers",
+        "The Zone",
+        "Turnabout",
+        "Under Color of Authority",
+        "Unholy Alliance, Part 1",
+        "Unholy Alliance, Part 2"
+      ],
+      "wikidata_url": "https://www.wikidata.org/entity/Q62096910",
+      "discovered_by": "Wikidata entity API roster expansion",
+      "enabled": true
+    },
+    {
       "id": "q2915358",
       "name": "Q2915358",
       "kind": "person",

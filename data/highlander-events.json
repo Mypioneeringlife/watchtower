@@ -1,66 +1,5 @@
 [
   {
-    "id": "d3fa0dc1898a47ee2afa",
-    "entity_id": "james_thorpe",
-    "entity": "James Thorpe",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_thorpe",
-        "name": "James Thorpe",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Deadly Exposure",
-          "Diplomatic Immunity",
-          "Indiscretions",
-          "Money No Object",
-          "Sins of the Father",
-          "The Modern Prometheus",
-          "The Valkyrie",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Deadly Exposure",
-      "Diplomatic Immunity",
-      "Indiscretions",
-      "Money No Object",
-      "Sins of the Father",
-      "The Modern Prometheus",
-      "The Valkyrie",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 20 Nov 2021 00:51:05 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWNUSWJrdlBwR3pqdl9tRmZnYnlObkxfcHQwZ2FzcDgtUkNSNXFCNktTR25JVGRHQ2tNUW5sNWRKVWhUSHlmY3I0cVo1M3lnTjRtc3F4S0UxSFdPeHN2S3A4QWNOS1pkY0NNSzhUaDNoQUY3V3pRNzFzcFBEUzRYT0dXVEM0UmdUUWc?oc=5",
-    "source": "MLive.com",
-    "title": "James Thorpe Obituary (2010) - Flint, MI - Flint Journal - MLive.com",
-    "summary": "James Thorpe Obituary (2010) - Flint, MI - Flint Journal MLive.com",
-    "evidence": [
-      "matched entity: James Thorpe",
-      "event: death (obituary)",
-      "source age: 1802.8 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "2586a60b7017ded9b6da",
     "entity_id": "james_thorpe",
     "entity": "James Thorpe",
@@ -51287,6 +51226,68 @@
       "source age: 5157.5 days"
     ],
     "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "5dd5f3211729cd252bfd",
+    "entity_id": "christopher_lambert",
+    "entity": "Christopher Lambert",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "christopher_lambert",
+        "name": "Christopher Lambert",
+        "kind": "person",
+        "roles": [
+          "Connor MacLeod",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II",
+          "Highlander II: The Quickening",
+          "Highlander III",
+          "Highlander III: The Sorcerer",
+          "Highlander: Endgame"
+        ],
+        "score": 80,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "Connor MacLeod",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II",
+      "Highlander II: The Quickening",
+      "Highlander III",
+      "Highlander III: The Sorcerer",
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Mon, 10 Aug 2026 07:00:00 GMT",
+    "captured": "2026-12-20T23:47:25Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUkpVdkdjbldjWW9RYjhtSi1YeHY0VWdkM09IckM1TnY3WUotUUp6S1pWZ0FHT1dxZGQxOW9YSExLMVFQYkxYNXBHS3p2TUtjaDItelozQU1YWHcxaUpRSjNwbGxFZ01XY0d0eWxqVkFmZEVNdEs1VGdhenJ5TzhxOGZvQnhCMGNYOWpmRXg4WjdRUHFUdTlvcW1CX1JMeGhlSGdLQXZRLVJTYUt5YnlhYUNCVEJRWlNGVFA1NWQ1al8zNDhuTEVJ?oc=5",
+    "source": "Entrevue.fr",
+    "title": "Christophe Lambert collapses during convention in the US and ends up in hospital - Entrevue.fr",
+    "summary": "Christophe Lambert collapses during convention in the US and ends up in hospital Entrevue.fr",
+    "evidence": [
+      "matched entity: Christopher Lambert",
+      "context: convention",
+      "event: health (hospital)",
+      "source age: 132.7 days"
+    ],
+    "score": 80,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

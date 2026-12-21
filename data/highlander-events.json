@@ -1,117 +1,5 @@
 [
   {
-    "id": "2586a60b7017ded9b6da",
-    "entity_id": "james_thorpe",
-    "entity": "James Thorpe",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "james_thorpe",
-        "name": "James Thorpe",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Deadly Exposure",
-          "Diplomatic Immunity",
-          "Indiscretions",
-          "Money No Object",
-          "Sins of the Father",
-          "The Modern Prometheus",
-          "The Valkyrie",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Deadly Exposure",
-      "Diplomatic Immunity",
-      "Indiscretions",
-      "Money No Object",
-      "Sins of the Father",
-      "The Modern Prometheus",
-      "The Valkyrie",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 29 Jun 2024 05:23:24 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OOFRHeFgtVEFwRFZ5TU5sTy01b3g5Rkp0VU5pNkduV3lzdHpfM0JVRXBNeGszRDdyR0JIV0JmQUZNN2VlQ0FueEVqUkM3dmR2MThSMWhRSkRCNjlVOEE?oc=5",
-    "source": "The Morning Call",
-    "title": "James Thorpe Obituary - PA - The Morning Call",
-    "summary": "James Thorpe Obituary - PA The Morning Call",
-    "evidence": [
-      "matched entity: James Thorpe",
-      "event: death (obituary)",
-      "source age: 850.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "4a468d03e9642d18cbef",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "legal",
-    "source_date": "Tue, 27 Jan 2026 08:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1JJcHBzLU5YeHQzTTF3WHkwY21XNjhMWi1wS3hQMW12VGZIVGtid3picGJ2WlhMcGR4dlN4ZW40d2VFR2VfOWQ0UTlwWjFvMnc5dnM4Nkxqb3JKY1J4Z1h4dFBUU1dJXzhJdjRBaVEtYzNvLWJMaWVHdnhxQUpkWnh3SQ?oc=5",
-    "source": "Wingham Free Press",
-    "title": "Karen HARRIS Was Arrested - Wingham Free Press",
-    "summary": "Karen HARRIS Was Arrested Wingham Free Press",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: legal (arrest)",
-      "source age: 273.5 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "8b5485a2a0bf314cc6b5",
     "entity_id": "karen_harris",
     "entity": "Karen Harris",
@@ -51291,5 +51179,115 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "e080ac540fbbb34c9e76",
+    "entity_id": "christopher_lambert",
+    "entity": "Christopher Lambert",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "christopher_lambert",
+        "name": "Christopher Lambert",
+        "kind": "person",
+        "roles": [
+          "Connor MacLeod",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II",
+          "Highlander II: The Quickening",
+          "Highlander III",
+          "Highlander III: The Sorcerer",
+          "Highlander: Endgame"
+        ],
+        "score": 100,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "Connor MacLeod",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II",
+      "Highlander II: The Quickening",
+      "Highlander III",
+      "Highlander III: The Sorcerer",
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Mon, 10 Aug 2026 07:00:00 GMT",
+    "captured": "2026-12-21T22:11:41Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TVUF4YmNLR25TOHFYUDU4bm11R0Y3d3J4WWRBbHRyQ0RYemRJcnBtbXdIWjhwWVlPSldSVkNtX19GYkNCX0ZRekRxeS0tM2ZiUmt1YlBBZlMwRm01dnhKS1BLcm40bWRi?oc=5",
+    "source": "Ecostylia",
+    "title": "At Pittsburgh’s Steel City Con, Highlander star Christopher Lambert collapses and is taken to the hospital - Ecostylia",
+    "summary": "At Pittsburgh’s Steel City Con, Highlander star Christopher Lambert collapses and is taken to the hospital Ecostylia",
+    "evidence": [
+      "matched entity: Christopher Lambert",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "event: health (hospital)",
+      "source age: 133.6 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "ca97f6a168bec8316378",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 80,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "death",
+    "source_date": "Mon, 21 Dec 2026 17:12:23 GMT",
+    "captured": "2026-12-21T22:11:41Z",
+    "urgency": "normal",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjNzaHEzMWdpTnRsN0ZCQ1hodlhwcVpmb2tORVZHaUdndjljNm9rQ1lhZFVFbVk3RG9KX0VkWUdjMzhpZDlLQkJoTTZOeDlGU2daeHhHYXRwWGt3d2hOdG1WUWZBSENmYy1JREp4bmszaDJ1WUxHTGJRRnBzSDcyVUlNX01BZkJMWFQyUDZzMA?oc=5",
+    "source": "Polygon.com",
+    "title": "Henry Cavill Has a True Rival in Who’s the Nerdiest Superman - Polygon.com",
+    "summary": "Henry Cavill Has a True Rival in Who’s the Nerdiest Superman Polygon.com",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: death (dies)",
+      "source age: 0.2 days"
+    ],
+    "score": 80,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
   }
 ]

@@ -1,107 +1,5 @@
 [
   {
-    "id": "8b5485a2a0bf314cc6b5",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 08 Oct 2023 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUpFQzZZamFVOGoyRTFXMWVHVHp4MnVBd1FVLTlDVjdoNml4cUJmT3hGenVTZFhjRDF1cEJVN1dZU2ZOX0lPVjNhMUtlZi1sWFBPbFc5YTZYbEE2bklLZFZsdzFKcDhRWm1wOWRpa3lOM3NtVmhhcC1qVU1ycmJIUVNaTTZBbXl6SEphZVBQVE0?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Karen Harris Obituary (2023) - Clinton Township, MI - The Macomb Daily - Legacy | Obituary",
-    "summary": "Karen Harris Obituary (2023) - Clinton Township, MI - The Macomb Daily Legacy | Obituary",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: death (obituary)",
-      "source age: 1115.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "7940065797c8a95a038b",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 17 May 2014 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXA4Z19wSmZzYmZnS2ZUZlhZcDBhODhtT05uYnB1Qks1eHBkY1F1aVZQRThEbk5SNDRtRGNuU3ROemYyemJqcUVXWGp4WGhuNGdVSHozVW9jNVRpbUFmTnpQRGtHX2xGWlRyVkhUMXloZkI0VkxEdzFETkxtWlNHdjUwSDJFOGF0WVJr?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "KAREN HARRIS Obituary (2014) - Scarborough, ON - Toronto Star - Legacy | Obituary",
-    "summary": "KAREN HARRIS Obituary (2014) - Scarborough, ON - Toronto Star Legacy | Obituary",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: death (obituary)",
-      "source age: 4546.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "4e6c75ff53037467c4ed",
     "entity_id": "lisa_howard",
     "entity": "Lisa Howard",
@@ -51288,6 +51186,116 @@
     "score": 80,
     "route": "Corrupted Chronicle research",
     "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "d847184acce4f1364c17",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 74,
+        "event_type": "other"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "other",
+    "source_date": "Thu, 12 Nov 2026 23:08:52 GMT",
+    "captured": "2026-12-22T20:52:28Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vQVR3S1ZRX3oxZi12bUFkNGh1dzBnS2NGWnNDNm1tNVdBWWlhNGJMcVRuSFYxdmgxUWFwUDZ5SC14UkNGTnZkY2ZSTlRESkQxaFE?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill Confirms Highlander Role, Says Sword Training 'Is About to Begin in Earnest' - IMDb",
+    "summary": "Henry Cavill Confirms Highlander Role, Says Sword Training 'Is About to Begin in Earnest' IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander",
+      "also matched: Highlander (70)",
+      "source age: 39.9 days"
+    ],
+    "score": 74,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "593ce4677312074b8d6b",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 86,
+        "event_type": "interview"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "interview",
+    "source_date": "Mon, 21 Dec 2026 14:15:47 GMT",
+    "captured": "2026-12-22T20:52:30Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MMm9faTl3SU15cHdUSmo1N05yN2Z1WS1FUzJWRUM0Z0FyYUFFQTlINXFiY1VXZzVZNE9mQnRYZG5uZ3l5SXpTNWNEeS04ekdMbktBRVE5VlZPNElSclpTOGZmWkRpMUpJRHNLN0FpMEZXUQ?oc=5",
+    "source": "IMDb",
+    "title": "Highlander: The Search for Vengeance - Yoshiaki Kawajiri Interview (2008) - IMDb",
+    "summary": "Highlander: The Search for Vengeance - Yoshiaki Kawajiri Interview (2008) IMDb",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "event: interview (interview)",
+      "source age: 1.3 days"
+    ],
+    "score": 86,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
     "status": "new"
   }
 ]

@@ -1,52 +1,5 @@
 [
   {
-    "id": "4e6c75ff53037467c4ed",
-    "entity_id": "lisa_howard",
-    "entity": "Lisa Howard",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "lisa_howard",
-        "name": "Lisa Howard",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Series"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: The Series"
-    ],
-    "event_type": "interview",
-    "source_date": "Mon, 10 Aug 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1VvQUhVVTJfUDVJb3U2S2NmQTFoMEg2RFVWeW40WEs5M180Q2Nsb3k2aUJfZ0pvLXhwMEJHbnoxejUwODRJM1VTb2pYbzFKYXZHMnVmRHo3c1JGaWk0WWxFNDF5N2h1RGZYWWR0cmoyckwtYWdPb3h4Yko5d3Y2cEhOYkFMamlja3pRN3RiSkI2aUlPWE1tV3hpd1FqUkt0bnBnakpvS2JoYXlVa211LW1VUElYMkZaalZ3YVUwOC1RSU5kandaYVc4VXM?oc=5",
-    "source": "Always Time For Theatre",
-    "title": "Interview: Lisa Howard Talks Park Bench Theatre, Every Time a Bell Rings & Life in Lockdown - Always Time For Theatre",
-    "summary": "Interview: Lisa Howard Talks Park Bench Theatre, Every Time a Bell Rings & Life in Lockdown Always Time For Theatre",
-    "evidence": [
-      "matched entity: Lisa Howard",
-      "event: interview (interview)",
-      "source age: 2269.5 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "742b15504c1cbd538592",
     "entity_id": "lisa_howard",
     "entity": "Lisa Howard",
@@ -51294,6 +51247,54 @@
       "source age: 1.3 days"
     ],
     "score": 86,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "f0cb5bfc33dd20d12cda",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Mon, 07 Dec 2026 18:00:08 GMT",
+    "captured": "2026-12-23T09:00:19Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qeTRrdVRYaVNJTm9fRHBSYWhhOVJTX0w5VmNiM2lUZnlaYzhINVlSM3ZoVlpYU3VaaERNOFg2ellGbkJEbHpQSmNqVHZXZw?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill Is Back in Action in Trailer for Amazon's Long-Awaited Remake of '80s Sci-Fi Series - IMDb",
+    "summary": "Henry Cavill Is Back in Action in Trailer for Amazon's Long-Awaited Remake of '80s Sci-Fi Series IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: remake",
+      "event: highlander_production (remake)",
+      "source age: 15.6 days"
+    ],
+    "score": 78,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"

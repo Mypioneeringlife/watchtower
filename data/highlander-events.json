@@ -1,52 +1,5 @@
 [
   {
-    "id": "742b15504c1cbd538592",
-    "entity_id": "lisa_howard",
-    "entity": "Lisa Howard",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "lisa_howard",
-        "name": "Lisa Howard",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Series"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: The Series"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 08 Jan 2022 00:03:27 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmJMOVZ4ZnpQMHI5Mkx5WnIxS0FkaVNXLXQ4UVpQZUdiMGFsTTYxQ2xnNjA3SDVWY3BKVTE3WUxEcTRSMFJWTUp1NG9qS2NRdHZ0OVBzcUFXN2tOSldRYjZJekEtZk9vb1lFUE5jTl9IS2p2dHZtdzM4WnZTRVA5UWpMVmJydFMydGFPeUI3RkV1V0ttNjVF?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Lisa Howard Obituary (2022) - Gaithersburg, Md, MD - The Frederick News-Post - Legacy | Obituary",
-    "summary": "Lisa Howard Obituary (2022) - Gaithersburg, Md, MD - The Frederick News-Post Legacy | Obituary",
-    "evidence": [
-      "matched entity: Lisa Howard",
-      "event: death (obituary)",
-      "source age: 1753.8 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "848d8fe904a07892162a",
     "entity_id": "lisa_howard",
     "entity": "Lisa Howard",
@@ -51295,6 +51248,54 @@
       "source age: 15.6 days"
     ],
     "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "863572e4951e3e227f05",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 74,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Wed, 23 Dec 2026 13:50:15 GMT",
+    "captured": "2026-12-23T20:07:35Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zSEtUVHlqejJiMjhzd3JNeDZzZjNTT2ZRSnA4NDFTN3N0MndqaDNCRnJObldfeHlKYS1GM09jVW9iSFRiVDJ1Wkd6ZzJ0eHg0cXZLc2sxNHNfV1pMdUV6WVRPTDByTk4tZXVXbXBZMDNJbktlZy1OZ1pjVXIyQQ?oc=5",
+    "source": "IMDb",
+    "title": "Forever Immortal: 30 Years of 'Highlander' - IMDb",
+    "summary": "Forever Immortal: 30 Years of 'Highlander' IMDb",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "context: Immortal",
+      "source age: 0.3 days"
+    ],
+    "score": 74,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"

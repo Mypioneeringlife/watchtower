@@ -1,604 +1,5 @@
 [
   {
-    "id": "848d8fe904a07892162a",
-    "entity_id": "lisa_howard",
-    "entity": "Lisa Howard",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "lisa_howard",
-        "name": "Lisa Howard",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Series"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: The Series"
-    ],
-    "event_type": "interview",
-    "source_date": "Tue, 07 Apr 2015 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmpvbEpKcFBHakJ3T0xtNHFwRnJBVnp3LWxzQXZNeUVtWjU3MXk1azlLR0lIaTBRTWxVNGlHTnNOWS1KTHZwdmtFcmFnOXdISzNlVC1iYkdzNlpMVW00R1BmclBaZVRwSkl3dElndnFsOUJUTmtaR2ptRWJsVmFDNTVxVUMzV3BtRWlBVTR2UjluQQ?oc=5",
-    "source": "Daily Actor",
-    "title": "Interview: Lisa Howard Talks Broadway’s ‘It Shoulda Been You’, Survival Jobs and More! - Daily Actor",
-    "summary": "Interview: Lisa Howard Talks Broadway’s ‘It Shoulda Been You’, Survival Jobs and More! Daily Actor",
-    "evidence": [
-      "matched entity: Lisa Howard",
-      "event: interview (interview)",
-      "source age: 4221.5 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "13aafce5087f0326cca8",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 13 Oct 2026 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ3hWU2Y5eWkxOFNXOGFaLWZiWTR4LWFoc2FEU29mMUpOT2Z2RGx2QUpZUDd3em96aXpMWXd1a184QWRQZ2VSTXhZUEdDeVI5QmctUzF3N2RzMnd2OHU4dTVhN1hNZXF1a0dsREU2RjdtX0ZZMUhaa0ZtMlpsTTFPNDlVVDk0MC1EUzZvVTBxbGlMcjdhbUVBQm1oRURvX1FCbG40WWU4UGJpTjJiMHh6Vm9ySThpTzlraEpFT2NqZUNyNDFIdkE?oc=5",
-    "source": "Spectrum News NY1",
-    "title": "SeaWorld’s Mako reopens following deadly incident at Six Flags Over Georgia - Spectrum News NY1",
-    "summary": "SeaWorld’s Mako reopens following deadly incident at Six Flags Over Georgia Spectrum News NY1",
-    "evidence": [
-      "matched entity: Mako",
-      "event: death (dead)",
-      "source age: 14.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "9503b867b5ef04f0eefc",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 11 Sep 2026 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTWExoZnZkemFzNXU5N0dkVkZkWTBweDN0Z3pVelZWa1c4ajJhVjZlT0ZadVVoRTNnN0dWR2lyMkg0aFNXMnVyUFhUazJYdVA0QmhFUUZ1LU9kazVjZkRub1o0N3lsWDZCMGVTNl93?oc=5",
-    "source": "Ponte Vedra Valley Funeral Home",
-    "title": "Obituary For Jacqueline Doris Mako - Ponte Vedra Valley Funeral Home",
-    "summary": "Obituary For Jacqueline Doris Mako Ponte Vedra Valley Funeral Home",
-    "evidence": [
-      "matched entity: Mako",
-      "event: death (obituary)",
-      "source age: 46.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "aebe2c8bd46911ebd69f",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      },
-      {
-        "id": "michael_ironside",
-        "name": "Michael Ironside",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 14 Feb 2023 16:31:34 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aeFUtUE5Rb2lyVkY5aElWaTBNVlZHcC1zU19CQkstdUpsZ2pZQjNVNDZDbGlNZF9WRm9HRUpiMVpvdzNFNklCTnRqZmEtdw?oc=5",
-    "source": "IMDb",
-    "title": "Dead Ringers Drove A Wedge Between David Cronenberg And Michael Ironside - IMDb",
-    "summary": "Dead Ringers Drove A Wedge Between David Cronenberg And Michael Ironside IMDb",
-    "evidence": [
-      "matched entity: Edge",
-      "event: death (dead)",
-      "also matched: Michael Ironside (72)",
-      "source age: 1351.1 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "e7e7e24c29646900fd15",
-    "entity_id": "michael_kamen",
-    "entity": "Michael Kamen",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "michael_kamen",
-        "name": "Michael Kamen",
-        "kind": "person",
-        "roles": [
-          "composer"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 76,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "composer"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 06 May 2015 14:59:31 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pZkkwZmZYSXZUWHJlY3N4NzVrclhhMDRSQlFITG5IeGpxaWtGOU1zaHk4X2RuUUdNVnhGNVY2UFc2akpvaGNTM0R5U2hpVXgyVV9XdFV6c1F0UEJW?oc=5",
-    "source": "MI6-HQ.com",
-    "title": "`Licence To Kill` composer Michael Kamen dies of a heart attack aged 55, after suffering from multiple sclerosis - MI6-HQ.com",
-    "summary": "`Licence To Kill` composer Michael Kamen dies of a heart attack aged 55, after suffering from multiple sclerosis MI6-HQ.com",
-    "evidence": [
-      "matched entity: Michael Kamen",
-      "context: composer",
-      "event: death (dies)",
-      "source age: 4192.2 days"
-    ],
-    "score": 76,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "ee6cfaa6d9c489bb6015",
-    "entity_id": "paul_johansson",
-    "entity": "Paul Johansson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "paul_johansson",
-        "name": "Paul Johansson",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Raven"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: The Raven"
-    ],
-    "event_type": "interview",
-    "source_date": "Fri, 15 Feb 2019 17:09:40 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYklxOEhYb1ZYd3lpLWVVTElMTll4MjFQZUxzY2hxNDAyeG1wdG1CTDNQOXE0YUlTM3Fxd1Vzb3RyMUN5eXpqZm01SHZIVWpDTVNwMVpUZGJZc213QU51b05UODhqZXZzMThFNWpQZExfeXBZOUxjaDZiNHNQckplTGxJbERpZ2hvcjN0RUdLVWo1TTNmelE?oc=5",
-    "source": "Hallmark Channel",
-    "title": "Paul Johansson Interview - Home & Family - Hallmark Channel",
-    "summary": "Paul Johansson Interview - Home & Family Hallmark Channel",
-    "evidence": [
-      "matched entity: Paul Johansson",
-      "event: interview (interview)",
-      "source age: 2811.1 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "8237e99b28721fdd406f",
-    "entity_id": "peter_ellis",
-    "entity": "Peter Ellis",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "peter_ellis",
-        "name": "Peter Ellis",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Dramatic License",
-          "Manhunt",
-          "Studies in Light",
-          "The Fighter",
-          "Unholy Alliance, Part 1",
-          "Unholy Alliance, Part 2"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Dramatic License",
-      "Manhunt",
-      "Studies in Light",
-      "The Fighter",
-      "Unholy Alliance, Part 1",
-      "Unholy Alliance, Part 2"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 22 Jul 2026 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDNidEpyRVNVZDJQOUxJckxpc2ZMbHpRcDBhTFBiVXB2VGV2eFRmS3g0dWl3WmgzN3JOc3ZCR3hxRVcxbEJOX3Bnbmw3UU9rQzhuU0wxZ0VPbDNOMThKVEMzWXJ1b2JMbXNoWDJTbWVOTEw5a082TE9mQjczVkhoX0M5anBpZw?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Peter Ellis Obituary (1954 - 2026) - Waterbury, CT - WFSB - Legacy | Obituary",
-    "summary": "Peter Ellis Obituary (1954 - 2026) - Waterbury, CT - WFSB Legacy | Obituary",
-    "evidence": [
-      "matched entity: Peter Ellis",
-      "event: death (obituary)",
-      "source age: 97.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "5f4373507e3ee2368229",
-    "entity_id": "raoul_trujillo",
-    "entity": "Raoul Trujillo",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "raoul_trujillo",
-        "name": "Raoul Trujillo",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 52,
-        "event_type": "new_project"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "new_project",
-    "source_date": "Fri, 20 Oct 2017 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd041bGg5Z2tjeDlhdHp2ZHQ5VElBa1lxVkp6bWVVSm5GT1RRVUczXzJRUl9SUWxhRVZRSUR0d1ZQQ0M3aFBGVWJtZTY3NjZ1T1hSdnhqbTJhTHJwdmVxZm5fOUtmRlJzekNMNF9wV1RsbjhraG9PSEFiUGdCY0gtNHFMNTVVZUhiYUM2cTJJdVkyQQ?oc=5",
-    "source": "TV Series Finale",
-    "title": "Sons of Anarchy: Raoul Trujillo Cast in FX’s Mayans MC Pilot - TV Series Finale",
-    "summary": "Sons of Anarchy: Raoul Trujillo Cast in FX’s Mayans MC Pilot TV Series Finale",
-    "evidence": [
-      "matched entity: Raoul Trujillo",
-      "event: new_project (cast in)",
-      "source age: 3294.5 days"
-    ],
-    "score": 52,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "afda2f97be05ff67348f",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUVJKNElBVy1PZ0lTNFEwU1pUd0pwMkg4cG1PZkNySE1VLVZQT1QzUFZmbTRFZl9GNEUzVVdKRFFTZ1lFUHpqYVVMYktEWkV6M0RiTkxiZ1M2X05aUnpva1hR?oc=5",
-    "source": "BBC",
-    "title": "Sean Connery: James Bond actor dies aged 90 - BBC",
-    "summary": "Sean Connery: James Bond actor dies aged 90 BBC",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dies)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "d2d4c5c1f526a66d8780",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 27 Jul 2021 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45LTlSR2k3dWl6TmctZUhOT0dJeEwyVS1mTFVPQjVESHM1cmdqNXFBcXgxdDVudTdsSXZOZFhEUjRva19QSjR3OGZYaGVmNDlILWdzWE4zVWM1Ny0zYlQ0WlNzVmhHRnNyOGFPaTFhdUxJUQ?oc=5",
-    "source": "The New York Times",
-    "title": "Sean Connery, Who Embodied James Bond and More, Dies at 90 (Published 2020) - The New York Times",
-    "summary": "Sean Connery, Who Embodied James Bond and More, Dies at 90 (Published 2020) The New York Times",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (died, dies)",
-      "source age: 1918.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "0ea03568554bb0b3dcd7",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlVld0wyUzNFLWlCRWFaNGdfekd6d09LUFZpMkJDWmNSbC03TzRScmVmVEUxSlBaNER1bGYzX3B3cDI2UVg3TTBQU3psVWdvRjh5R3RRUkhzbkR6WF80cUF0OVpoVHR1UWwyTW4tOFFlYmtFWGxhaWRlN3pVYXB0dGQ2Y2xpOWFD0gGOAUFVX3lxTFBWZDhaZjJjY01VYVNZczN6Z24tWFJxd3laY1Yyd24wN3RXSFhzaUpVODZKdWhkMmF3aUE0OW9TazFEcGJNaFJBODVzTXhfc201R3h0TFRwdXIxcHZqaGEzSE9UbzhUVDUyWDFDeHYxYl9xVnQzUU8xYkJPZldLU2RtZWFwRTNpeWxUa053YkE?oc=5",
-    "source": "PBS",
-    "title": "Sean Connery, the 'original' James Bond, dies at 90 - PBS",
-    "summary": "Sean Connery, the 'original' James Bond, dies at 90 PBS",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dies)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "192e558d2be26278ebff",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wQ3U1TlZsU3JBQVJmLWZkb3JjTXEwcGdQcXJvaXNDcDRMTURLcVJCOUdpMXhaVzVuX3g4cTBmdF9WTE4zT3haSmRDNW5vVWVuanR4b1pIMldEVXNUc1Q0WjZvYWZsZkg5MkdpY09RNlNydWRnbnRnMmR3?oc=5",
-    "source": "The Guardian",
-    "title": "Sir Sean Connery obituary - The Guardian",
-    "summary": "Sir Sean Connery obituary The Guardian",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (obituary)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "38530902320792a6160e",
     "entity_id": "sean_connery",
     "entity": "Sean Connery",
@@ -51299,5 +50700,585 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "51f52ce073f77daefdf3",
+    "entity_id": "bruce_payne",
+    "entity": "Bruce Payne",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "bruce_payne",
+        "name": "Bruce Payne",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "legal",
+    "source_date": "Tue, 22 Dec 2026 22:54:24 GMT",
+    "captured": "2026-12-23T20:43:08Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sYmREd0p5U3d0TjZxOHRNZl95M213RDdjUjF4NGtiSWJUQ0l2bHpkc3Vvb1JDdHh1TlVFckhKVXpsOWdWVF9SSW5zVVdtVjZK?oc=5",
+    "source": "Sail-World.com",
+    "title": "Australia's Bruce Payne enjoys the company of dolphins aboard MERAKI (178) as he pursues his dream of competing in the 2029 McIntyre Mini Globe Race - Sail-World.com",
+    "summary": "Australia's Bruce Payne enjoys the company of dolphins aboard MERAKI (178) as he pursues his dream of competing in the 2029 McIntyre Mini Globe Race Sail-World.com",
+    "evidence": [
+      "matched entity: Bruce Payne",
+      "event: legal (sues)",
+      "source age: 0.9 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "c20d16519d72a3ec0f1f",
+    "entity_id": "bruce_payne",
+    "entity": "Bruce Payne",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "bruce_payne",
+        "name": "Bruce Payne",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "legal",
+    "source_date": "Tue, 22 Dec 2026 18:59:04 GMT",
+    "captured": "2026-12-23T20:43:08Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41eWlQNDhkSkZqemlXMERtbjRJQWxOS0hYMDlEQldvREk0YXNYcFFCMUxScTlWSUwtbDU3U3JQV3lVd0cxVFEzd19TSTlGNVBvU3ByWXEwbjE3Zw?oc=5",
+    "source": "Yachts and Yachting Online",
+    "title": "Australia's Bruce Payne enjoys the company of dolphins aboard MERAKI (178) as he pursues his dream of competing in the 2029 McIntyre Mini Globe Race - Yachts and Yachting Online",
+    "summary": "Australia's Bruce Payne enjoys the company of dolphins aboard MERAKI (178) as he pursues his dream of competing in the 2029 McIntyre Mini Globe Race Yachts and Yachting Online",
+    "evidence": [
+      "matched entity: Bruce Payne",
+      "event: legal (sues)",
+      "source age: 1.1 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "7a5e1a8d48a3049ffb2b",
+    "entity_id": "donnie_yen",
+    "entity": "Donnie Yen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "donnie_yen",
+        "name": "Donnie Yen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 03 Jun 2026 07:00:00 GMT",
+    "captured": "2026-12-23T20:43:08Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVVFME1WVHA4ODR1STNDUFIydG9TOXNJeXBKNi1MRVpBOEp0aHYydTFOWng2SjVyVGRHYktwWm5GMWh5WVhVZXYzUS1XZkM3dUJ5bUxZeEp6SEc3bWFPSDVaUmZRSlNMaS1uSEppZU9xRVpaeDZqVldJTURQSEVtc2VTT0FKOVV4T2pEUnk5N1BfSkZQTjZiX3dqa1c3aVo0Z3NUbnhkUE84bTZvT0c0NnFBSnR1RXlQN21rVlNhdm5pQW9tSkh5WUg4UDRDb1g2VGJoNg?oc=5",
+    "source": "Facebook",
+    "title": "EXCLUSIVE: Mason Thames has signed on for a role in Lionsgate’s ‘John Wick’ spinoff ‘Caine,’ directed by and starring martial arts master and the franchise’s actor Donnie Yen. Thames joins Yen, Rina Sawayama, who will also reprise her role as Akira, and Dacre Montgomery. Read more details here: https://deadline.com/2026/06/john-wick-caine-mason-thames-1236939884/ (Photos: The Rikker Brothers, Lionsgate) - Facebook",
+    "summary": "EXCLUSIVE: Mason Thames has signed on for a role in Lionsgate’s ‘John Wick’ spinoff ‘Caine,’ directed by and starring martial arts master and the franchise’s actor Donnie Yen. Thames joins Yen, Rina Sawayama, who will also reprise her role as Akira, and Dacre Montgomery. Read more details here: https://deadline.com/2026/06/john-wick-caine-mason-thames-1236939884/ (Photos: The Rikker Brothers, Lionsgate) Facebook",
+    "evidence": [
+      "matched entity: Donnie Yen",
+      "event: death (dead)",
+      "source age: 203.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "908c38e93b3dc8d32027",
+    "entity_id": "duane_clark",
+    "entity": "Duane Clark",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "duane_clark",
+        "name": "Duane Clark",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "The Wrath of Kali",
+          "Timeless"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "The Wrath of Kali",
+      "Timeless"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 10 Mar 2015 07:00:00 GMT",
+    "captured": "2026-12-23T20:43:08Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXYta2RNckdxUVdBN29mbG9pcFRiUjdOOC1BN1JSdnhCdmUxM19EMldEOUtka2puNkhKaHE2NU4wN1NFTnF1WGJIQzh4c3JXNFJHOUxFaVhCV3RaZTdRSGRqMWZkTlczRmtZOVEzWjY2WF9jcGxEU01UcXktbGItQkZWMVRqZ3BmR2liYTR6bUVCbUtaVFE?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Duane Clark Obituary (2015) - Prairie City, IA - the Des Moines Register - Legacy | Obituary",
+    "summary": "Duane Clark Obituary (2015) - Prairie City, IA - the Des Moines Register Legacy | Obituary",
+    "evidence": [
+      "matched entity: Duane Clark",
+      "event: death (obituary)",
+      "source age: 4306.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "c60fa03c5c8672c9eb28",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 54,
+        "event_type": "interview"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "interview",
+    "source_date": "Wed, 23 Dec 2026 19:17:31 GMT",
+    "captured": "2026-12-23T20:43:08Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbk5sZTNmSXZoVTlTOVR1LUZMVlFRN0s2dWhVemRCenlZdXF3WXhwYkFGZXZDNy1aejRVWTlqY3IzdmZfZW4wOGM2UjQ0S2ZNOXFiaW9VY2JhNWZPOXdYWGxTd2EzZjRkR01wUER5UVJMNzAyYWlnc3ZfZDY5REdUNmhYX01sMjA1VE9iNXFkUnZtQmZWNjdEdUNfTkExNXNaYWVZ?oc=5",
+    "source": "Yahoo Finance",
+    "title": "CorpGov & Exec Edge Hosting On-Site Interviews at ICR Conference 2027 - Yahoo Finance",
+    "summary": "CorpGov & Exec Edge Hosting On-Site Interviews at ICR Conference 2027 Yahoo Finance",
+    "evidence": [
+      "matched entity: Edge",
+      "event: interview (interview)",
+      "source age: 0.1 days"
+    ],
+    "score": 54,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "6743aa39ad0a7498d48c",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 23 Dec 2026 18:32:45 GMT",
+    "captured": "2026-12-23T20:43:08Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yOEtVVkpVQk1oOVA0RDJxU1BZaDFJR1JycUhWUDhuQm55TmNSeUU5QTA4WXNGR2VuaksyaDZ4QWF6bnRYRE80eXF3VmNiWHNwd3g5aHoyTXJkeS03cjRqdXUtNHRiX0E3ZkFITHJkWDFaUm9LWlhKV2oyU0hZdw?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Hazel Ruth Edge Obituary (2026) - Greensburg, PA - Brooks Funeral Home - Mount Pleasant - Legacy | Obituary",
+    "summary": "Hazel Ruth Edge Obituary (2026) - Greensburg, PA - Brooks Funeral Home - Mount Pleasant Legacy | Obituary",
+    "evidence": [
+      "matched entity: Edge",
+      "event: death (obituary)",
+      "source age: 0.1 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "3f25ccd61de9701413a9",
+    "entity_id": "robin_davis",
+    "entity": "Robin Davis",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "robin_davis",
+        "name": "Robin Davis",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "For Tomorrow We Die",
+          "The Lady and the Tiger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "For Tomorrow We Die",
+      "The Lady and the Tiger"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 02 Jan 2015 08:00:00 GMT",
+    "captured": "2026-12-23T20:43:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oT2ZTVXhadmRJcTQzWGNhZDllZmNCdVBZRDJlOTFfOU5QcmdBd2RDcXcyNl92d2ZjaDhEeHBPTzJseEVrZTRyMWtnRU80OTRpN283ZjhFVmNOczdUcUI4LWJhQk9ORElla0c3RGJjSUhmYUVEdWJLQkJJNm9DQQ?oc=5",
+    "source": "tribune242.com",
+    "title": "Obituary for Anishka Robin Davis-Darville | The Tribune - tribune242.com",
+    "summary": "Obituary for Anishka Robin Davis-Darville | The Tribune tribune242.com",
+    "evidence": [
+      "matched entity: Robin Davis",
+      "event: death (obituary)",
+      "source age: 4373.5 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "3947ef92ed0abe667621",
+    "entity_id": "sean_connery",
+    "entity": "Sean Connery",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "sean_connery",
+        "name": "Sean Connery",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II: The Quickening"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 17 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-23T20:43:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkhFcTBvUUFXUmhpdXAyN2hfcnJ6bzJpY3RDdFJSakFCbUR6d29wZEFkenptcWFnajZvY0NxWFZwOEthYktscUE2Y003dUpwS0hLQkVVeE4zNEstcExwTThtUXA4eDBLd2FrQ2RYZnZzUEpuWXpzT2tuQnJGTjVTVERMb3pndEVQdS1zc3lVdUhRWVE?oc=5",
+    "source": "jezebel.com",
+    "title": "Sean Connery Was My Movie Dad. I'm Only Now Reckoning With His Death And The Man He Was - jezebel.com",
+    "summary": "Sean Connery Was My Movie Dad. I'm Only Now Reckoning With His Death And The Man He Was jezebel.com",
+    "evidence": [
+      "matched entity: Sean Connery",
+      "event: death (death)",
+      "source age: 6.5 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "16419976a72ed0195d83",
+    "entity_id": "stewart_copeland",
+    "entity": "Stewart Copeland",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "stewart_copeland",
+        "name": "Stewart Copeland",
+        "kind": "person",
+        "roles": [
+          "composer"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening"
+        ],
+        "score": 54,
+        "event_type": "interview"
+      }
+    ],
+    "roles": [
+      "composer"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "interview",
+    "source_date": "Tue, 22 Dec 2026 00:47:43 GMT",
+    "captured": "2026-12-23T20:43:09Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDNKaDZqMl9UQXhYVWd1cTRNdG1nNmgxbngzd3A1VkkyOTlwdXR2d2pjQjNCczNsS2RtYnZoM3p6S25rbFFqRWVTMnloY001dWZiNFlCaENRaDIzLWR5UWJ3RTR1VmFzOWRzcHNtekZwbWdqQ1NncEVlUndYV2IzSmtETVNLdDNSSTJVRERn?oc=5",
+    "source": "iHeart",
+    "title": "12-10-26 *INTERVIEW* Stewart Copeland Drummer and Co-Founder of The Police - The Ross Kaminsky Show - iHeart",
+    "summary": "12-10-26 *INTERVIEW* Stewart Copeland Drummer and Co-Founder of The Police - The Ross Kaminsky Show iHeart",
+    "evidence": [
+      "matched entity: Stewart Copeland",
+      "event: interview (interview)",
+      "source age: 1.8 days"
+    ],
+    "score": 54,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "4abd070475c32d87ec07",
+    "entity_id": "thomas_j_wright",
+    "entity": "Thomas J. Wright",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "thomas_j_wright",
+        "name": "Thomas J. Wright",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Free Fall",
+          "Mountain Men",
+          "See No Evil",
+          "The Gathering",
+          "The Road Not Taken",
+          "The Sea Witch"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Free Fall",
+      "Mountain Men",
+      "See No Evil",
+      "The Gathering",
+      "The Road Not Taken",
+      "The Sea Witch"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 14 Oct 2025 07:00:00 GMT",
+    "captured": "2026-12-23T20:43:09Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05OXRtdDR0SGdQRVBWMzVnRzlTQ0dSSjBZVmVLYUM4NmRpWVJRRmQ0MkdPMmxyZ29hOG13SEFfRkg0Q3k2andEbTVwdmYyTC1RSWxkZ09hZUptX2RGdHp3a0hPY3ZvYTJYUEZ1S09jT01Bc0kzOGxQdWNQMzNhUQ?oc=5",
+    "source": "Echovita",
+    "title": "Thomas J. Wright Obituary (1962-2025) | Bay City, MI - Echovita",
+    "summary": "Thomas J. Wright Obituary (1962-2025) | Bay City, MI Echovita",
+    "evidence": [
+      "matched entity: Thomas J. Wright",
+      "event: death (obituary)",
+      "source age: 435.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "18837511516803f25bcb",
+    "entity_id": "virginia_madsen",
+    "entity": "Virginia Madsen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "virginia_madsen",
+        "name": "Virginia Madsen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "legal",
+    "source_date": "Thu, 12 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-23T20:43:09Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYXFjVThJUnBEa2lGYklSQlFwZ2pWX1dSRVYySGp3VjV1UnE0QWVVcjZiblBvRjRkOXFkUDFvM1lVZWw2Y2hSM19mNzRNWE8yMnNrcjFxRXVDZGZhMlRDU2Y1QmNZRE9WSWRJYVNOOHFCakpSTjlaVVNoUHloVXBXcUZoWm1rRXV6NmxHODFMM3Q2Q29MYkJZd18zdXdLU2FISk1RMUdpQm1YMDg0bVQwaE40RHEwZWp0Q0Z3ZkotYkxHUHZqRk5IX2R6aEh4UmxvR0RNcWZnd2ptWHo4OWNnWlhPLVE1VzA?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "title": "Antonio Sabàto Jr. Breaks Silence After Son With Virginia Madsen Arrested in Fatal Hit-and-Run - NewsBreak: Local News & Alerts",
+    "summary": "Antonio Sabàto Jr. Breaks Silence After Son With Virginia Madsen Arrested in Fatal Hit-and-Run NewsBreak: Local News & Alerts",
+    "evidence": [
+      "matched entity: Virginia Madsen",
+      "event: legal (arrest)",
+      "source age: 41.5 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "0213eedf7a2b4c03ae2c",
+    "entity_id": "virginia_madsen",
+    "entity": "Virginia Madsen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "virginia_madsen",
+        "name": "Virginia Madsen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "legal",
+    "source_date": "Wed, 11 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-23T20:43:09Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRExEQjdwSlpJWG1QVGRqUVNsTHRVMVFGMm5Bd2E0N1FMazJGTlJmRXJkSnU2UHdVRklsczVmb182MzR0RUlFOEp5TzNYX1hnQUJJVHRBNno5UU5rUUx5UlJlS3NvbWJVWXBfeW1pZ0JYUDhxUlpXU0ZPWURLcFlCcVlR?oc=5",
+    "source": "AOL.co.uk",
+    "title": "Antonio Sabàto Jr. and Virginia Madsen’s son arrested in connection with a fatal hit-and-run in Alaska - AOL.co.uk",
+    "summary": "Antonio Sabàto Jr. and Virginia Madsen’s son arrested in connection with a fatal hit-and-run in Alaska AOL.co.uk",
+    "evidence": [
+      "matched entity: Virginia Madsen",
+      "event: legal (arrest)",
+      "source age: 42.5 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

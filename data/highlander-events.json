@@ -1,325 +1,5 @@
 [
   {
-    "id": "7f9954e5ba7649810bbc",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnpxa3hwcXpOLTM0R0cxNjFmdkxFQS00Z3hwTjBib2xwTm9SUm1fNS0zTXlZenhvSGx1anpJRDVVTnI5SUcxNFJBOE1zZXluQ18waUQ4SVd0Z19GODRrcG5PMHNwWkxWMnZwSTl1d3hCMjdpOTJvMnlycExwRjN5MWxheGdmSDM0bVVNUjFUd9IBlAFBVV95cUxOTURDb1czUlRRSXplcmpLa1N0all1SFNCT1FQdWQ1Z0VxcEdaT2ZJX0M2XzI4cC1Mb09UemN5Z2g4UTVSeUFVR0VWcGpRXzFTNmE5Z1gzQS16UTdGbEVFS0xERWVnb1ZhemxrSTBReUF1Rzk4S3NIZWYwR1pscURoQkxoeTBEVU8xU0FmSDFLSVNCRGo2?oc=5",
-    "source": "PBS",
-    "title": "Oscar-winning actor Sean Connery dies at 90 - PBS",
-    "summary": "Oscar-winning actor Sean Connery dies at 90 PBS",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dies)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "277fb3c7572d7f8c2c1f",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOblMyYkRNa0pRWi1FVVlTWDBoMEpBNFpxdExzMWxLUGNTeTdpQl9aWkl6LU5LMEdBSzN1WTlSLVFqcWRYeUxqT2NBWFpFTm5mMkg1LTFicnBpaXVEZE5CZXFMQ3lSZnBZRThWUWoxQ21zZ2hWdFFOUEJlUU1xVHplSW1jbjJZS2hRS1pMMEtsR2g?oc=5",
-    "source": "Deadline",
-    "title": "Sean Connery Appreciation: The Man With A Midas Touch For Making Some Favorite Movie Memories - Deadline",
-    "summary": "Sean Connery Appreciation: The Man With A Midas Touch For Making Some Favorite Movie Memories Deadline",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dead)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "a0c8897c1af8cd46b392",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVnRjaXRjdHJydjRvdDFXNjRUa2JBN0xCdFdRazE1bHNmX3lZcnl6WjlMellRakJNTzgyYmo0TUR6N3RrYWx2d0tkbEx1TldNZWlTSzduTnVQdEwyYlVwSjRHdGk5Ulo1aU45eGl2X0hHVUs1blBmYVhUSnhLYzRWUW9yQnVfMGl3ZFluMy1GVUg?oc=5",
-    "source": "The Guardian",
-    "title": "Sean Connery, James Bond actor, dies aged 90 - The Guardian",
-    "summary": "Sean Connery, James Bond actor, dies aged 90 The Guardian",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dies)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "7122903e580fe96cc953",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqTVpFa21tRHhVMVF4VEVRQkxEVmgySDVNTXU4ZFNvUXl4NHlKRUV1Nk5ua1BrVHRZYjNVamFvRDVjY1V6WW9OVUFuYjd0WmlSX2lWV1A4RU5kTjlNcE90QXNDZm5yNzFjWHAzRC13ZjBGUQ?oc=5",
-    "source": "Hodinkee",
-    "title": "Sean Connery Passes Away At 90 - Hodinkee",
-    "summary": "Sean Connery Passes Away At 90 Hodinkee",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (passes away)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "73bf3d988d36ee4117ab",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "death"
-      },
-      {
-        "id": "stan_kirsch",
-        "name": "Stan Kirsch",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Series"
-        ],
-        "score": 100,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Thu, 09 Apr 2026 02:00:29 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQVW1VZUJaUllhRXEyaEk0MVlzWUs0NmJsMXJhc0ZqeEV1UkttOWZXT25RcFo4Y2cwOF9WaThkaHRDVGtVcWNWU0hDSW1vYWhUa1E?oc=5",
-    "source": "IMDb",
-    "title": "Stan Kirsch, 'Highlander' Actor, Dies at 51 - IMDb",
-    "summary": "Stan Kirsch, 'Highlander' Actor, Dies at 51 IMDb",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "event: death (dies)",
-      "also matched: Stan Kirsch (100)",
-      "source age: 201.8 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "30e30673f309b433e17c",
-    "entity_id": "highlander_franchise",
-    "entity": "Highlander",
-    "entity_kind": "franchise",
-    "entities": [
-      {
-        "id": "highlander_franchise",
-        "name": "Highlander",
-        "kind": "franchise",
-        "roles": [
-          "franchise"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 100,
-        "event_type": "death"
-      },
-      {
-        "id": "stan_kirsch",
-        "name": "Stan Kirsch",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: The Series"
-        ],
-        "score": 100,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "franchise"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 15 Jan 2020 08:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRWNfUFM0bWYtWWhSenlwX01lZlp5Qm1YcjdWRXpZRHlXZUMxV3ZDODF2VnFmQnZsYV9YZWV0ZFg3TTdEUWhSaGJHRXRBYXRLOHFNQl9NVS13WXVWcHdpVUxwN01uM3k1R0JzcVZJQ2Z2dTdfbTM3UF94RjFJcG5xNW5OV2NCeHE4elVUOWRmUHE5LS03?oc=5",
-    "source": "My London",
-    "title": "Highlander and Friends actor Stan Kirsch dies, aged 51 - My London",
-    "summary": "Highlander and Friends actor Stan Kirsch dies, aged 51 My London",
-    "evidence": [
-      "matched entity: Highlander",
-      "explicit Highlander reference",
-      "event: death (dies)",
-      "also matched: Stan Kirsch (100)",
-      "source age: 2477.5 days"
-    ],
-    "score": 100,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "c0f1c7c56bf9b8588e92",
     "entity_id": "stewart_copeland",
     "entity": "Stewart Copeland",
@@ -51277,5 +50957,330 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "1b2c39738ff3baedc692",
+    "entity_id": "charles_wilkinson",
+    "entity": "Charles Wilkinson",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "charles_wilkinson",
+        "name": "Charles Wilkinson",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Brothers in Arms",
+          "Courage",
+          "Double Jeopardy",
+          "Obsession",
+          "Shadows"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Brothers in Arms",
+      "Courage",
+      "Double Jeopardy",
+      "Obsession",
+      "Shadows"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 09 Jun 2017 07:00:00 GMT",
+    "captured": "2026-12-24T20:40:27Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXRHNDAxRnJ5QkcweDBWMWtXOUlCYU02cnRhaGlNTzRIMkRDQlNNdmNNdElnZWF3ZURvLWJNdWluRVRfNFB1ZGRhVVVONzJvemF3Q3ZmRjVTVTE5TU9KaDBUNTJjRVFJV3ZTVzFUdW5iZTZwbDdDLXFOUDgyamNnSEJ2dFh4aHAyYlE?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Charles Wilkinson Obituary (2017) - Enterprise, AL - Sorrells Funeral Home & Crematory - Enterprise - Legacy | Obituary",
+    "summary": "Charles Wilkinson Obituary (2017) - Enterprise, AL - Sorrells Funeral Home & Crematory - Enterprise Legacy | Obituary",
+    "evidence": [
+      "matched entity: Charles Wilkinson",
+      "event: death (obituary)",
+      "source age: 3485.6 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "9b11ce942587571648f3",
+    "entity_id": "james_bruce",
+    "entity": "James Bruce",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_bruce",
+        "name": "James Bruce",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Haunted",
+          "The Messenger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Haunted",
+      "The Messenger"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 23 Dec 2026 21:45:18 GMT",
+    "captured": "2026-12-24T20:40:27Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0kzdnUzdzgtTkN0Y3VpaEJWZW9ab0tBQUtMdTZXczBfNm1YMkh2anFBWk5tTXFzOU14dkVjNzk1Qm1Xa3l3UDJILVVSUWwxZmN1VW5yQklyYXlkMk84THpmMlluNGE0Z0VHNTNsUUNVNldvN0pONXMzaUdGd2R6cQ?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "James Bruce Phipps Obituary (2026) - Tampa, FL - Scrivens Johnson Mortuary & Crematorium - Legacy | Obituary",
+    "summary": "James Bruce Phipps Obituary (2026) - Tampa, FL - Scrivens Johnson Mortuary & Crematorium Legacy | Obituary",
+    "evidence": [
+      "matched entity: James Bruce",
+      "event: death (obituary)",
+      "source age: 1.0 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "d2827f25fff70e6ac1fc",
+    "entity_id": "james_bruce",
+    "entity": "James Bruce",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_bruce",
+        "name": "James Bruce",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Haunted",
+          "The Messenger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Haunted",
+      "The Messenger"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 10 Jul 2026 00:51:19 GMT",
+    "captured": "2026-12-24T20:40:27Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMGJ3YVNKSk1QVGM0eXh4a0lLN212RVFIMGZ6VDVlOGZONWdfemZBV1U3NUQ0OG4wc043RC1HUW9XODRTZWpENWRienZhbnZtVVYxN0hhWEpoRkIwYlFtRndNX2lzZV94bHlqS0RfQTVtM2NTV2RWY0l4THFzcnNEWXFR?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "James Bruce Hedrick Obituary (2026) - Elkins, WV - Fredlock & Fenner Funeral Homes - Davis Chapel - Legacy | Obituary",
+    "summary": "James Bruce Hedrick Obituary (2026) - Elkins, WV - Fredlock & Fenner Funeral Homes - Davis Chapel Legacy | Obituary",
+    "evidence": [
+      "matched entity: James Bruce",
+      "event: death (obituary)",
+      "source age: 167.8 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "c7daa6591717263ecfb5",
+    "entity_id": "james_cosmo",
+    "entity": "James Cosmo",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_cosmo",
+        "name": "James Cosmo",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 66,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Thu, 27 May 2021 07:00:00 GMT",
+    "captured": "2026-12-24T20:40:27Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMEVKV1hNZ3lJbjdmdjRyWk1hR0lxMlBrRTBPUS04MHdEbmYwc2RLTTBndnNjQTBCOHVmbkMwd0ZmVHlacmdHMFRhVFFjeThCdlJQekluWW4tTEhidHUyWjZRcktoVjhuc29pN09fV3pBOVdodDdHdlBXcHl2YUVad0JrUmM3MDhhV1Q2Z3BxaW1JS0Y1TDNoMFlvcjRFUXlROVk3MXl5cnFDLU9vMk4zYVFsRkxacG5IeWZKN3VQekJ6ejJMbDhqZm9acWV3TXJJcTVmZk5hTjRyVUpvWXZBamtIVFpWWEHSAewBQVVfeXFMTmpKSFBaZjRSUGlmdWF6Q3VmX0tKUzloVnp2M1B6ZWw3OEtOYVZyQmxvRXNNa1dnMkhJWUFwX09nUW5pNW9YNjZqQ0VOUkx0MFdKNkNGMDM3ejRuVGVpZEhvc1VEWHNtdjVRWEZtMDRobnM1NENwYkVaMm0xcE1HLUNRSDJ2MVM2R2ZhSnlVUno5V3ZPMDlKUTVKU2l1U05EUTNmSUMyYjV4MlJNTGVNczRka1FTQ2N0aGYwS2l1Z1hkOHVhcVNkbXJHenh1U2h4Uy04TVBic0lWV0RYQzVHUG9rOHVjcTdSR2h2ZjU?oc=5",
+    "source": "India Today",
+    "title": "Jagame Thandhiram actor James Cosmo says he had the best time filming in India - India Today",
+    "summary": "Jagame Thandhiram actor James Cosmo says he had the best time filming in India India Today",
+    "evidence": [
+      "matched entity: James Cosmo",
+      "event: highlander_production (filming)",
+      "source age: 2037.6 days"
+    ],
+    "score": 66,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "a3ee9ff6e94a3163f720",
+    "entity_id": "richard_martin",
+    "entity": "Richard Martin",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "richard_martin",
+        "name": "Richard Martin",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Armageddon",
+          "Black Tower",
+          "Diplomatic Immunity",
+          "Duende",
+          "Justice",
+          "The Stone of Scone",
+          "The Valkyrie",
+          "To Be",
+          "Two of Hearts"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Armageddon",
+      "Black Tower",
+      "Diplomatic Immunity",
+      "Duende",
+      "Justice",
+      "The Stone of Scone",
+      "The Valkyrie",
+      "To Be",
+      "Two of Hearts"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 29 Jan 2026 19:27:37 GMT",
+    "captured": "2026-12-24T20:40:28Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IYXNmbmtWMkZndXpvMGs4U0FxMUFhNFhNX3drNUpQSjRod0dmOGs5YTZrLUNub2ZwWXphTlBaOUdrQXZ2OVZLLXJKaVdOZ01xaVY3N1BkVHFESVhIa1FpM0dmZ0wzdUk?oc=5",
+    "source": "Quinn-Shalz Funeral Home & Cremation Centre",
+    "title": "Richard Martin Ezequelle Obituary Aug 22, 2025 - Quinn-Shalz Funeral Home & Cremation Centre",
+    "summary": "Richard Martin Ezequelle Obituary Aug 22, 2025 Quinn-Shalz Funeral Home & Cremation Centre",
+    "evidence": [
+      "matched entity: Richard Martin",
+      "event: death (obituary)",
+      "source age: 329.1 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "7eaca7f2aef46e73aa3d",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "death"
+      },
+      {
+        "id": "stan_kirsch",
+        "name": "Stan Kirsch",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: The Series"
+        ],
+        "score": 100,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "death",
+    "source_date": "Wed, 15 Jan 2020 08:00:00 GMT",
+    "captured": "2026-12-24T20:40:28Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWtkRGMtdi1ZZWc1R1NrRkxQSHFINzZiM1l6dm9zVjJtQjF6d21jWDh3M1JKdDhGSHRIWUszdllFZmJuR0lteUdCMDVxeER5cFItX0ZqaGk1M2R0V19IbEZDOWhzanFxRkV4MnhnampVWFdRdG44elNFbTZuRG5YSW9wQWI3VTJ0VjB1ZnhMcmNCNG0tbmlnYldDYVJzTDdDQUZtSHNfYnBIZEVyTFUzNnVBOU11dw?oc=5",
+    "source": "WLTX",
+    "title": "Actor Stan Kirsch of TV's 'Highlander' dead at 51 - WLTX",
+    "summary": "Actor Stan Kirsch of TV's 'Highlander' dead at 51 WLTX",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "event: death (dead)",
+      "also matched: Stan Kirsch (100)",
+      "source age: 2535.5 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

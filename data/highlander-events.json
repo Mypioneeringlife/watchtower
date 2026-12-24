@@ -1,103 +1,5 @@
 [
   {
-    "id": "38530902320792a6160e",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFB1VWNYOHhGVl9yV3ZQMUJqVy1ZbTAzdlppeDliRWRUYUZtTmpQZGI1c2NHYlRLVWdfMkVkVDVPWlNZTXFNMmNEY2pnRkFYa2J6T2gtMzBBemtJSlZOY1hfbEJ0OFlhVkh2WnduZHFvMGpmNlBvVldjWVFnLWYxb2VZWGlPdHM4QnZtWURuLWJGb0U2N196VXZsbUpsZUc5NTVYT0JWVDNvZw?oc=5",
-    "source": "Pajiba",
-    "title": "A Legend Is Gone. Sean Connery Is Dead At Age 90. - Pajiba",
-    "summary": "A Legend Is Gone. Sean Connery Is Dead At Age 90. Pajiba",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dead)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "727aef77581048f7d54e",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 31 Oct 2020 07:00:00 GMT",
-    "captured": "2026-10-27T20:06:31Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmhYUWNmWjBYbHQ4UjhTck5yQ3U1bldsWUNVOXJRZ3BOa3NEdDQ1VG9GdzBTRTVENmREVmpRaVdEX0FMLXk5X2F2NHpkaUp3bGFMRW12NGFIWlhrcUNJeGo5V3J1dmV4a2hycnRPSDRuRHQwS3p5QUkzeHNxNWM1Ym42cExoU2dEeENxb2o3SHBYUUYwWEU5aUdzRFFpZw?oc=5",
-    "source": "CNN",
-    "title": "Sean Connery dead at 90 - CNN",
-    "summary": "Sean Connery dead at 90 CNN",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dead)",
-      "source age: 2187.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "7f9954e5ba7649810bbc",
     "entity_id": "sean_connery",
     "entity": "Sean Connery",
@@ -51280,5 +51182,100 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "33a4e0e98f4186e3e89b",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 80,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "death",
+    "source_date": "Thu, 24 Dec 2026 17:28:24 GMT",
+    "captured": "2026-12-24T20:11:23Z",
+    "urgency": "normal",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yalRQTFVLYjdQeERjS1lzblJuWURtWHJYSHoycXFIOWNBZERKbTNUZHpvSHh6RlRrZWpVWFlwUXJHenk2S1M0VEd4Si12U1NjQ2ZPYmZXT1VTS19Xcm54RWVqQVZOTFk?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill Has a True Rival in Who’s the Nerdiest Superman - IMDb",
+    "summary": "Henry Cavill Has a True Rival in Who’s the Nerdiest Superman IMDb",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "event: death (dies)",
+      "source age: 0.1 days"
+    ],
+    "score": 80,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
+  },
+  {
+    "id": "4bf1b734bd955e870274",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Thu, 24 Dec 2026 16:00:12 GMT",
+    "captured": "2026-12-24T20:11:23Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RQU9jQk10dlJVNTA5d3h2RUZrMl9KYXdWSEpHRmJaSTR1eEFha3pBb2kyZzJha014eF9pSjVIZVQ5Z3Ezd0VaS3UzYVlsWHBBTmE4bjV6M0N4SFItUkpQNlBoamxBdXlmNVJsS01kbE41XzNwWDVv?oc=5",
+    "source": "Comic Book Resources",
+    "title": "Prime Video Is Pulling the Plug On Its Reboot Formula With New Henry Cavill Space Opera - Comic Book Resources",
+    "summary": "Prime Video Is Pulling the Plug On Its Reboot Formula With New Henry Cavill Space Opera Comic Book Resources",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.2 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

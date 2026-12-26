@@ -1,52 +1,5 @@
 [
   {
-    "id": "4dbf29f7493497325056",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "health",
-    "source_date": "Wed, 28 Oct 2026 17:46:54 GMT",
-    "captured": "2026-10-28T20:17:06Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjhZOWJpR0R3N3lGQjE3ZUZwSHBmWktfRWtTU3NMVF9ITVlOT3kyTWZTMkltWk96S3AyUlhwd21GTkVYZmk1bnRJVGpzN18tNTZ3Q1AzQk5UdWVGZUJjN0VoZDE2ckQ1R2dHd213TkY0T2UxMXZqSXIwaFE3ZzF0aGE0SFVfUGxZc281MlIwVVd1cm5jNVU1NnE2WGN2RmJZRVVkNFBkNnk?oc=5",
-    "source": "Blazer's Edge",
-    "title": "Pacers Lose Tyrese Haliburton to Hamstring Injury - Blazer's Edge",
-    "summary": "Pacers Lose Tyrese Haliburton to Hamstring Injury Blazer's Edge",
-    "evidence": [
-      "matched entity: Edge",
-      "event: health (injury)",
-      "source age: 0.1 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
     "id": "781a73d6752dc69ea704",
     "entity_id": "edge",
     "entity": "Edge",
@@ -51210,6 +51163,67 @@
       "source age: 1168.9 days"
     ],
     "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "f943fb4520855e49b9e8",
+    "entity_id": "christopher_lambert",
+    "entity": "Christopher Lambert",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "christopher_lambert",
+        "name": "Christopher Lambert",
+        "kind": "person",
+        "roles": [
+          "Connor MacLeod",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II",
+          "Highlander II: The Quickening",
+          "Highlander III",
+          "Highlander III: The Sorcerer",
+          "Highlander: Endgame"
+        ],
+        "score": 76,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "Connor MacLeod",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II",
+      "Highlander II: The Quickening",
+      "Highlander III",
+      "Highlander III: The Sorcerer",
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Sat, 15 May 2021 07:00:00 GMT",
+    "captured": "2026-12-26T00:28:31Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb2pJd21ZVnpIa3pmU1RmZlNsbWtaX3puTzZMUWpPRXh4elZZam9CR2dXU2RUYmw0RDBHcGRSQVhGVnNxVDJhcDNTR3B5TUFQYlVuY3RWUnNtdkVsUVE4Z2k4ckFFekJUeEVldGhFX3lxamZjd1l0WlBWUDFfRGlYMERZOU55RVZjRWpJeW1fQ2JvbE10REFaQ0RmU3BsT0MzY0E?oc=5",
+    "source": "JudoInside",
+    "title": "Survey by Ralph Akoto and Christophe Lambert shows judo needs knee injury prevention - JudoInside",
+    "summary": "Survey by Ralph Akoto and Christophe Lambert shows judo needs knee injury prevention JudoInside",
+    "evidence": [
+      "matched entity: Christopher Lambert",
+      "event: health (injury)",
+      "source age: 2050.7 days"
+    ],
+    "score": 76,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

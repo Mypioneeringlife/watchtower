@@ -1,52 +1,5 @@
 [
   {
-    "id": "5054f2b79b47dab0439d",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 56,
-        "event_type": "legal"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "legal",
-    "source_date": "Tue, 27 Oct 2026 22:17:05 GMT",
-    "captured": "2026-10-28T20:17:06Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "archive unless useful",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1dMZ3FTU29Ebk84SXBGX0tLV3F0ald3VmgzRF91M3FKUm9FZi1QeTJ4SUNrSU5oclpma2EySmEwcTMwMXJ4TG5HNzhkaVFXY0RPNkpmeWtHUUpuZHpod1dTTWtWWnducERJeF9ON0FLVmdEWDZtUnVFWGYzVWxnTHMxN0JNT0t2RExtbmxCNFp3NXEwYU53MmxLOERBUEhqRGQtZA?oc=5",
-    "source": "Courthouse News",
-    "title": "Israel opposition holds narrow edge over Netanyahu in first projections - Courthouse News",
-    "summary": "Israel opposition holds narrow edge over Netanyahu in first projections Courthouse News",
-    "evidence": [
-      "matched entity: Edge",
-      "event: legal (court)",
-      "source age: 0.9 days"
-    ],
-    "score": 56,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
     "id": "b7624437e57ced29675f",
     "entity_id": "james_bruce",
     "entity": "James Bruce",
@@ -51227,5 +51180,68 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "88267b098c94cf3c8fd7",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Sun, 13 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-26T19:02:31Z",
+    "urgency": "high",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGZoTUc1bFhGaV9TVnlmSWtObGp1LWdCcElNSEQtaGZMd3VSZVVDNV9zYWlnMTdjUFlFTDUxWFdyZHBJd0JwZWJCTzFZN2IyZ3pPOWZJMXpfaXpUSUJRdENGd1BIc281cnZQblBRWHI4TVpoVFhsY0g0LUJjc2FCaGNpdVZGR0pzWnFWZDJBNC10Y01YREp2dU5zRGhfdGZocUVlZFpBd2xlYzJD?oc=5",
+    "source": "Yahoo",
+    "title": "‘Highlander’ Officially Returns Ahead of Henry Cavill’s Remake - Yahoo",
+    "summary": "‘Highlander’ Officially Returns Ahead of Henry Cavill’s Remake Yahoo",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "explicit Highlander reference",
+      "context: Highlander, remake",
+      "event: highlander_production (remake)",
+      "also matched: Highlander (100)",
+      "source age: 13.5 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": true,
+    "status": "new"
   }
 ]

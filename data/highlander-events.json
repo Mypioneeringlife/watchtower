@@ -1,52 +1,5 @@
 [
   {
-    "id": "781a73d6752dc69ea704",
-    "entity_id": "edge",
-    "entity": "Edge",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "edge",
-        "name": "Edge",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "interview",
-    "source_date": "Wed, 28 Oct 2026 14:16:04 GMT",
-    "captured": "2026-10-28T20:17:06Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeko2NzByNGwtU0tzNzRvdEJrekVNMEtjVEdUVEpYRnNvT2hmQ3dmS21xQzhoOEtzZ0w4LWxfODI5NC1GNk15c1VSODJJVnhpLWNpRDBKTWJ0WDY3T1hnbUEwTEM2Uno2OUluRHZNZDJ0WWYxQ3FNR2dMcWJwSTVWTFl4OEZ1NHVoYjEwc2dnXy04d1pvYlJSR0xNWjVvbnZJdDM1TU9ndlRLSkVvbTcyVzZWNjNCMlFTR29XZDNCLVJPczMxdWcwdGh2OHZJNGtIOHV1OWppNUY?oc=5",
-    "source": "CoStar",
-    "title": "News | Podcast: Co-re's Bradley Baker on letting the Gherkin, delivering 'cutting-edge' offices and double-digit rental growth in London - CoStar",
-    "summary": "News | Podcast: Co-re's Bradley Baker on letting the Gherkin, delivering 'cutting-edge' offices and double-digit rental growth in London CoStar",
-    "evidence": [
-      "matched entity: Edge",
-      "event: interview (podcast)",
-      "source age: 0.3 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
     "id": "5054f2b79b47dab0439d",
     "entity_id": "edge",
     "entity": "Edge",
@@ -51224,6 +51177,53 @@
       "source age: 2050.7 days"
     ],
     "score": 76,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "2e1885ef94f688d4df0a",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 06 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-26T08:57:26Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdlpQbEZBY3VzVjRtel93OTZTa1ctdk85em5YWl9Jb2JHeGZZRklXUEp2OE1nbWZRZkYtQmIzcEdGWEJxUWFWeUdwS1RhMk9MYWZBUkVfU2RzNmtDRFZSZmVBak1vdkNqek40TWwzcUFJSzFvMi1SVFFRSVpQMy1vQTJhRk4wTTJaWWxMSi1SbVN3T0hmRWgw0gGcAUFVX3lxTFB4Yk9JVTVHaDl1N2FMRE53aV9rWWY5TXBnalN2R0I4QjFYYkRQZm1CbVNnSnN1OVcwS0x1M3ZMUHd3R20zU0swZ19XUWM0VDRjUmQ3dlNMVUZjcXdrcXBFQmZUd25IWmx0WmJIMWhRZFFMX3NDY1RxNVVGZi01VVN1eFhxZDVuSGF4TmpjTGFBdGVkaURBcEx0elRBUQ?oc=5",
+    "source": "SuperHeroHype",
+    "title": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like - SuperHeroHype",
+    "summary": "New Highlander Trailer Shows What Original Screenplay for Iconic Movie Looked Like SuperHeroHype",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 50.0 days"
+    ],
+    "score": 70,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

@@ -1,56 +1,5 @@
 [
   {
-    "id": "4cb6f808409ddc5e5b1e",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 18 Jun 2019 07:00:00 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTFMdXhfaUxIanRTSURMejNhMExpZl81ME96UW9sc2ZFa1NxUnU4bVRhblBTSmE4TU0tMW9JeDdvZ3NkS0xCeUk2OUFWUlFXTnpCbmVwc3hsbHluZ09Eb01IOGNoUVBtWEg3Zzl6aG1LS0VNcmIxUnJTOHFBZlZIaEZGUQ?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Karen Harris Obituary (2019) - Monroe, GA - Young Levett Funeral Home - Monroe - Legacy | Obituary",
-    "summary": "Karen Harris Obituary (2019) - Monroe, GA - Young Levett Funeral Home - Monroe Legacy | Obituary",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: death (obituary)",
-      "source age: 2689.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "1989f6d901b3b4031478",
     "entity_id": "mako",
     "entity": "Mako",
@@ -51265,5 +51214,82 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "c077ad9ba7c8aec36d41",
+    "entity_id": "chad_stahelski",
+    "entity": "Chad Stahelski",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "chad_stahelski",
+        "name": "Chad Stahelski",
+        "kind": "person",
+        "roles": [
+          "reboot director"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot director"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Sun, 22 Feb 2026 06:47:26 GMT",
+    "captured": "2026-12-27T19:02:47Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1UHZHUFhmbjI0cFdoVlp4ZUJleEhsOU1ybzhKVlZuYnR2NW1XeEZQdTdNNHZUMFY2VDR1MlNBNmhDX0h3bXZ2Q21TYmM0MXppVlE?oc=5",
+    "source": "IMDb",
+    "title": "Henry Cavill Slashes Into Action in First Look at Chad Stahelski’s ‘Highlander’ Reboot - IMDb",
+    "summary": "Henry Cavill Slashes Into Action in First Look at Chad Stahelski’s ‘Highlander’ Reboot IMDb",
+    "evidence": [
+      "matched entity: Chad Stahelski",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Henry Cavill (100)",
+      "also matched: Highlander (100)",
+      "source age: 308.5 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

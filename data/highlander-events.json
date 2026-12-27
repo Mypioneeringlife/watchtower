@@ -1,431 +1,5 @@
 [
   {
-    "id": "1989f6d901b3b4031478",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "health",
-    "source_date": "Wed, 28 Oct 2026 15:03:22 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MQ2pWY0VndDJrQWNzY1hKR2NpeHdSMjVOM1FLZFR3ZzFLbTVrRDVlTEhBQnFaYm1KWHZjZ2JfbXdVaHNxdk1TZXlsV2ZnLW9FcVNpUnRyTE1QaGRCcW9GMDU2eGlWLVZLYzZ0bk9BNjQzUQ?oc=5",
-    "source": "Legis1",
-    "title": "Mako Medical Switches to Prospering Solutions for Health Lobbying - Legis1",
-    "summary": "Mako Medical Switches to Prospering Solutions for Health Lobbying Legis1",
-    "evidence": [
-      "matched entity: Mako",
-      "event: health (health, medical)",
-      "source age: 0.2 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "63d831c7bdade32bfc38",
-    "entity_id": "mako",
-    "entity": "Mako",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "mako",
-        "name": "Mako",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander III: The Sorcerer"
-        ],
-        "score": 68,
-        "event_type": "health"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander III: The Sorcerer"
-    ],
-    "event_type": "health",
-    "source_date": "Fri, 23 Oct 2026 16:52:29 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUpCeXd3UmF6VEVBUXRSM0diY0lieWIyMHF5Z0Rwc0Y0ODYyT203bnpiOFp0MW5CazgwdzhsQzRvT2JwcXB3U2NyVWN2d3kyTGlFQWNudThXOFhGaEFBOVdUUThkd1Vsc19vcHpDUTF6ZXFjN2tHbGRyRWlmMDh4dlNTOTBuSU9wak1iSlZkQzBQLUE?oc=5",
-    "source": "KOKH",
-    "title": "Mako Shoulder Technology arrives in OKC at Community Hospital - KOKH",
-    "summary": "Mako Shoulder Technology arrives in OKC at Community Hospital KOKH",
-    "evidence": [
-      "matched entity: Mako",
-      "event: health (hospital)",
-      "source age: 5.1 days"
-    ],
-    "score": 68,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "205d40a4ebe294f7e1de",
-    "entity_id": "peter_diamond",
-    "entity": "Peter Diamond",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "peter_diamond",
-        "name": "Peter Diamond",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander"
-    ],
-    "event_type": "interview",
-    "source_date": "Wed, 01 Aug 2018 12:27:18 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkTDRORjBNR3dkM0lwWFFLSkpwcE5yUnhWLVFaelhkQVdsdzIyTTZ3NVJmZGNvd2Rsbk91OGdsczBHTDctb3c1eE9sR2hUbEdldnBCRmQyR1pINmNiUDdBV1lzcnJhVE5VZjhVV1AtM04?oc=5",
-    "source": "TheForce.net",
-    "title": "Jedi Council - Interviews | Peter Diamond - TheForce.net",
-    "summary": "Jedi Council - Interviews | Peter Diamond TheForce.net",
-    "evidence": [
-      "matched entity: Peter Diamond",
-      "event: interview (interview)",
-      "source age: 3010.3 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "c922f7b7bc68e4ea319c",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 24 Jun 2018 07:00:00 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mdDNrSHdieXd0dERBN1djVWFBNUlyZTFHbG5XUDF5NWxkOXdPYk9tWnZwdzhXYjV0NUU1TWthWUgzUmdkOWQ2b016RlItR2xBNE15V0lXa29jcUNHMERXR1pxYWdvM2NFMXdF?oc=5",
-    "source": "Hartenstein Funeral and Cremation Care",
-    "title": "Richard Martin Farrell Obituary Jun 24, 2018 - Hartenstein Funeral and Cremation Care",
-    "summary": "Richard Martin Farrell Obituary Jun 24, 2018 Hartenstein Funeral and Cremation Care",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 3048.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "cff9306d385fe160e5b6",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 17 Mar 2020 07:00:00 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGhLRHBJMWVIUDBadVFPR3RzMXJTa0l5UURYak9DTzBqSGZ5cXJBdXBQcnNUeDFXaXhDaTRkd2QwNXFXSWdjT3Fad3Jyb0hjS1Y3LUFCVTRZNnpKTENPOGZUcXY0QWhNRnFxcHpjSGNtRzFrVTkybmQ0cC1hNFdicDFR?oc=5",
-    "source": "Dignity Memorial",
-    "title": "Richard Martin Obituary - Memphis, TN - Dignity Memorial",
-    "summary": "Richard Martin Obituary - Memphis, TN Dignity Memorial",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 2416.6 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "f684335356c5a56cd25d",
-    "entity_id": "richard_martin",
-    "entity": "Richard Martin",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "richard_martin",
-        "name": "Richard Martin",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Armageddon",
-          "Black Tower",
-          "Diplomatic Immunity",
-          "Duende",
-          "Justice",
-          "The Stone of Scone",
-          "The Valkyrie",
-          "To Be",
-          "Two of Hearts"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Armageddon",
-      "Black Tower",
-      "Diplomatic Immunity",
-      "Duende",
-      "Justice",
-      "The Stone of Scone",
-      "The Valkyrie",
-      "To Be",
-      "Two of Hearts"
-    ],
-    "event_type": "death",
-    "source_date": "Tue, 23 Dec 2003 08:00:00 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY0N6ellhZlhmckRRYTRxTlNwVERmNHRMSmJvOEJET3QzQ3VZZVRMUWh4SUN4Qmo0bk9nbDdmOGtmQk81Y0JIMTVwNlN4aVc0MzhLejRXSjZWR2N6NG5kRWxuZWRQdHJwWXNnQnZ5ZjU2NXUwZjNkdEpQT09qY3hwU3pZY01yMjhLcTBzSkxPeFZTSmtz?oc=5",
-    "source": "OregonLive.com",
-    "title": "Richard Martin Obituary (2003) - Portland, OR - OregonLive.com",
-    "summary": "Richard Martin Obituary (2003) - Portland, OR OregonLive.com",
-    "evidence": [
-      "matched entity: Richard Martin",
-      "event: death (obituary)",
-      "source age: 8345.5 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
-    "id": "e0a6941ef67dc9fb599f",
-    "entity_id": "sean_connery",
-    "entity": "Sean Connery",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "sean_connery",
-        "name": "Sean Connery",
-        "kind": "person",
-        "roles": [
-          "cast member"
-        ],
-        "franchise_titles": [
-          "Highlander",
-          "Highlander II: The Quickening"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "cast member"
-    ],
-    "franchise_titles": [
-      "Highlander",
-      "Highlander II: The Quickening"
-    ],
-    "event_type": "death",
-    "source_date": "Wed, 28 Oct 2026 18:30:00 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "new",
-    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPck50SmROUUVLU2IwZkhyOFVBdWVMX2Q5VWdOZFptczdtaG5oWFkxdjFpcmNZREdkcDl6VVRlS19jcVl3SkxfTTN6d0RsamhKVHdRWEpGSGJyVjNMbDV1RnN1Mk83R3Yta3FkMjdmWEozUDFSNXMwSXJWbUxnYk5QMUpzZElIY2dNMEJxcWRhRkRDUQ?oc=5",
-    "source": "Deadline",
-    "title": "Actors Who Have Played James Bond: Sean Connery To Daniel Craig - Deadline",
-    "summary": "Actors Who Have Played James Bond: Sean Connery To Daniel Craig Deadline",
-    "evidence": [
-      "matched entity: Sean Connery",
-      "event: death (dead)",
-      "source age: 0.1 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "new"
-  },
-  {
-    "id": "f6e3b1e3f85d37757feb",
-    "entity_id": "terry_nelson",
-    "entity": "Terry Nelson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "terry_nelson",
-        "name": "Terry Nelson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "The Road Not Taken"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "The Road Not Taken"
-    ],
-    "event_type": "death",
-    "source_date": "Mon, 10 Jun 2024 09:40:10 GMT",
-    "captured": "2026-10-28T20:17:07Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tMXZMenB4QVljcEs1ZzZ6ZjZxOGpWM2ZSck44X21TVnA1d2trQXdvWmlNak9oc0NkZ3VVdi05WVQyZWZkaU1SNDRLb2YzaVhibTVULWlmdmRTckRKMlE3NlphRUNZWDBEa1VBNFRRdXJvZU4yQzh6MkFCaFhQdw?oc=5",
-    "source": "The Morning Sun",
-    "title": "Terry Nelson Obituary - Mt. Pleasant, MI - The Morning Sun",
-    "summary": "Terry Nelson Obituary - Mt. Pleasant, MI The Morning Sun",
-    "evidence": [
-      "matched entity: Terry Nelson",
-      "event: death (obituary)",
-      "source age: 870.4 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "636482d2ae8d0a22b33f",
     "entity_id": "chad_stahelski",
     "entity": "Chad Stahelski",
@@ -51288,6 +50862,392 @@
       "source age: 308.5 days"
     ],
     "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "b7e23c2886d21a806475",
+    "entity_id": "brian_clemens",
+    "entity": "Brian Clemens",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "brian_clemens",
+        "name": "Brian Clemens",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening",
+          "See No Evil"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening",
+      "See No Evil"
+    ],
+    "event_type": "death",
+    "source_date": "Sun, 10 Jan 2016 08:00:00 GMT",
+    "captured": "2026-12-27T19:48:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56RFhPb3VTcVB0WXY0LUZfQ1ZuUlc3WE5HY1haSGN3WHFjdkM2N2l4TElFbklrZGVUSE1SOFVFcjZQOTAyem5VblN6ZXNaVVJ0NFo2RnViRjdxTVliYVNocWZ2QktLd1paVWFESFYwZUhPbWIx?oc=5",
+    "source": "Thomas M Smith Funeral Home & Crematory, Ltd.",
+    "title": "Brian Clemens Demchak Obituary - Visitation & Funeral Information - Thomas M Smith Funeral Home & Crematory, Ltd.",
+    "summary": "Brian Clemens Demchak Obituary - Visitation & Funeral Information Thomas M Smith Funeral Home & Crematory, Ltd.",
+    "evidence": [
+      "matched entity: Brian Clemens",
+      "event: death (obituary)",
+      "source age: 4004.5 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "d5030f40cc6c13871649",
+    "entity_id": "edge",
+    "entity": "Edge",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "edge",
+        "name": "Edge",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame"
+    ],
+    "event_type": "health",
+    "source_date": "Sat, 26 Dec 2026 21:21:00 GMT",
+    "captured": "2026-12-27T19:48:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONW9nZmhlNVNnWWJZOUxlRnBSMnoyQTNWaXNjaGE5TXRtWks4M25EMXhNTl8zZTRsTDJ3VmRqTW53a2ppLXJISEhRVmFJbmQzeU1wLUFQdWl3VWplaVNvU0ZxS1ZEQU56MEsweFNiTUtPcURGZGNEbEtKUm1aaHYzem5wN3ZERElQaEc5bnhOQUVEbjZoUmJ5N1h0bkQ2aENwUVRQQmFzQXVFRDZTRHNEYXlKNzlNQ29BenFXXzRiS25NYkdtbllaWkk2VDlnT2s1YW5IR2hkLURsTzE3NlhMNTBtR2xwb3BOcmlKM0lsVFE5UFloWmEzYQ?oc=5",
+    "source": "Raiders Wire",
+    "title": "Raiders call up former 2nd round EDGE with Maxx Crosby injury Week 16 vs Titans - Raiders Wire",
+    "summary": "Raiders call up former 2nd round EDGE with Maxx Crosby injury Week 16 vs Titans Raiders Wire",
+    "evidence": [
+      "matched entity: Edge",
+      "event: health (injury)",
+      "source age: 0.9 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "b9d29acf91b80bf2fd2e",
+    "entity_id": "james_bruce",
+    "entity": "James Bruce",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "james_bruce",
+        "name": "James Bruce",
+        "kind": "person",
+        "roles": [
+          "director"
+        ],
+        "franchise_titles": [
+          "Haunted",
+          "The Messenger"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "director"
+    ],
+    "franchise_titles": [
+      "Haunted",
+      "The Messenger"
+    ],
+    "event_type": "death",
+    "source_date": "Sun, 04 Jan 2026 08:00:00 GMT",
+    "captured": "2026-12-27T19:48:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFpyOXR1WWg3SnYtekgwZHc3NVFqdWd2MjAwNGRvVlQta3F1bTFRSTN0cmx0N0k2UHFKYTJvRXpkZzBpdG5icjFwZUtJT1EyWjBpVUsyZmtyckhtMjFMNzN5TGhMZXJnVmdnSTlZT29VTnVGWDFuMFVWZDZ3VlRVWTQ0NThTZXNt?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "James Bruce Eichelberger Obituary (2026) - Chapman, KS - Londeen-Overlease Funeral Chapel - Chapman - Legacy | Obituary",
+    "summary": "James Bruce Eichelberger Obituary (2026) - Chapman, KS - Londeen-Overlease Funeral Chapel - Chapman Legacy | Obituary",
+    "evidence": [
+      "matched entity: James Bruce",
+      "event: death (obituary)",
+      "source age: 357.5 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "4e1d524bab1163ca19c9",
+    "entity_id": "karen_harris",
+    "entity": "Karen Harris",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "karen_harris",
+        "name": "Karen Harris",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Rite of Passage",
+          "The Cross of St. Antoine",
+          "Timeless"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Rite of Passage",
+      "The Cross of St. Antoine",
+      "Timeless"
+    ],
+    "event_type": "death",
+    "source_date": "Tue, 24 May 2016 07:00:00 GMT",
+    "captured": "2026-12-27T19:48:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGVyVGVUQllNYmlFcElzdlNiWm02Sjl4LWdlS0dLLWNsSWJCak8zZ0ZrN25xVUE1RHg0LUplV21zTnd6c3V6Mi14Z3ExRVpyS21hTmtjUllFNkFCRUV0Qnd1RUpOckdaVnV0RGdwN2Vpcm8xbUFyNUFUeHVzandzR2VkeFVQVUxoYkFv?oc=5",
+    "source": "Legacy | Obituary",
+    "title": "Karen HARRIS Obituary (2016) - Hartwell, GA - Atlanta Journal-Constitution - Legacy | Obituary",
+    "summary": "Karen HARRIS Obituary (2016) - Hartwell, GA - Atlanta Journal-Constitution Legacy | Obituary",
+    "evidence": [
+      "matched entity: Karen Harris",
+      "event: death (obituary)",
+      "source age: 3869.5 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "f7648bbf007eb41eea28",
+    "entity_id": "larry_ferguson",
+    "entity": "Larry Ferguson",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "larry_ferguson",
+        "name": "Larry Ferguson",
+        "kind": "person",
+        "roles": [
+          "screenwriter"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 72,
+        "event_type": "death"
+      }
+    ],
+    "roles": [
+      "screenwriter"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "death",
+    "source_date": "Fri, 29 Jun 2018 07:00:00 GMT",
+    "captured": "2026-12-27T19:48:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yVlRTdHM5WWhpbUk1LXdQYUFyUXJWY0xKbkZWTzNIT3d4eUR1U0dUTGltMGRIOXRvMDV0bFhzdjI2ZDE2amZMZURmblBnNDZYS1ZZOUxnS3kwQXBoX05OYS1TNEd5bWQzRDdZdjdtQWszdw?oc=5",
+    "source": "Butler Funeral Home - Bolivar, MO",
+    "title": "Larry Ferguson - View Obituary & Service Information - Butler Funeral Home - Bolivar, MO",
+    "summary": "Larry Ferguson - View Obituary & Service Information Butler Funeral Home - Bolivar, MO",
+    "evidence": [
+      "matched entity: Larry Ferguson",
+      "event: death (obituary)",
+      "source age: 3103.5 days"
+    ],
+    "score": 72,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "b9b4b1bbe743544a4918",
+    "entity_id": "sean_connery",
+    "entity": "Sean Connery",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "sean_connery",
+        "name": "Sean Connery",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander",
+          "Highlander II: The Quickening"
+        ],
+        "score": 68,
+        "event_type": "health"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander",
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "health",
+    "source_date": "Fri, 27 Feb 2026 08:00:00 GMT",
+    "captured": "2026-12-27T19:48:42Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYWRhcVZNU1RkSU9SOGEwWGlUUm5fMzNWSVRzbEhUbk5VM05wc3U5ajdBT2Z0czRVamtuTHZKbjJKN1NxVURUUXdvOTV2VXN6UnlfWTZyRHQ4VXkzMWNlSTh1bkpvMXBCWFZBb3VMcFNaYm9FZVFiSFcwSm9LYy1fNXNoOXdpR2h4OTNIV3BRaHBOVkFZZDg2RzJNRzU0SU9GMm1LcnhFWC0zRC1UM1pDZkZvYmNKbzJscThPWEhpV1BBZjN2ZGFR?oc=5",
+    "source": "Daily Mail",
+    "title": "'80s siren who starred in Sean Connery action film and iconic hospital show is seen at 73... who is she? - Daily Mail",
+    "summary": "'80s siren who starred in Sean Connery action film and iconic hospital show is seen at 73... who is she? Daily Mail",
+    "evidence": [
+      "matched entity: Sean Connery",
+      "event: health (hospital)",
+      "source age: 303.5 days"
+    ],
+    "score": 68,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "197c692a9d767b0e2ac8",
+    "entity_id": "virginia_madsen",
+    "entity": "Virginia Madsen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "virginia_madsen",
+        "name": "Virginia Madsen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "legal",
+    "source_date": "Sun, 13 Dec 2026 08:00:00 GMT",
+    "captured": "2026-12-27T19:48:43Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZWJjWXd5SFNTT05GTE9udVZielNZV1gwNFRLSHhrNVdlS0lfTkg4UE9mYjNfNkZjUnVobWV1bUJNUGhQREQxck5mVmZnUF8tbnp1b2QxRktDeTlPOHJCeGNrbktZZWRmOG1mb3V1elRkcFZXTHVxTXpjNl9SYmd6Xzhia0xucDNqUjlMMWEzSVBNQngyRjlkTzVKRVNFZXBhejh4cld3bU1BOFZwSWNqZXRyM3lTa09pVTFHTmpFa25Tcmo3OWRZU2d6dEJVX19D?oc=5",
+    "source": "The National Desk",
+    "title": "Antonio Sabáto Jr. and Virginia Madsen's son arrested in alleged fatal hit-and-run - The National Desk",
+    "summary": "Antonio Sabáto Jr. and Virginia Madsen's son arrested in alleged fatal hit-and-run The National Desk",
+    "evidence": [
+      "matched entity: Virginia Madsen",
+      "event: legal (arrest)",
+      "source age: 14.5 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
+  },
+  {
+    "id": "d878c6d7a10b8c8eb9b6",
+    "entity_id": "virginia_madsen",
+    "entity": "Virginia Madsen",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "virginia_madsen",
+        "name": "Virginia Madsen",
+        "kind": "person",
+        "roles": [
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander II: The Quickening"
+        ],
+        "score": 56,
+        "event_type": "legal"
+      }
+    ],
+    "roles": [
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander II: The Quickening"
+    ],
+    "event_type": "legal",
+    "source_date": "Wed, 11 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-27T19:48:43Z",
+    "urgency": "low",
+    "impact": "medium",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdkhKVmRpLWhsSC16dFBXU0pWN3pqNHp6cjZjM2NfSk5tVVJZOWZDb3NVOExZaDQ5N3dyUGhodjNRYzVaQTM4SEZ5WlI0bUZGR1F4RkJmZEg4VDNkd3NHOU1pNHhTUzNibXNOeTZTVVNUd1lidVVuSm5sNDBCeXFJMS14TQ?oc=5",
+    "source": "AOL.ca",
+    "title": "Antonio Sabato Jr and Virginia Madsen's son arrested in fatal hit-and-run - AOL.ca",
+    "summary": "Antonio Sabato Jr and Virginia Madsen's son arrested in fatal hit-and-run AOL.ca",
+    "evidence": [
+      "matched entity: Virginia Madsen",
+      "event: legal (arrest)",
+      "source age: 46.5 days"
+    ],
+    "score": 56,
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"

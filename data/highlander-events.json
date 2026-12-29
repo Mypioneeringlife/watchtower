@@ -1,52 +1,5 @@
 [
   {
-    "id": "c0a379e426da8a70ea46",
-    "entity_id": "harvey_weinstein",
-    "entity": "Harvey Weinstein",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "harvey_weinstein",
-        "name": "Harvey Weinstein",
-        "kind": "person",
-        "roles": [
-          "producer"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "producer"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "death",
-    "source_date": "Sat, 15 Aug 2026 18:38:46 GMT",
-    "captured": "2026-10-29T20:19:34Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IQndhTi10aTJmZkd0N3YzQlctYU11VUpQRUl5MFFBVHRrdHBuN0ZwemZ0NWdiUWoyUjl3RDZjbGF5eU8tMWdYekluMnc2UU11TERQZ3gyM2M2Wko1aEU3MlVn?oc=5",
-    "source": "Klein Funeral Homes",
-    "title": "Stephen Harvey Weinstein Obituary Aug 18, 2022 - Klein Funeral Homes",
-    "summary": "Stephen Harvey Weinstein Obituary Aug 18, 2022 Klein Funeral Homes",
-    "evidence": [
-      "matched entity: Harvey Weinstein",
-      "event: death (obituary)",
-      "source age: 75.1 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "22e859aa993ee747fda3",
     "entity_id": "harvey_weinstein",
     "entity": "Harvey Weinstein",
@@ -51205,5 +51158,52 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "4d41fe1d108ed5e422c3",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Tue, 29 Dec 2026 01:12:41 GMT",
+    "captured": "2026-12-29T09:55:56Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LbGhzbXJqLV9wb0NEeDFScHZpLXpOTVE3bHItZ3RxTHo1UWh1MkpTNkpxWFZVRDRJR1ZLVmJ4cHdwMVQ4c2NWM3E3YmRfVU90d3U1Yl9jRWUyYjVfRVdQSDdPSW5obFRaNzBaSm1CdWZMOHVyOVlLWXA2VllNVFU?oc=5",
+    "source": "SciFiPulse.Net",
+    "title": "In Review: HIGHLANDER: The Original Screenplay #1 - SciFiPulse.Net",
+    "summary": "In Review: HIGHLANDER: The Original Screenplay #1 SciFiPulse.Net",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 0.4 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

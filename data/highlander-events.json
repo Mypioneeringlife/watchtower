@@ -1,52 +1,5 @@
 [
   {
-    "id": "22e859aa993ee747fda3",
-    "entity_id": "harvey_weinstein",
-    "entity": "Harvey Weinstein",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "harvey_weinstein",
-        "name": "Harvey Weinstein",
-        "kind": "person",
-        "roles": [
-          "producer"
-        ],
-        "franchise_titles": [
-          "Highlander: Endgame"
-        ],
-        "score": 54,
-        "event_type": "interview"
-      }
-    ],
-    "roles": [
-      "producer"
-    ],
-    "franchise_titles": [
-      "Highlander: Endgame"
-    ],
-    "event_type": "interview",
-    "source_date": "Tue, 10 Mar 2026 07:00:00 GMT",
-    "captured": "2026-10-29T20:19:34Z",
-    "urgency": "low",
-    "impact": "medium",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN2tHVmlCdFpfOEdIN1lnVW95YU5kRjE4X1VpeUVlMWYtdUVwOXk4UGczSFI0M0MzNXJjVEs0X1VPSTJRYzRNVkJ1R2d4MGVqX1VESFlsTXo5OVoxOFUtb0NHZlhsZHhpRVVoR0lzakpvOURHNDVQU2d5RFNCUGJvN3RtcFJkaGZiUUZjM0wtUXVSVUdHdDdhTUwzLWg2NnBYWjdyY2RVdGtYS0JaOXRRZ0ZEXy1rM0ludklFcG9jY0FpU3c4?oc=5",
-    "source": "WWNY",
-    "title": "Harvey Weinstein calls prison ‘hell’ in new interview, says he was punched in the face by another inmate - WWNY",
-    "summary": "Harvey Weinstein calls prison ‘hell’ in new interview, says he was punched in the face by another inmate WWNY",
-    "evidence": [
-      "matched entity: Harvey Weinstein",
-      "event: interview (interview)",
-      "source age: 233.6 days"
-    ],
-    "score": 54,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "3a8999d0b14bc4f3ae33",
     "entity_id": "john_c_mcginley",
     "entity": "John C. McGinley",
@@ -51205,5 +51158,82 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "new"
+  },
+  {
+    "id": "c9fb636ad37f4c8632ac",
+    "entity_id": "chad_stahelski",
+    "entity": "Chad Stahelski",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "chad_stahelski",
+        "name": "Chad Stahelski",
+        "kind": "person",
+        "roles": [
+          "reboot director"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      },
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 100,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot director"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Wed, 04 Nov 2026 08:00:00 GMT",
+    "captured": "2026-12-29T21:28:07Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1jYUVCQTJVazlLTEZwekp0ZjNlaUp2NTBxRU1HOXVrWXJjc05nLWphT3l3RmFOS2VfY1p3Tl94eWktdDg?oc=5",
+    "source": "VOI.ID",
+    "title": "Movie Box | Highlander: Henry Cavill Picks Up Connor MacLeod's Sword in Chad Stahelski's Reboot - VOI.ID",
+    "summary": "Movie Box | Highlander: Henry Cavill Picks Up Connor MacLeod's Sword in Chad Stahelski's Reboot VOI.ID",
+    "evidence": [
+      "matched entity: Chad Stahelski",
+      "explicit Highlander reference",
+      "context: Highlander, reboot",
+      "event: highlander_production (reboot)",
+      "also matched: Henry Cavill (100)",
+      "also matched: Highlander (100)",
+      "source age: 55.6 days"
+    ],
+    "score": 100,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
   }
 ]

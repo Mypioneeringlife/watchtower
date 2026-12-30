@@ -1,52 +1,5 @@
 [
   {
-    "id": "bc06a74354923fb6fa46",
-    "entity_id": "yoshiaki_kawajiri",
-    "entity": "Yoshiaki Kawajiri",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "yoshiaki_kawajiri",
-        "name": "Yoshiaki Kawajiri",
-        "kind": "person",
-        "roles": [
-          "director"
-        ],
-        "franchise_titles": [
-          "Highlander: The Search for Vengeance"
-        ],
-        "score": 66,
-        "event_type": "highlander_production"
-      }
-    ],
-    "roles": [
-      "director"
-    ],
-    "franchise_titles": [
-      "Highlander: The Search for Vengeance"
-    ],
-    "event_type": "highlander_production",
-    "source_date": "Thu, 28 Aug 2025 07:55:02 GMT",
-    "captured": "2026-10-29T20:19:35Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nMDZXbTd2QWpqeWQ0ZDlQUGlsbVBNZWhoTHFmYU5TZnFQODFZZFRkLUFoQUIzZmt3MjEyNnpOUW1ULXh1NkIySTNjcGJoekFYNXc?oc=5",
-    "source": "IMDb",
-    "title": "Yoshiaki Kawajiri on 30 Years of Ninja Scroll, A 3D Remake, & The Animatrix - IMDb",
-    "summary": "Yoshiaki Kawajiri on 30 Years of Ninja Scroll, A 3D Remake, & The Animatrix IMDb",
-    "evidence": [
-      "matched entity: Yoshiaki Kawajiri",
-      "event: highlander_production (remake)",
-      "source age: 427.5 days"
-    ],
-    "score": 66,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "f314bdf5e60df6f9eea0",
     "entity_id": "chad_stahelski",
     "entity": "Chad Stahelski",
@@ -51257,5 +51210,53 @@
     "route": "Corrupted Chronicle research",
     "notify_candidate": false,
     "status": "historical"
+  },
+  {
+    "id": "bbf6a761ed5c24c428f0",
+    "entity_id": "henry_cavill",
+    "entity": "Henry Cavill",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "henry_cavill",
+        "name": "Henry Cavill",
+        "kind": "person",
+        "roles": [
+          "reboot cast"
+        ],
+        "franchise_titles": [
+          "Highlander reboot"
+        ],
+        "score": 78,
+        "event_type": "highlander_production"
+      }
+    ],
+    "roles": [
+      "reboot cast"
+    ],
+    "franchise_titles": [
+      "Highlander reboot"
+    ],
+    "event_type": "highlander_production",
+    "source_date": "Wed, 30 Dec 2026 19:58:41 GMT",
+    "captured": "2026-12-30T20:51:32Z",
+    "urgency": "low",
+    "impact": "high",
+    "actionability": "review for Corrupted Chronicle coverage",
+    "novelty": "new",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tT19Vd2VxTldfQ0ZGQm9YQkJZYjRUV0NnQURhNWdqSWhRUGl2TWRUWEFmUHVyT0NRdXhEak1lRTIyNTFKU3B1SERhaDIzUTNEdi00RzJINkstXzJxdGhfeHp1UQ?oc=5",
+    "source": "Comic Book Resources",
+    "title": "Every Voltron Show Ranked Before Henry Cavill's Live-Action Reboot - Comic Book Resources",
+    "summary": "Every Voltron Show Ranked Before Henry Cavill's Live-Action Reboot Comic Book Resources",
+    "evidence": [
+      "matched entity: Henry Cavill",
+      "context: reboot",
+      "event: highlander_production (reboot)",
+      "source age: 0.0 days"
+    ],
+    "score": 78,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "new"
   }
 ]

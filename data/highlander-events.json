@@ -1,52 +1,5 @@
 [
   {
-    "id": "9fa71b3425ba19019e77",
-    "entity_id": "terry_nelson",
-    "entity": "Terry Nelson",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "terry_nelson",
-        "name": "Terry Nelson",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "The Road Not Taken"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "The Road Not Taken"
-    ],
-    "event_type": "death",
-    "source_date": "Fri, 17 Sep 2021 23:17:17 GMT",
-    "captured": "2026-10-30T19:56:29Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zdDNVQ1FYTzYySVJmZjdFRXRaUkNfMm0zeklPbjV4UUp2RmpsT1VvX0RWLVZ5OGlORUtIZTR4UGk5SlVVMUJxUVNqRzFZTWtlaGw5QXdINElMNkt4T0E?oc=5",
-    "source": "The Star Press",
-    "title": "Terry Nelson Obituary - The Star Press",
-    "summary": "Terry Nelson Obituary The Star Press",
-    "evidence": [
-      "matched entity: Terry Nelson",
-      "event: death (obituary)",
-      "source age: 1868.9 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "45837376aecf0e8582bc",
     "entity_id": "henry_cavill",
     "entity": "Henry Cavill",
@@ -51219,6 +51172,61 @@
       "matched entity: Virginia Madsen",
       "event: legal (arrest)",
       "source age: 50.6 days"
+    ],
+    "score": 56,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "19164626e1e3528387d4",
+    "entity_id": "peter_wingfield",
+    "entity": "Peter Wingfield",
+    "entity_kind": "person",
+    "entities": [
+      {
+        "id": "peter_wingfield",
+        "name": "Peter Wingfield",
+        "kind": "person",
+        "roles": [
+          "Methos",
+          "actor",
+          "cast member"
+        ],
+        "franchise_titles": [
+          "Highlander: Endgame",
+          "Highlander: The Series",
+          "Highlander: The Source"
+        ],
+        "score": 56,
+        "event_type": "award"
+      }
+    ],
+    "roles": [
+      "Methos",
+      "actor",
+      "cast member"
+    ],
+    "franchise_titles": [
+      "Highlander: Endgame",
+      "Highlander: The Series",
+      "Highlander: The Source"
+    ],
+    "event_type": "award",
+    "source_date": "Sat, 06 Feb 2021 03:38:17 GMT",
+    "captured": "2027-01-01T10:06:29Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05RFBDZ0hjTkFVc0Q2dzhuNjRJa3VVbFhxa1NTcE5uaWE3LUFHTHhlaDdMWFlpN1oteFI0ajBMdkhic2tZQTF4eFNfNEZCcEpXT2JqdlFNbENPMUlJNFN0czhuYVJVMU5zSncwZUhtdmxyUGs5WUE?oc=5",
+    "source": "tvguide.com",
+    "title": "Peter Wingfield Biography, Celebrity Facts and Awards - tvguide.com",
+    "summary": "Peter Wingfield Biography, Celebrity Facts and Awards tvguide.com",
+    "evidence": [
+      "matched entity: Peter Wingfield",
+      "event: award (award)",
+      "source age: 2155.3 days"
     ],
     "score": 56,
     "route": "Corrupted Chronicle research",

@@ -1,56 +1,5 @@
 [
   {
-    "id": "35b2bf077c53de9e2a77",
-    "entity_id": "karen_harris",
-    "entity": "Karen Harris",
-    "entity_kind": "person",
-    "entities": [
-      {
-        "id": "karen_harris",
-        "name": "Karen Harris",
-        "kind": "person",
-        "roles": [
-          "screenwriter"
-        ],
-        "franchise_titles": [
-          "Rite of Passage",
-          "The Cross of St. Antoine",
-          "Timeless"
-        ],
-        "score": 72,
-        "event_type": "death"
-      }
-    ],
-    "roles": [
-      "screenwriter"
-    ],
-    "franchise_titles": [
-      "Rite of Passage",
-      "The Cross of St. Antoine",
-      "Timeless"
-    ],
-    "event_type": "death",
-    "source_date": "Sun, 03 Oct 2021 09:14:51 GMT",
-    "captured": "2026-10-31T19:19:06Z",
-    "urgency": "low",
-    "impact": "high",
-    "actionability": "review for Corrupted Chronicle coverage",
-    "novelty": "late_historical",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObkhPRVQxaVpWUERlU0NqT1NwU21kdVp5SjN5VkdKdzJHOWhXY0F1c0JlNUxRdEhRME9RSmFKWnVqZzVhTVgtTmo0Mk05bzdicFR4YVFhNHRXUlRtdjlEMk9EV01fZUtnZlQzSG90Tk5XZjdXdXJqVXRPdXMycmtXY1BpNkhlazdPNnlIUDFB?oc=5",
-    "source": "Legacy | Obituary",
-    "title": "Karen Harris Obituary (2015) - Jackson, TN - The Jackson Sun - Legacy | Obituary",
-    "summary": "Karen Harris Obituary (2015) - Jackson, TN - The Jackson Sun Legacy | Obituary",
-    "evidence": [
-      "matched entity: Karen Harris",
-      "event: death (obituary)",
-      "source age: 1854.4 days"
-    ],
-    "score": 72,
-    "route": "Corrupted Chronicle research",
-    "notify_candidate": false,
-    "status": "historical"
-  },
-  {
     "id": "0266adc18c14607ff463",
     "entity_id": "karen_harris",
     "entity": "Karen Harris",
@@ -51195,6 +51144,53 @@
       "matched entity: Highlander",
       "explicit Highlander reference",
       "source age: 588.0 days"
+    ],
+    "score": 70,
+    "route": "Corrupted Chronicle research",
+    "notify_candidate": false,
+    "status": "historical"
+  },
+  {
+    "id": "03a2f0ce0e018fa94a33",
+    "entity_id": "highlander_franchise",
+    "entity": "Highlander",
+    "entity_kind": "franchise",
+    "entities": [
+      {
+        "id": "highlander_franchise",
+        "name": "Highlander",
+        "kind": "franchise",
+        "roles": [
+          "franchise"
+        ],
+        "franchise_titles": [
+          "Highlander"
+        ],
+        "score": 70,
+        "event_type": "other"
+      }
+    ],
+    "roles": [
+      "franchise"
+    ],
+    "franchise_titles": [
+      "Highlander"
+    ],
+    "event_type": "other",
+    "source_date": "Fri, 23 Jul 2021 07:00:00 GMT",
+    "captured": "2027-01-02T09:31:13Z",
+    "urgency": "low",
+    "impact": "low",
+    "actionability": "archive unless useful",
+    "novelty": "late_historical",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbjFUNzZZVWM3QS1ncDNNS1pheTRMQ3lzd3l5aEN6ODlveXFoQ1BQRnU2OFNZYTRwRTQtaEhlTDBucGVnREREd1ZLUEliWms4S3IzblgtVEpuejI0SnVaZmVHX1FXNnMtOVNnWkFnSWlLNXpsRWE0aTZmONIBgAFBVV95cUxPY2JvNWs4VXJ5Y25FcGpNM2dja0pCUkNWYnd0dzBPdGxicmNBSzNPR01idVdmV19BcjlzZUdCbFpTc1JMZzhFdncwSGRlVDk5MF9FWXJROGNyVG8tNUlreTdMdGFaLU1NTVVoakw3RFF3Zy1RNENtSGR5ZGJMN1NKUg?oc=5",
+    "source": "JoBlo",
+    "title": "HIGHLANDER II: There can be only four cuts! – Part 2 - JoBlo",
+    "summary": "HIGHLANDER II: There can be only four cuts! – Part 2 JoBlo",
+    "evidence": [
+      "matched entity: Highlander",
+      "explicit Highlander reference",
+      "source age: 1989.1 days"
     ],
     "score": 70,
     "route": "Corrupted Chronicle research",
